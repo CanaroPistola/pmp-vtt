@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ru4cu5lntssb"
-path="res://.godot/imported/minior.png-f70b97854d0d9b16ac1765afcd4aa042.ctex"
+uid="uid://brlpokkx3qfmn"
+path="res://.godot/imported/MINIOR.png-b37fc8e7db1c1b49dfbba6fde743802b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/minior.png"
-dest_files=["res://.godot/imported/minior.png-f70b97854d0d9b16ac1765afcd4aa042.ctex"]
+source_file="res://assets/pc_sprites/shiny/MINIOR.png"
+dest_files=["res://.godot/imported/MINIOR.png-b37fc8e7db1c1b49dfbba6fde743802b.ctex"]
 
 [params]
 

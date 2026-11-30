@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5c3yco8cbb5a"
-path="res://.godot/imported/drednaw.png-3c021db9625477df1824dd2cb89a2b8f.ctex"
+uid="uid://dy4tl8ygk2kyr"
+path="res://.godot/imported/DREDNAW.png-47be1db7ce951e714519ace49e91c496.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drednaw.png"
-dest_files=["res://.godot/imported/drednaw.png-3c021db9625477df1824dd2cb89a2b8f.ctex"]
+source_file="res://assets/pc_sprites/DREDNAW.png"
+dest_files=["res://.godot/imported/DREDNAW.png-47be1db7ce951e714519ace49e91c496.ctex"]
 
 [params]
 

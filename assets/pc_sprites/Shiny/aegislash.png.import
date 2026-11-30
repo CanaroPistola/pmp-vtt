@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://flk71ae1lq5u"
-path="res://.godot/imported/aegislash.png-e646dc843a6946e890eee21d8e32389a.ctex"
+uid="uid://b5biai7ba5i8j"
+path="res://.godot/imported/AEGISLASH.png-4222b2bb99abd1828207e91563f32970.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/aegislash.png"
-dest_files=["res://.godot/imported/aegislash.png-e646dc843a6946e890eee21d8e32389a.ctex"]
+source_file="res://assets/pc_sprites/shiny/AEGISLASH.png"
+dest_files=["res://.godot/imported/AEGISLASH.png-4222b2bb99abd1828207e91563f32970.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmgha4tdys6f3"
-path="res://.godot/imported/heliolisk.png-ad1b202b3b739a5629fb1b6cf7d7851b.ctex"
+uid="uid://d0t0pub88n6fn"
+path="res://.godot/imported/HELIOLISK.png-fc090a200831ff1bc3478547bdec5acd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/heliolisk.png"
-dest_files=["res://.godot/imported/heliolisk.png-ad1b202b3b739a5629fb1b6cf7d7851b.ctex"]
+source_file="res://assets/pc_sprites/HELIOLISK.png"
+dest_files=["res://.godot/imported/HELIOLISK.png-fc090a200831ff1bc3478547bdec5acd.ctex"]
 
 [params]
 

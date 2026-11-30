@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bexhugvtindp1"
-path="res://.godot/imported/amaura.png-bacb4bc3d5f6354007535d6cbb333511.ctex"
+uid="uid://cpqj80o0hsrbe"
+path="res://.godot/imported/AMAURA.png-d7059c7c409b595615adef48a7b64be5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/amaura.png"
-dest_files=["res://.godot/imported/amaura.png-bacb4bc3d5f6354007535d6cbb333511.ctex"]
+source_file="res://assets/pc_sprites/AMAURA.png"
+dest_files=["res://.godot/imported/AMAURA.png-d7059c7c409b595615adef48a7b64be5.ctex"]
 
 [params]
 

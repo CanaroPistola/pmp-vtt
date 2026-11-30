@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brjvl8cjs8alr"
-path="res://.godot/imported/shellder.png-680fbaa4b32476677baa5bd803fd625a.ctex"
+uid="uid://bgd4ufrdlaoou"
+path="res://.godot/imported/SHELLDER.png-10951258577555677a9f1539efa88702.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shellder.png"
-dest_files=["res://.godot/imported/shellder.png-680fbaa4b32476677baa5bd803fd625a.ctex"]
+source_file="res://assets/pc_sprites/SHELLDER.png"
+dest_files=["res://.godot/imported/SHELLDER.png-10951258577555677a9f1539efa88702.ctex"]
 
 [params]
 

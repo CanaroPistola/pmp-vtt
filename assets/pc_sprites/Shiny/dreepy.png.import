@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://m4x0e80w4xap"
-path="res://.godot/imported/dreepy.png-98461317fbcfb8c6ee4782286cf476a5.ctex"
+uid="uid://cj86t0ybgyynx"
+path="res://.godot/imported/DREEPY.png-188bd690eea484f60782bae021521f78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dreepy.png"
-dest_files=["res://.godot/imported/dreepy.png-98461317fbcfb8c6ee4782286cf476a5.ctex"]
+source_file="res://assets/pc_sprites/shiny/DREEPY.png"
+dest_files=["res://.godot/imported/DREEPY.png-188bd690eea484f60782bae021521f78.ctex"]
 
 [params]
 

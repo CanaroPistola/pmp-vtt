@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsvd4lv0ghhfr"
-path="res://.godot/imported/zamazenta.png-9281741b58ae87f1f12d1604140910df.ctex"
+uid="uid://bkglydqnyd1um"
+path="res://.godot/imported/ZAMAZENTA.png-6b276f36158bcef45061f4ee4f93b28e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zamazenta.png"
-dest_files=["res://.godot/imported/zamazenta.png-9281741b58ae87f1f12d1604140910df.ctex"]
+source_file="res://assets/pc_sprites/ZAMAZENTA.png"
+dest_files=["res://.godot/imported/ZAMAZENTA.png-6b276f36158bcef45061f4ee4f93b28e.ctex"]
 
 [params]
 

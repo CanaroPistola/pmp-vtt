@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c25q4iwamm8i5"
-path="res://.godot/imported/electabuzz.png-07a913f400b863c2c2ab0902fe10f8ac.ctex"
+uid="uid://ycae1rt3oqtd"
+path="res://.godot/imported/ELECTABUZZ.png-62e4333b1beb07748c6c4bad6b615245.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/electabuzz.png"
-dest_files=["res://.godot/imported/electabuzz.png-07a913f400b863c2c2ab0902fe10f8ac.ctex"]
+source_file="res://assets/pc_sprites/shiny/ELECTABUZZ.png"
+dest_files=["res://.godot/imported/ELECTABUZZ.png-62e4333b1beb07748c6c4bad6b615245.ctex"]
 
 [params]
 

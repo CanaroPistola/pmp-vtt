@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckdfttonbu0i"
-path="res://.godot/imported/herdier.png-eb889ba9cef3c5221b9e9a24d97b8095.ctex"
+uid="uid://5bsna0b1u4w4"
+path="res://.godot/imported/HERDIER.png-fbcf8b61705f0bac24c5f356d2d6b5e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/herdier.png"
-dest_files=["res://.godot/imported/herdier.png-eb889ba9cef3c5221b9e9a24d97b8095.ctex"]
+source_file="res://assets/pc_sprites/shiny/HERDIER.png"
+dest_files=["res://.godot/imported/HERDIER.png-fbcf8b61705f0bac24c5f356d2d6b5e6.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmj1tqwl0bghf"
-path="res://.godot/imported/gardevoir.png-6cc28287572ecd2992c4fd4920016cf4.ctex"
+uid="uid://dw3tuvqnkq6lq"
+path="res://.godot/imported/GARDEVOIR.png-d9bfb979cbf93b8c21dec0bdbf2150dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gardevoir.png"
-dest_files=["res://.godot/imported/gardevoir.png-6cc28287572ecd2992c4fd4920016cf4.ctex"]
+source_file="res://assets/pc_sprites/GARDEVOIR.png"
+dest_files=["res://.godot/imported/GARDEVOIR.png-d9bfb979cbf93b8c21dec0bdbf2150dd.ctex"]
 
 [params]
 

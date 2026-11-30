@@ -107,7 +107,7 @@ func _run() -> void:
 		if data.is_empty():
 			continue
 
-		var move_id = file.get_basename().to_snake_case()
+		var move_id = IdUtil.make_id(file.get_basename())
 		var move := MoveData.new()
 
 		move.id = move_id

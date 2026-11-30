@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://synw0ulhrvrr"
-path="res://.godot/imported/nidorina.png-cb639c2fe05ba74fcee09cd029f6324c.ctex"
+uid="uid://b3cr22u2vo3q1"
+path="res://.godot/imported/NIDORINA.png-d39b463718ace73dd6e5977305839267.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nidorina.png"
-dest_files=["res://.godot/imported/nidorina.png-cb639c2fe05ba74fcee09cd029f6324c.ctex"]
+source_file="res://assets/pc_sprites/NIDORINA.png"
+dest_files=["res://.godot/imported/NIDORINA.png-d39b463718ace73dd6e5977305839267.ctex"]
 
 [params]
 

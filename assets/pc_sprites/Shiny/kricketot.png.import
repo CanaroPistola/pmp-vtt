@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gsqce64f6qqa"
-path="res://.godot/imported/kricketot.png-81a11c9f1df93d4f85192c2ef3e542c4.ctex"
+uid="uid://3o6ampc7y0xe"
+path="res://.godot/imported/KRICKETOT.png-08d1f32780995c969623b9e70eae1c73.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kricketot.png"
-dest_files=["res://.godot/imported/kricketot.png-81a11c9f1df93d4f85192c2ef3e542c4.ctex"]
+source_file="res://assets/pc_sprites/shiny/KRICKETOT.png"
+dest_files=["res://.godot/imported/KRICKETOT.png-08d1f32780995c969623b9e70eae1c73.ctex"]
 
 [params]
 

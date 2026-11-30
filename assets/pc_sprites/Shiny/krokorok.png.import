@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2ydawq4033q7"
-path="res://.godot/imported/krokorok.png-2fd023cdc39e68b269ba54aaabdfdfea.ctex"
+uid="uid://bc6ip03u741eq"
+path="res://.godot/imported/KROKOROK.png-87abbb947cacdbf6286f97ee5c0a8bed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/krokorok.png"
-dest_files=["res://.godot/imported/krokorok.png-2fd023cdc39e68b269ba54aaabdfdfea.ctex"]
+source_file="res://assets/pc_sprites/shiny/KROKOROK.png"
+dest_files=["res://.godot/imported/KROKOROK.png-87abbb947cacdbf6286f97ee5c0a8bed.ctex"]
 
 [params]
 

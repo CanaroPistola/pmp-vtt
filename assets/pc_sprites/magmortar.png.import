@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfs400ch3yqkh"
-path="res://.godot/imported/magmortar.png-4c36782f76da10ecc71577d4ea934a43.ctex"
+uid="uid://benbwvccjw3l5"
+path="res://.godot/imported/MAGMORTAR.png-8e99d5de3cf53ec1ead1ae6546a40bbe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/magmortar.png"
-dest_files=["res://.godot/imported/magmortar.png-4c36782f76da10ecc71577d4ea934a43.ctex"]
+source_file="res://assets/pc_sprites/MAGMORTAR.png"
+dest_files=["res://.godot/imported/MAGMORTAR.png-8e99d5de3cf53ec1ead1ae6546a40bbe.ctex"]
 
 [params]
 

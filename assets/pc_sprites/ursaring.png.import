@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2ev32118k32e"
-path="res://.godot/imported/ursaring.png-a515f35c65c86cf235fe7ea38abe1bb3.ctex"
+uid="uid://cid278vcih7d7"
+path="res://.godot/imported/URSARING.png-bb69f7f9fba5ba2fce8fedb746bd2fa7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ursaring.png"
-dest_files=["res://.godot/imported/ursaring.png-a515f35c65c86cf235fe7ea38abe1bb3.ctex"]
+source_file="res://assets/pc_sprites/URSARING.png"
+dest_files=["res://.godot/imported/URSARING.png-bb69f7f9fba5ba2fce8fedb746bd2fa7.ctex"]
 
 [params]
 

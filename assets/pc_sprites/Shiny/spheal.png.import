@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buyry4ae5hoe3"
-path="res://.godot/imported/spheal.png-54651b8dc717a7f5bcc6a68e7ee9948d.ctex"
+uid="uid://dayfdic7irjbv"
+path="res://.godot/imported/SPHEAL.png-9d8783c803710fa6e3d7940dac80ac70.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/spheal.png"
-dest_files=["res://.godot/imported/spheal.png-54651b8dc717a7f5bcc6a68e7ee9948d.ctex"]
+source_file="res://assets/pc_sprites/shiny/SPHEAL.png"
+dest_files=["res://.godot/imported/SPHEAL.png-9d8783c803710fa6e3d7940dac80ac70.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxiooxlo0nhyj"
-path="res://.godot/imported/entei.png-2730b58a6c82a325ed93ebe42aba614c.ctex"
+uid="uid://c1rcdxlgtjwej"
+path="res://.godot/imported/ENTEI.png-626ef0abccf1299579a4aca115708eea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/entei.png"
-dest_files=["res://.godot/imported/entei.png-2730b58a6c82a325ed93ebe42aba614c.ctex"]
+source_file="res://assets/pc_sprites/shiny/ENTEI.png"
+dest_files=["res://.godot/imported/ENTEI.png-626ef0abccf1299579a4aca115708eea.ctex"]
 
 [params]
 

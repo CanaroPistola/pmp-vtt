@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds2ta6kta3130"
-path="res://.godot/imported/lurantis.png-e2d76d8f7062e49675895daaecd52da8.ctex"
+uid="uid://ce3joerel1u4b"
+path="res://.godot/imported/LURANTIS.png-f44f64a59e15c93d91f6c29a2e761569.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lurantis.png"
-dest_files=["res://.godot/imported/lurantis.png-e2d76d8f7062e49675895daaecd52da8.ctex"]
+source_file="res://assets/pc_sprites/shiny/LURANTIS.png"
+dest_files=["res://.godot/imported/LURANTIS.png-f44f64a59e15c93d91f6c29a2e761569.ctex"]
 
 [params]
 

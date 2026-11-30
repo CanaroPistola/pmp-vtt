@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d20uk7yl3eir5"
-path="res://.godot/imported/milcery.png-d2b74c176be6f33c21d4ef47ff542bd2.ctex"
+uid="uid://bxde7md106m8i"
+path="res://.godot/imported/MILCERY.png-8d6473ba1931256c9124f9a89d2b0477.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/milcery.png"
-dest_files=["res://.godot/imported/milcery.png-d2b74c176be6f33c21d4ef47ff542bd2.ctex"]
+source_file="res://assets/pc_sprites/MILCERY.png"
+dest_files=["res://.godot/imported/MILCERY.png-8d6473ba1931256c9124f9a89d2b0477.ctex"]
 
 [params]
 

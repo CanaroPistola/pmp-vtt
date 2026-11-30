@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1w0g5xjafqld"
-path="res://.godot/imported/crabominable.png-8e4020ac934b172fa9d7f72446ec3a26.ctex"
+uid="uid://b23xa6hs1k1ru"
+path="res://.godot/imported/CRABOMINABLE.png-37ea2eeac99bfceafc05a5f0ff5e035a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/crabominable.png"
-dest_files=["res://.godot/imported/crabominable.png-8e4020ac934b172fa9d7f72446ec3a26.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRABOMINABLE.png"
+dest_files=["res://.godot/imported/CRABOMINABLE.png-37ea2eeac99bfceafc05a5f0ff5e035a.ctex"]
 
 [params]
 

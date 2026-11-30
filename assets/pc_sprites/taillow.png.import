@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq1my0bsjb41a"
-path="res://.godot/imported/taillow.png-ead93abea08978f0670592884afab286.ctex"
+uid="uid://de5w5x5xn2n1n"
+path="res://.godot/imported/TAILLOW.png-5db2ea6811ce026602f4cba2747886c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/taillow.png"
-dest_files=["res://.godot/imported/taillow.png-ead93abea08978f0670592884afab286.ctex"]
+source_file="res://assets/pc_sprites/TAILLOW.png"
+dest_files=["res://.godot/imported/TAILLOW.png-5db2ea6811ce026602f4cba2747886c6.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw4xxkcxnc75n"
-path="res://.godot/imported/pincurchin.png-79646e16a1cd87220b7bbe10693eba90.ctex"
+uid="uid://dvumtbygqva24"
+path="res://.godot/imported/PINCURCHIN.png-ba78cb8f59464242d4ec5a17bf654c21.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pincurchin.png"
-dest_files=["res://.godot/imported/pincurchin.png-79646e16a1cd87220b7bbe10693eba90.ctex"]
+source_file="res://assets/pc_sprites/PINCURCHIN.png"
+dest_files=["res://.godot/imported/PINCURCHIN.png-ba78cb8f59464242d4ec5a17bf654c21.ctex"]
 
 [params]
 

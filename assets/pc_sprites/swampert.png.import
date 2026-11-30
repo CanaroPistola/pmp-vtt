@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://be3di2fyrf534"
-path="res://.godot/imported/swampert.png-6105d703661f123b773283d2ccc4b846.ctex"
+uid="uid://civgmxk0w7m7h"
+path="res://.godot/imported/SWAMPERT.png-63731a4ddb9f00597f433c3dbd740768.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/swampert.png"
-dest_files=["res://.godot/imported/swampert.png-6105d703661f123b773283d2ccc4b846.ctex"]
+source_file="res://assets/pc_sprites/SWAMPERT.png"
+dest_files=["res://.godot/imported/SWAMPERT.png-63731a4ddb9f00597f433c3dbd740768.ctex"]
 
 [params]
 

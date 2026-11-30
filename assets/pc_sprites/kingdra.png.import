@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfs7r4kxh50ag"
-path="res://.godot/imported/kingdra.png-44508cccf4d1525afd1e1fababb8e8e9.ctex"
+uid="uid://c2t5un83ug6cx"
+path="res://.godot/imported/KINGDRA.png-90146e5c25e9e605fd0925dafd009741.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kingdra.png"
-dest_files=["res://.godot/imported/kingdra.png-44508cccf4d1525afd1e1fababb8e8e9.ctex"]
+source_file="res://assets/pc_sprites/KINGDRA.png"
+dest_files=["res://.godot/imported/KINGDRA.png-90146e5c25e9e605fd0925dafd009741.ctex"]
 
 [params]
 

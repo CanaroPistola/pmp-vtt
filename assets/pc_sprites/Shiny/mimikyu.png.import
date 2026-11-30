@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cia01rg03i08w"
-path="res://.godot/imported/mimikyu.png-a548e1db2b3cc4f8e31c00c39dbd2950.ctex"
+uid="uid://do345ryxm5ibj"
+path="res://.godot/imported/MIMIKYU.png-a4bbc65cb2bafee4c50c48ee9cae7ae6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mimikyu.png"
-dest_files=["res://.godot/imported/mimikyu.png-a548e1db2b3cc4f8e31c00c39dbd2950.ctex"]
+source_file="res://assets/pc_sprites/shiny/MIMIKYU.png"
+dest_files=["res://.godot/imported/MIMIKYU.png-a4bbc65cb2bafee4c50c48ee9cae7ae6.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdlau20cbx653"
-path="res://.godot/imported/machamp.png-c280f7a9a15e36d1cc604c8958c397eb.ctex"
+uid="uid://ciasvf0x3gqk1"
+path="res://.godot/imported/MACHAMP.png-8a0e18244117d5af673a5564b75ef43e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/machamp.png"
-dest_files=["res://.godot/imported/machamp.png-c280f7a9a15e36d1cc604c8958c397eb.ctex"]
+source_file="res://assets/pc_sprites/shiny/MACHAMP.png"
+dest_files=["res://.godot/imported/MACHAMP.png-8a0e18244117d5af673a5564b75ef43e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs8g7dj2hfxae"
-path="res://.godot/imported/smoochum.png-1329d019f94389953173f7e8f9f7bda4.ctex"
+uid="uid://ddmh0i13l7hcg"
+path="res://.godot/imported/SMOOCHUM.png-5ae82d21d7d66b3e5701e093ad4e5855.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/smoochum.png"
-dest_files=["res://.godot/imported/smoochum.png-1329d019f94389953173f7e8f9f7bda4.ctex"]
+source_file="res://assets/pc_sprites/SMOOCHUM.png"
+dest_files=["res://.godot/imported/SMOOCHUM.png-5ae82d21d7d66b3e5701e093ad4e5855.ctex"]
 
 [params]
 

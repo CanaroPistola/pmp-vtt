@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvrc8ybbdodjj"
-path="res://.godot/imported/rayquaza.png-5ac9618b798a68a4f50c848eabc609b4.ctex"
+uid="uid://g5k8e4yx461j"
+path="res://.godot/imported/RAYQUAZA.png-c4623c51040b8c805a1ec017d8a78988.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rayquaza.png"
-dest_files=["res://.godot/imported/rayquaza.png-5ac9618b798a68a4f50c848eabc609b4.ctex"]
+source_file="res://assets/pc_sprites/RAYQUAZA.png"
+dest_files=["res://.godot/imported/RAYQUAZA.png-c4623c51040b8c805a1ec017d8a78988.ctex"]
 
 [params]
 

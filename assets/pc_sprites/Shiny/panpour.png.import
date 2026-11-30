@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://boido3t2jmi8l"
-path="res://.godot/imported/panpour.png-f29b1c290bfb766a55301aa2e3ddba26.ctex"
+uid="uid://dj1m5mlitec0s"
+path="res://.godot/imported/PANPOUR.png-3e7bbde402acf7c2f96af1866ae202e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/panpour.png"
-dest_files=["res://.godot/imported/panpour.png-f29b1c290bfb766a55301aa2e3ddba26.ctex"]
+source_file="res://assets/pc_sprites/shiny/PANPOUR.png"
+dest_files=["res://.godot/imported/PANPOUR.png-3e7bbde402acf7c2f96af1866ae202e9.ctex"]
 
 [params]
 

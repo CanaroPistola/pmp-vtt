@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ixuu74ygpek6"
-path="res://.godot/imported/donphan.png-0e5d6c56b5b00a7a2a532505e30bc479.ctex"
+uid="uid://bqwbshvhp733i"
+path="res://.godot/imported/DONPHAN.png-26954fdc230a255dcdf28e6646b676fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/donphan.png"
-dest_files=["res://.godot/imported/donphan.png-0e5d6c56b5b00a7a2a532505e30bc479.ctex"]
+source_file="res://assets/pc_sprites/DONPHAN.png"
+dest_files=["res://.godot/imported/DONPHAN.png-26954fdc230a255dcdf28e6646b676fd.ctex"]
 
 [params]
 

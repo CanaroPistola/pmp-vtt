@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddi4nhjoxanag"
-path="res://.godot/imported/sandslash.png-01d55649792e2cb154fcfc6ac90242f7.ctex"
+uid="uid://b0rkfoom0s1ym"
+path="res://.godot/imported/SANDSLASH.png-6f1c7e687a5cd5d7ad83e60b5076b202.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sandslash.png"
-dest_files=["res://.godot/imported/sandslash.png-01d55649792e2cb154fcfc6ac90242f7.ctex"]
+source_file="res://assets/pc_sprites/SANDSLASH.png"
+dest_files=["res://.godot/imported/SANDSLASH.png-6f1c7e687a5cd5d7ad83e60b5076b202.ctex"]
 
 [params]
 

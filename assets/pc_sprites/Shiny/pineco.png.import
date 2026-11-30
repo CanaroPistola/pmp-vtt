@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://77ax0xw0fbl4"
-path="res://.godot/imported/pineco.png-985e68b87717d4c067a9dfbd3de42031.ctex"
+uid="uid://bl1nb63ccbtyb"
+path="res://.godot/imported/PINECO.png-8cf055dc006688a284c8e63bd91daba3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pineco.png"
-dest_files=["res://.godot/imported/pineco.png-985e68b87717d4c067a9dfbd3de42031.ctex"]
+source_file="res://assets/pc_sprites/shiny/PINECO.png"
+dest_files=["res://.godot/imported/PINECO.png-8cf055dc006688a284c8e63bd91daba3.ctex"]
 
 [params]
 

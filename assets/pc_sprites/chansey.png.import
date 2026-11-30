@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oi347xko2dtw"
-path="res://.godot/imported/chansey.png-1fceb0e937c6cb7e3966bd2d8d147431.ctex"
+uid="uid://bqtkjtoruxi6l"
+path="res://.godot/imported/CHANSEY.png-4dd13e7b653b8ff846a370417e94d393.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/chansey.png"
-dest_files=["res://.godot/imported/chansey.png-1fceb0e937c6cb7e3966bd2d8d147431.ctex"]
+source_file="res://assets/pc_sprites/CHANSEY.png"
+dest_files=["res://.godot/imported/CHANSEY.png-4dd13e7b653b8ff846a370417e94d393.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnw08wi3lk5ll"
-path="res://.godot/imported/chesnaught.png-e8c2edfbf35f2fdc9f477c302346562a.ctex"
+uid="uid://b2q2b2k067aif"
+path="res://.godot/imported/CHESNAUGHT.png-e18428c5b3621f6a416395e96ae0f049.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/chesnaught.png"
-dest_files=["res://.godot/imported/chesnaught.png-e8c2edfbf35f2fdc9f477c302346562a.ctex"]
+source_file="res://assets/pc_sprites/CHESNAUGHT.png"
+dest_files=["res://.godot/imported/CHESNAUGHT.png-e18428c5b3621f6a416395e96ae0f049.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://osifsh0stt33"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dgbrdt0igy5dr"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_76q31"]
 
@@ -9,13 +9,16 @@ display_name = "Deoxys"
 id = "deoxys"
 types = Array[int]([10])
 sr = "15"
+size_category = "médio"
+size_meters = 1.7
 min_level = 15
 evolution_stage = 1
 armor_class = 15
 hit_points = 232
 hit_dice = "d12"
 movement = {
-0: 12.0
+0: 12.0,
+3: 10.5
 }
 attributes = {
 0: 15,
@@ -50,7 +53,8 @@ variant_data = {
 "Deoxys": {
 "diff": {},
 "display_name": "Deoxys",
-"is_default": true
+"is_default": true,
+"original_species": "Deoxys"
 },
 "Deoxys Forma de Ataque": {
 "diff": {
@@ -72,7 +76,8 @@ variant_data = {
 }
 },
 "display_name": "Deoxys Forma de Ataque",
-"is_default": false
+"is_default": false,
+"original_species": "Deoxys Forma de Ataque"
 },
 "Deoxys Forma de Defesa": {
 "diff": {
@@ -94,7 +99,8 @@ variant_data = {
 }
 },
 "display_name": "Deoxys Forma de Defesa",
-"is_default": false
+"is_default": false,
+"original_species": "Deoxys Forma de Defesa"
 },
 "Deoxys Forma de Velocidade": {
 "diff": {
@@ -116,6 +122,8 @@ variant_data = {
 }
 },
 "display_name": "Deoxys Forma de Velocidade",
-"is_default": false
+"is_default": false,
+"original_species": "Deoxys Forma de Velocidade"
 }
 }
+variant_permanent = false

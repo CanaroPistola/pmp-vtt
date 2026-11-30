@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx853ndx46vwc"
-path="res://.godot/imported/fletchling.png-daca47b4df634ce218a10b245aac2c50.ctex"
+uid="uid://dkfr76j4njt5l"
+path="res://.godot/imported/FLETCHLING.png-b594968d839883911a0faf7f35ed6fef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/fletchling.png"
-dest_files=["res://.godot/imported/fletchling.png-daca47b4df634ce218a10b245aac2c50.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLETCHLING.png"
+dest_files=["res://.godot/imported/FLETCHLING.png-b594968d839883911a0faf7f35ed6fef.ctex"]
 
 [params]
 

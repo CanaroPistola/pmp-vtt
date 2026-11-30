@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmjrfwn03gwfn"
-path="res://.godot/imported/servine.png-8bd96488b77480f6c0308af8e634df82.ctex"
+uid="uid://umsbyu2a8xi8"
+path="res://.godot/imported/SERVINE.png-3a143a45c85e9a4ebc9918c9baefea8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/servine.png"
-dest_files=["res://.godot/imported/servine.png-8bd96488b77480f6c0308af8e634df82.ctex"]
+source_file="res://assets/pc_sprites/shiny/SERVINE.png"
+dest_files=["res://.godot/imported/SERVINE.png-3a143a45c85e9a4ebc9918c9baefea8d.ctex"]
 
 [params]
 

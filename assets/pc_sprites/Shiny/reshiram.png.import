@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de3stc4advgrf"
-path="res://.godot/imported/reshiram.png-a02bfb185d298bfdb272551568d67fc0.ctex"
+uid="uid://bpcsyrsaajowa"
+path="res://.godot/imported/RESHIRAM.png-d45820cf4bc7f1a25e4c601d632bd7f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/reshiram.png"
-dest_files=["res://.godot/imported/reshiram.png-a02bfb185d298bfdb272551568d67fc0.ctex"]
+source_file="res://assets/pc_sprites/shiny/RESHIRAM.png"
+dest_files=["res://.godot/imported/RESHIRAM.png-d45820cf4bc7f1a25e4c601d632bd7f1.ctex"]
 
 [params]
 

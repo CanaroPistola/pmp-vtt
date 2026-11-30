@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://df5ekkqichfd4"
-path="res://.godot/imported/carvanha.png-a21674e4ae5922d530719f994c3931e4.ctex"
+uid="uid://we6mbq8oc4w5"
+path="res://.godot/imported/CARVANHA.png-91b4c3f6ad6a694d5d5f3a0f725e96d1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/carvanha.png"
-dest_files=["res://.godot/imported/carvanha.png-a21674e4ae5922d530719f994c3931e4.ctex"]
+source_file="res://assets/pc_sprites/CARVANHA.png"
+dest_files=["res://.godot/imported/CARVANHA.png-91b4c3f6ad6a694d5d5f3a0f725e96d1.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b3q5vidwyhcbb"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://sh20di1cv1in"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_q7pel"]
 
@@ -9,6 +9,8 @@ display_name = "Croconaw"
 id = "croconaw"
 types = Array[int]([2])
 sr = "5"
+size_category = "pequeno"
+size_meters = 1.1
 min_level = 5
 evolution_stage = 2
 armor_class = 15

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6avcdl3gi0gg"
-path="res://.godot/imported/thundurus.png-61dabbcb0c6dcb5a2c2571c42eb9aaa6.ctex"
+uid="uid://dmxpx5jb0ivga"
+path="res://.godot/imported/THUNDURUS.png-79d1a77973ed947e0238cf7f4b8f48b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/thundurus.png"
-dest_files=["res://.godot/imported/thundurus.png-61dabbcb0c6dcb5a2c2571c42eb9aaa6.ctex"]
+source_file="res://assets/pc_sprites/THUNDURUS.png"
+dest_files=["res://.godot/imported/THUNDURUS.png-79d1a77973ed947e0238cf7f4b8f48b6.ctex"]
 
 [params]
 

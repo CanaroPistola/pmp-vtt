@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv4dyc6by3mhe"
-path="res://.godot/imported/garbodor.png-3925cac0b8f95cc247d99276701dc6ea.ctex"
+uid="uid://cf2e8ehw56cm8"
+path="res://.godot/imported/GARBODOR.png-dfce1b6e789aff1e166b8de9737d982d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/garbodor.png"
-dest_files=["res://.godot/imported/garbodor.png-3925cac0b8f95cc247d99276701dc6ea.ctex"]
+source_file="res://assets/pc_sprites/GARBODOR.png"
+dest_files=["res://.godot/imported/GARBODOR.png-dfce1b6e789aff1e166b8de9737d982d.ctex"]
 
 [params]
 

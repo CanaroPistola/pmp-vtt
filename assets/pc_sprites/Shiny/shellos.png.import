@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b354p5xvqwiw2"
-path="res://.godot/imported/shellos.png-09015e6c49298b75683533d7a7a77318.ctex"
+uid="uid://h173oknksfp3"
+path="res://.godot/imported/SHELLOS.png-f3ffa52250814c9a7f951641c386ed93.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shellos.png"
-dest_files=["res://.godot/imported/shellos.png-09015e6c49298b75683533d7a7a77318.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHELLOS.png"
+dest_files=["res://.godot/imported/SHELLOS.png-f3ffa52250814c9a7f951641c386ed93.ctex"]
 
 [params]
 

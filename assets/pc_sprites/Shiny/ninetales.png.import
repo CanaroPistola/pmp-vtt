@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjv7honilnxrk"
-path="res://.godot/imported/ninetales.png-b0c1ceba25fe1feb5341604cb6c2f0d5.ctex"
+uid="uid://c5fdpnogvalam"
+path="res://.godot/imported/NINETALES.png-0fb35ec48b8dcaa3d0df9de9fa7a167f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ninetales.png"
-dest_files=["res://.godot/imported/ninetales.png-b0c1ceba25fe1feb5341604cb6c2f0d5.ctex"]
+source_file="res://assets/pc_sprites/shiny/NINETALES.png"
+dest_files=["res://.godot/imported/NINETALES.png-0fb35ec48b8dcaa3d0df9de9fa7a167f.ctex"]
 
 [params]
 

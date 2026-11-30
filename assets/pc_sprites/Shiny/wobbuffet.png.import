@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://htbkd08htlmr"
-path="res://.godot/imported/wobbuffet.png-c600c9fe2a78098f624be574e4ae3a0a.ctex"
+uid="uid://b35keblfebsu5"
+path="res://.godot/imported/WOBBUFFET.png-07435a5343c71a26478f4cea7a034b03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wobbuffet.png"
-dest_files=["res://.godot/imported/wobbuffet.png-c600c9fe2a78098f624be574e4ae3a0a.ctex"]
+source_file="res://assets/pc_sprites/shiny/WOBBUFFET.png"
+dest_files=["res://.godot/imported/WOBBUFFET.png-07435a5343c71a26478f4cea7a034b03.ctex"]
 
 [params]
 

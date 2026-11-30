@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlwxfrgte2kj1"
-path="res://.godot/imported/remoraid.png-cbe48f574a8d52cabcf29634b0d97202.ctex"
+uid="uid://beey51mx3sg7g"
+path="res://.godot/imported/REMORAID.png-1d1405ff3d5545c2bb967338aeb4e7f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/remoraid.png"
-dest_files=["res://.godot/imported/remoraid.png-cbe48f574a8d52cabcf29634b0d97202.ctex"]
+source_file="res://assets/pc_sprites/shiny/REMORAID.png"
+dest_files=["res://.godot/imported/REMORAID.png-1d1405ff3d5545c2bb967338aeb4e7f9.ctex"]
 
 [params]
 

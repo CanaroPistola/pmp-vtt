@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://lnvm84x3iu02"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://kpra7y6aflyx"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_fkhkc"]
 
@@ -9,6 +9,8 @@ display_name = "Morgrem"
 id = "morgrem"
 types = Array[int]([15, 17])
 sr = "3"
+size_category = "pequeno"
+size_meters = 0.8
 min_level = 5
 evolution_stage = 2
 armor_class = 13

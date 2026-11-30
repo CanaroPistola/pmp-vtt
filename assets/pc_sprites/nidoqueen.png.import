@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dujkwr4bwgytk"
-path="res://.godot/imported/nidoqueen.png-ec7569d1ecba294e1c3a1f4772ebfc3b.ctex"
+uid="uid://bc2bsglmp4qrt"
+path="res://.godot/imported/NIDOQUEEN.png-15f89ab037252094c7b876c3ff07916e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nidoqueen.png"
-dest_files=["res://.godot/imported/nidoqueen.png-ec7569d1ecba294e1c3a1f4772ebfc3b.ctex"]
+source_file="res://assets/pc_sprites/NIDOQUEEN.png"
+dest_files=["res://.godot/imported/NIDOQUEEN.png-15f89ab037252094c7b876c3ff07916e.ctex"]
 
 [params]
 

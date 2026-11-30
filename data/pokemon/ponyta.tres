@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dq0s54shtp5ri"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cw10ynm81o547"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_rt8le"]
 
@@ -9,6 +9,8 @@ display_name = "Ponyta"
 id = "ponyta"
 types = Array[int]([1])
 sr = "1/2"
+size_category = "pequeno"
+size_meters = 1.0
 evolution_stage = 1
 armor_class = 14
 hit_points = 18
@@ -51,7 +53,8 @@ variant_data = {
 "Ponyta": {
 "diff": {},
 "display_name": "Ponyta",
-"is_default": true
+"is_default": true,
+"original_species": "Ponyta"
 },
 "Ponyta de Galar": {
 "diff": {
@@ -74,9 +77,12 @@ variant_data = {
 "starting_moves": ["Growl", "Tackle"],
 "tms": ["tm_13", "tm_26", "tm_41", "tm_85", "tm_87", "tm_145", "tm_177", "tm_199", "tm_214", "tm_228", "tm_255", "tm_277"]
 },
+"size_category": "pequeno",
+"size_meters": 0.8,
 "types": [10]
 },
 "display_name": "Ponyta de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Ponyta de Galar"
 }
 }

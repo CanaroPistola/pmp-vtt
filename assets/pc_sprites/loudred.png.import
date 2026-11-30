@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dm5asn1ywewux"
-path="res://.godot/imported/loudred.png-45188b0d4ef22cb8598772a837be05cb.ctex"
+uid="uid://das14o2kxmlif"
+path="res://.godot/imported/LOUDRED.png-4360b48af9cadb252377402bfc646aaf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/loudred.png"
-dest_files=["res://.godot/imported/loudred.png-45188b0d4ef22cb8598772a837be05cb.ctex"]
+source_file="res://assets/pc_sprites/LOUDRED.png"
+dest_files=["res://.godot/imported/LOUDRED.png-4360b48af9cadb252377402bfc646aaf.ctex"]
 
 [params]
 

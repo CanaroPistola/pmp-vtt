@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcmw1sfu202jb"
-path="res://.godot/imported/dragonite.png-8ec7937b3b02803faea30d8097355d03.ctex"
+uid="uid://bsc1clfucau4b"
+path="res://.godot/imported/DRAGONITE.png-1c4b28d84351b379c0b18df9164587bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dragonite.png"
-dest_files=["res://.godot/imported/dragonite.png-8ec7937b3b02803faea30d8097355d03.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRAGONITE.png"
+dest_files=["res://.godot/imported/DRAGONITE.png-1c4b28d84351b379c0b18df9164587bf.ctex"]
 
 [params]
 

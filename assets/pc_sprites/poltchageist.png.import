@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl2pwqtk1ja4u"
-path="res://.godot/imported/poltchageist.png-b3f0e8761a402bdf576e323ccf881c47.ctex"
+uid="uid://cqns5jvs1mnmf"
+path="res://.godot/imported/POLTCHAGEIST.png-dc5da1bfd9571ab83394248ce64b3b15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/poltchageist.png"
-dest_files=["res://.godot/imported/poltchageist.png-b3f0e8761a402bdf576e323ccf881c47.ctex"]
+source_file="res://assets/pc_sprites/POLTCHAGEIST.png"
+dest_files=["res://.godot/imported/POLTCHAGEIST.png-dc5da1bfd9571ab83394248ce64b3b15.ctex"]
 
 [params]
 

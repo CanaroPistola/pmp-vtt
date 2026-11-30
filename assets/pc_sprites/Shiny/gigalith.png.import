@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://u3ohrskygmlo"
-path="res://.godot/imported/gigalith.png-a4e75dfa9136223ca396274cc573f2e2.ctex"
+uid="uid://dj3st6tkvumrl"
+path="res://.godot/imported/GIGALITH.png-6c74c5a2d8ebbaa8399d449fbbcc7801.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gigalith.png"
-dest_files=["res://.godot/imported/gigalith.png-a4e75dfa9136223ca396274cc573f2e2.ctex"]
+source_file="res://assets/pc_sprites/shiny/GIGALITH.png"
+dest_files=["res://.godot/imported/GIGALITH.png-6c74c5a2d8ebbaa8399d449fbbcc7801.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bq88vvxry6l54"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ctr4v0ym00jnc"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_vky7b"]
 
@@ -9,6 +9,8 @@ display_name = "Heliolisk"
 id = "heliolisk"
 types = Array[int]([3, 0])
 sr = "11"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 8
 evolution_stage = 2
 armor_class = 16

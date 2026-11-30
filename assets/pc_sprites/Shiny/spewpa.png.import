@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdv20x7ex7ah5"
-path="res://.godot/imported/spewpa.png-84881dea93adf70dede1fa6420ecbfcd.ctex"
+uid="uid://8s8uxfd521w5"
+path="res://.godot/imported/SPEWPA.png-9ec7583e597d238723425f73b5305059.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/spewpa.png"
-dest_files=["res://.godot/imported/spewpa.png-84881dea93adf70dede1fa6420ecbfcd.ctex"]
+source_file="res://assets/pc_sprites/shiny/SPEWPA.png"
+dest_files=["res://.godot/imported/SPEWPA.png-9ec7583e597d238723425f73b5305059.ctex"]
 
 [params]
 

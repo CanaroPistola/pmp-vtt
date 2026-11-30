@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ckiyibqbytf82"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cmd8wrjw1tqt4"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pkehm"]
 
@@ -9,12 +9,16 @@ display_name = "Dunsparce"
 id = "dunsparce"
 types = Array[int]([0])
 sr = "2"
+size_category = "médio"
+size_meters = 1.5
 evolution_stage = 1
 armor_class = 14
 hit_points = 20
 hit_dice = "d10"
 movement = {
-0: 9.0
+0: 9.0,
+3: 3.0,
+4: 6.0
 }
 attributes = {
 0: 15,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx5aabm5oilgt"
-path="res://.godot/imported/silvally.png-4ef24976afb7be3d309076071a53ab4b.ctex"
+uid="uid://dsqc2m5i8yqje"
+path="res://.godot/imported/SILVALLY.png-92542e388b6b4455b3dd3590885f94f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/silvally.png"
-dest_files=["res://.godot/imported/silvally.png-4ef24976afb7be3d309076071a53ab4b.ctex"]
+source_file="res://assets/pc_sprites/shiny/SILVALLY.png"
+dest_files=["res://.godot/imported/SILVALLY.png-92542e388b6b4455b3dd3590885f94f0.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btq71aeksplhl"
-path="res://.godot/imported/jumpluff.png-0da4cd22d590bcd20e9940ead1c0879a.ctex"
+uid="uid://cqxbl6x5qdsy3"
+path="res://.godot/imported/JUMPLUFF.png-a3fac2ddd1a96a691c1d1bcd2f26e09e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/jumpluff.png"
-dest_files=["res://.godot/imported/jumpluff.png-0da4cd22d590bcd20e9940ead1c0879a.ctex"]
+source_file="res://assets/pc_sprites/shiny/JUMPLUFF.png"
+dest_files=["res://.godot/imported/JUMPLUFF.png-a3fac2ddd1a96a691c1d1bcd2f26e09e.ctex"]
 
 [params]
 

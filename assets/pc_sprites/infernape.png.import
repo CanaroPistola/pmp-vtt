@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bifonotaohvxd"
-path="res://.godot/imported/infernape.png-6f7d59d2fbd31d495b2db718735a522d.ctex"
+uid="uid://tvc33dotk4bu"
+path="res://.godot/imported/INFERNAPE.png-4ec0fb4acd053b142123e32579c741ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/infernape.png"
-dest_files=["res://.godot/imported/infernape.png-6f7d59d2fbd31d495b2db718735a522d.ctex"]
+source_file="res://assets/pc_sprites/INFERNAPE.png"
+dest_files=["res://.godot/imported/INFERNAPE.png-4ec0fb4acd053b142123e32579c741ec.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlbjjthxjgdf3"
-path="res://.godot/imported/oricorio.png-bd7729dad8e8828018f4260b3a58c6b4.ctex"
+uid="uid://1l6p58g8t1l6"
+path="res://.godot/imported/ORICORIO.png-1c48a69229f89d2cd5945832aecb026d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/oricorio.png"
-dest_files=["res://.godot/imported/oricorio.png-bd7729dad8e8828018f4260b3a58c6b4.ctex"]
+source_file="res://assets/pc_sprites/ORICORIO.png"
+dest_files=["res://.godot/imported/ORICORIO.png-1c48a69229f89d2cd5945832aecb026d.ctex"]
 
 [params]
 

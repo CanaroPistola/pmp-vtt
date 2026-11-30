@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bf3evecyxsmxq"
-path="res://.godot/imported/sawsbuck.png-68866222802cb4d90b1258bb37cdeaf6.ctex"
+uid="uid://4wuw7yxcmkhf"
+path="res://.godot/imported/SAWSBUCK.png-e1405e20a2264c6a7986845c2f5c6fc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sawsbuck.png"
-dest_files=["res://.godot/imported/sawsbuck.png-68866222802cb4d90b1258bb37cdeaf6.ctex"]
+source_file="res://assets/pc_sprites/shiny/SAWSBUCK.png"
+dest_files=["res://.godot/imported/SAWSBUCK.png-e1405e20a2264c6a7986845c2f5c6fc5.ctex"]
 
 [params]
 

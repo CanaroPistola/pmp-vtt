@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxfxp86np4e40"
-path="res://.godot/imported/cresselia.png-6d91ba567fd530083f0e4e8ef03c010f.ctex"
+uid="uid://dapx8s77vl7st"
+path="res://.godot/imported/CRESSELIA.png-6fb8934cd064a08fb629fcc85c5e1e06.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cresselia.png"
-dest_files=["res://.godot/imported/cresselia.png-6d91ba567fd530083f0e4e8ef03c010f.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRESSELIA.png"
+dest_files=["res://.godot/imported/CRESSELIA.png-6fb8934cd064a08fb629fcc85c5e1e06.ctex"]
 
 [params]
 

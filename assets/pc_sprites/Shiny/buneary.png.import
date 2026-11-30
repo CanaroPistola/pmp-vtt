@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djyrg0o5jtv0m"
-path="res://.godot/imported/buneary.png-97ec21562f0727e5810297bb7b16ae52.ctex"
+uid="uid://oc2wgqp8ovs0"
+path="res://.godot/imported/BUNEARY.png-8ae36181a1f07df9e91dbc4e8b266b33.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/buneary.png"
-dest_files=["res://.godot/imported/buneary.png-97ec21562f0727e5810297bb7b16ae52.ctex"]
+source_file="res://assets/pc_sprites/shiny/BUNEARY.png"
+dest_files=["res://.godot/imported/BUNEARY.png-8ae36181a1f07df9e91dbc4e8b266b33.ctex"]
 
 [params]
 

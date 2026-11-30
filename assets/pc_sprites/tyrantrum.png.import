@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://r266v4iiaeyf"
-path="res://.godot/imported/tyrantrum.png-73d11faca89fdfb1946241733c31dd19.ctex"
+uid="uid://cj8oka31h6h44"
+path="res://.godot/imported/TYRANTRUM.png-940fa4a268ec13ab1425ed9209cbf695.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tyrantrum.png"
-dest_files=["res://.godot/imported/tyrantrum.png-73d11faca89fdfb1946241733c31dd19.ctex"]
+source_file="res://assets/pc_sprites/TYRANTRUM.png"
+dest_files=["res://.godot/imported/TYRANTRUM.png-940fa4a268ec13ab1425ed9209cbf695.ctex"]
 
 [params]
 

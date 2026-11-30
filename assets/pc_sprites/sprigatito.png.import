@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pk6lo1g0ywb5"
-path="res://.godot/imported/sprigatito.png-0d1f0ce003f8e2125b1cb47c686ee896.ctex"
+uid="uid://0jmqy0s25eub"
+path="res://.godot/imported/SPRIGATITO.png-ed3ccd08d61149d4622095b4e28d4463.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sprigatito.png"
-dest_files=["res://.godot/imported/sprigatito.png-0d1f0ce003f8e2125b1cb47c686ee896.ctex"]
+source_file="res://assets/pc_sprites/SPRIGATITO.png"
+dest_files=["res://.godot/imported/SPRIGATITO.png-ed3ccd08d61149d4622095b4e28d4463.ctex"]
 
 [params]
 

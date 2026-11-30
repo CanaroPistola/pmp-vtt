@@ -207,77 +207,83 @@ text = "+"
 [node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot1" unique_id=110338941]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Slot2" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=1685649421]
+[node name="Slot2" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=1864322789]
 custom_minimum_size = Vector2(68, 56)
 custom_maximum_size = Vector2(68, 56)
 layout_mode = 2
 
-[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot2" unique_id=493888500]
+[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot2" unique_id=1921986536]
 layout_mode = 2
 text = "+"
 
-[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot2" unique_id=690873891]
+[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot2" unique_id=1291872782]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Slot3" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=430596438]
+[node name="Slot3" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=2049063578]
 custom_minimum_size = Vector2(68, 56)
 custom_maximum_size = Vector2(68, 56)
 layout_mode = 2
 
-[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot3" unique_id=2110681436]
+[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot3" unique_id=523447642]
 layout_mode = 2
 text = "+"
 
-[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot3" unique_id=1999821896]
+[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot3" unique_id=956187294]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Slot4" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=493038352]
+[node name="Slot4" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=1189866191]
 custom_minimum_size = Vector2(68, 56)
 custom_maximum_size = Vector2(68, 56)
 layout_mode = 2
 
-[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot4" unique_id=156488472]
+[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot4" unique_id=9404560]
 layout_mode = 2
 text = "+"
 
-[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot4" unique_id=1288404527]
+[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot4" unique_id=1369288689]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Slot5" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=2140565974]
+[node name="Slot5" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=820226650]
 custom_minimum_size = Vector2(68, 56)
 custom_maximum_size = Vector2(68, 56)
 layout_mode = 2
 
-[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot5" unique_id=91563271]
+[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot5" unique_id=368992566]
 layout_mode = 2
 text = "+"
 
-[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot5" unique_id=1089908295]
+[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot5" unique_id=1632183816]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Slot6" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=320604984]
+[node name="Slot6" type="PanelContainer" parent="TabContainer/TrainerCard/TeamContainer" unique_id=911505136]
 custom_minimum_size = Vector2(68, 56)
 custom_maximum_size = Vector2(68, 56)
 layout_mode = 2
 
-[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot6" unique_id=882029995]
+[node name="Button" type="Button" parent="TabContainer/TrainerCard/TeamContainer/Slot6" unique_id=2120258003]
 layout_mode = 2
 text = "+"
 
-[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot6" unique_id=1923710910]
+[node name="TextureRect" type="TextureRect" parent="TabContainer/TrainerCard/TeamContainer/Slot6" unique_id=1081323457]
 layout_mode = 2
 mouse_filter = 2
-stretch_mode = 4
+expand_mode = 1
+stretch_mode = 5
 
 [node name="BadgesContainer" type="GridContainer" parent="TabContainer/TrainerCard" unique_id=1873814364]
 layout_mode = 1

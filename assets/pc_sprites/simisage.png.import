@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtdn6w4qvlkyw"
-path="res://.godot/imported/simisage.png-724acffeea15d991de71c8b68c0e8891.ctex"
+uid="uid://dkj4c1wytm8bn"
+path="res://.godot/imported/SIMISAGE.png-f210fa36008274056f778c3232e6331f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/simisage.png"
-dest_files=["res://.godot/imported/simisage.png-724acffeea15d991de71c8b68c0e8891.ctex"]
+source_file="res://assets/pc_sprites/SIMISAGE.png"
+dest_files=["res://.godot/imported/SIMISAGE.png-f210fa36008274056f778c3232e6331f.ctex"]
 
 [params]
 

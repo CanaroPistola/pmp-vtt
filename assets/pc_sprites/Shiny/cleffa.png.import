@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmnofuuuaam7t"
-path="res://.godot/imported/cleffa.png-263e6a2b812bc429cfb881e68f507ceb.ctex"
+uid="uid://bo6ko2cwdkm04"
+path="res://.godot/imported/CLEFFA.png-911ff45c97d24bdbb089dcfeee6d8acb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cleffa.png"
-dest_files=["res://.godot/imported/cleffa.png-263e6a2b812bc429cfb881e68f507ceb.ctex"]
+source_file="res://assets/pc_sprites/shiny/CLEFFA.png"
+dest_files=["res://.godot/imported/CLEFFA.png-911ff45c97d24bdbb089dcfeee6d8acb.ctex"]
 
 [params]
 

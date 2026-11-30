@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://k401xnfopypi"
-path="res://.godot/imported/honedge.png-ecf9654359e4c471f216fa6cdfbbf255.ctex"
+uid="uid://0i8hsk8ivyad"
+path="res://.godot/imported/HONEDGE.png-f2ea178e5067ce02ac0c9cbe54b61168.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/honedge.png"
-dest_files=["res://.godot/imported/honedge.png-ecf9654359e4c471f216fa6cdfbbf255.ctex"]
+source_file="res://assets/pc_sprites/HONEDGE.png"
+dest_files=["res://.godot/imported/HONEDGE.png-f2ea178e5067ce02ac0c9cbe54b61168.ctex"]
 
 [params]
 

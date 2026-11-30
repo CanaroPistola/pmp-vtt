@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crdqmvcbkyi5x"
-path="res://.godot/imported/skarmory.png-c3d71cd00bf7a44449d3086346a93942.ctex"
+uid="uid://bs7r2af68wdeh"
+path="res://.godot/imported/SKARMORY.png-17ef2ae0b992a8a0d0c4709b958f05a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/skarmory.png"
-dest_files=["res://.godot/imported/skarmory.png-c3d71cd00bf7a44449d3086346a93942.ctex"]
+source_file="res://assets/pc_sprites/shiny/SKARMORY.png"
+dest_files=["res://.godot/imported/SKARMORY.png-17ef2ae0b992a8a0d0c4709b958f05a0.ctex"]
 
 [params]
 

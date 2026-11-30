@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bimahvnxyykr8"
-path="res://.godot/imported/scizor.png-589d969ba8822e00f500102d4d1041c5.ctex"
+uid="uid://cc6suqpmyqjet"
+path="res://.godot/imported/SCIZOR.png-3e42fd52aa9dbfebdcb6b12a02644150.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/scizor.png"
-dest_files=["res://.godot/imported/scizor.png-589d969ba8822e00f500102d4d1041c5.ctex"]
+source_file="res://assets/pc_sprites/shiny/SCIZOR.png"
+dest_files=["res://.godot/imported/SCIZOR.png-3e42fd52aa9dbfebdcb6b12a02644150.ctex"]
 
 [params]
 

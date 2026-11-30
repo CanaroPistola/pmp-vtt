@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dh3arnk5ln0fb"
-path="res://.godot/imported/klink.png-33df1fd6166a730220f4382d09bde9fc.ctex"
+uid="uid://7ac5igrj4ui0"
+path="res://.godot/imported/KLINK.png-1c4948ac0d058242955ff5bf7aaac97c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/klink.png"
-dest_files=["res://.godot/imported/klink.png-33df1fd6166a730220f4382d09bde9fc.ctex"]
+source_file="res://assets/pc_sprites/KLINK.png"
+dest_files=["res://.godot/imported/KLINK.png-1c4948ac0d058242955ff5bf7aaac97c.ctex"]
 
 [params]
 

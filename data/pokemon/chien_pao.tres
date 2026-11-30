@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://k1fq1r3qw25c"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c0vdfgmg74m0f"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_skguf"]
 
@@ -9,6 +9,8 @@ display_name = "Chien-Pao"
 id = "chien_pao"
 types = Array[int]([15, 5])
 sr = "14"
+size_category = "médio"
+size_meters = 1.9
 min_level = 15
 evolution_stage = 1
 armor_class = 16

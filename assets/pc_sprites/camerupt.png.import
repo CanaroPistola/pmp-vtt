@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsburvxpvvwrs"
-path="res://.godot/imported/camerupt.png-44e9d183517d08e86af8b03700792c3d.ctex"
+uid="uid://dpuafjbtut2gu"
+path="res://.godot/imported/CAMERUPT.png-fa1c5135a498dbf1ca3b58682bb96afc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/camerupt.png"
-dest_files=["res://.godot/imported/camerupt.png-44e9d183517d08e86af8b03700792c3d.ctex"]
+source_file="res://assets/pc_sprites/CAMERUPT.png"
+dest_files=["res://.godot/imported/CAMERUPT.png-fa1c5135a498dbf1ca3b58682bb96afc.ctex"]
 
 [params]
 

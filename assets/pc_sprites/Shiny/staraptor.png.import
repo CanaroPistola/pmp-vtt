@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctbm3wpvsyurj"
-path="res://.godot/imported/staraptor.png-bb121ac6f3b571df74c32e323c7197a3.ctex"
+uid="uid://b7tttcwx2kc0"
+path="res://.godot/imported/STARAPTOR.png-89c96656db983c9e0fed9b60ef53e106.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/staraptor.png"
-dest_files=["res://.godot/imported/staraptor.png-bb121ac6f3b571df74c32e323c7197a3.ctex"]
+source_file="res://assets/pc_sprites/shiny/STARAPTOR.png"
+dest_files=["res://.godot/imported/STARAPTOR.png-89c96656db983c9e0fed9b60ef53e106.ctex"]
 
 [params]
 

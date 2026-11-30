@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brr5r8h0i158r"
-path="res://.godot/imported/crawdaunt.png-00b2ac96a59360bd976897429a178112.ctex"
+uid="uid://dyfsfxj27rk4q"
+path="res://.godot/imported/CRAWDAUNT.png-3c309d8b1ec4ee78c8b8348c6eee964b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/crawdaunt.png"
-dest_files=["res://.godot/imported/crawdaunt.png-00b2ac96a59360bd976897429a178112.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRAWDAUNT.png"
+dest_files=["res://.godot/imported/CRAWDAUNT.png-3c309d8b1ec4ee78c8b8348c6eee964b.ctex"]
 
 [params]
 

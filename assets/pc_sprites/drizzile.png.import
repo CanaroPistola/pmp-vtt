@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4n636ofobjvc"
-path="res://.godot/imported/drizzile.png-dbdab490a215fb9bf2c935f5cabdeb97.ctex"
+uid="uid://dkn5ivfsihsdu"
+path="res://.godot/imported/DRIZZILE.png-300d152128f1d1e7c192054c2f6e02fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drizzile.png"
-dest_files=["res://.godot/imported/drizzile.png-dbdab490a215fb9bf2c935f5cabdeb97.ctex"]
+source_file="res://assets/pc_sprites/DRIZZILE.png"
+dest_files=["res://.godot/imported/DRIZZILE.png-300d152128f1d1e7c192054c2f6e02fc.ctex"]
 
 [params]
 

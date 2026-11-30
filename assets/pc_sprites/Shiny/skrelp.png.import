@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bilvluhsy7dmx"
-path="res://.godot/imported/skrelp.png-ca550c89f6d181cc4b7c47d677e06ba4.ctex"
+uid="uid://xnip5myj3myn"
+path="res://.godot/imported/SKRELP.png-0500038f2a2b26af1714e39a994bb704.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/skrelp.png"
-dest_files=["res://.godot/imported/skrelp.png-ca550c89f6d181cc4b7c47d677e06ba4.ctex"]
+source_file="res://assets/pc_sprites/shiny/SKRELP.png"
+dest_files=["res://.godot/imported/SKRELP.png-0500038f2a2b26af1714e39a994bb704.ctex"]
 
 [params]
 

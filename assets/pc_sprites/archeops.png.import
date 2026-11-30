@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfyyi440jtlll"
-path="res://.godot/imported/archeops.png-589543c2f965fc1887bc122b14e1961a.ctex"
+uid="uid://df3755mxic2uj"
+path="res://.godot/imported/ARCHEOPS.png-33ead8cd4ed5b86b68426bc4c9ae51ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/archeops.png"
-dest_files=["res://.godot/imported/archeops.png-589543c2f965fc1887bc122b14e1961a.ctex"]
+source_file="res://assets/pc_sprites/ARCHEOPS.png"
+dest_files=["res://.godot/imported/ARCHEOPS.png-33ead8cd4ed5b86b68426bc4c9ae51ca.ctex"]
 
 [params]
 

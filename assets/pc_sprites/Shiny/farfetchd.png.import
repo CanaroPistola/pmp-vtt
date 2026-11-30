@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds7palegyrnbo"
-path="res://.godot/imported/farfetchd.png-f28678d2a0a91b8cbf7fe817f1a15117.ctex"
+uid="uid://csda3wfij5tpd"
+path="res://.godot/imported/FARFETCHD.png-aaffefd59fef924263ccc0f6bea0f956.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/farfetchd.png"
-dest_files=["res://.godot/imported/farfetchd.png-f28678d2a0a91b8cbf7fe817f1a15117.ctex"]
+source_file="res://assets/pc_sprites/shiny/FARFETCHD.png"
+dest_files=["res://.godot/imported/FARFETCHD.png-aaffefd59fef924263ccc0f6bea0f956.ctex"]
 
 [params]
 

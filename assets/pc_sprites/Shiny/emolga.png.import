@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c18jir8qgulsj"
-path="res://.godot/imported/emolga.png-004bacb8fe97edc20f0924e3a002bacc.ctex"
+uid="uid://kij3boe60ugy"
+path="res://.godot/imported/EMOLGA.png-f6c118e82a88f8aa15bbb30a3d03bd8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/emolga.png"
-dest_files=["res://.godot/imported/emolga.png-004bacb8fe97edc20f0924e3a002bacc.ctex"]
+source_file="res://assets/pc_sprites/shiny/EMOLGA.png"
+dest_files=["res://.godot/imported/EMOLGA.png-f6c118e82a88f8aa15bbb30a3d03bd8a.ctex"]
 
 [params]
 

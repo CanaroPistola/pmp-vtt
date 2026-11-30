@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://du1hci7rhbqh1"
-path="res://.godot/imported/bulbasaur.png-2ab09f3d12898dcd6b15e34326c876a9.ctex"
+uid="uid://bwqx2c8vsqnu6"
+path="res://.godot/imported/BULBASAUR.png-d6e482be15d5de10a2c369c7a9b329b1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bulbasaur.png"
-dest_files=["res://.godot/imported/bulbasaur.png-2ab09f3d12898dcd6b15e34326c876a9.ctex"]
+source_file="res://assets/pc_sprites/shiny/BULBASAUR.png"
+dest_files=["res://.godot/imported/BULBASAUR.png-d6e482be15d5de10a2c369c7a9b329b1.ctex"]
 
 [params]
 

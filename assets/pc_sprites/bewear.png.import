@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6j32ot1ya18e"
-path="res://.godot/imported/bewear.png-54a939ae2227dd4e60e535d5635aa179.ctex"
+uid="uid://fcq8lmonmxqh"
+path="res://.godot/imported/BEWEAR.png-1409cd078a86a1f596805ff5e33a16f5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bewear.png"
-dest_files=["res://.godot/imported/bewear.png-54a939ae2227dd4e60e535d5635aa179.ctex"]
+source_file="res://assets/pc_sprites/BEWEAR.png"
+dest_files=["res://.godot/imported/BEWEAR.png-1409cd078a86a1f596805ff5e33a16f5.ctex"]
 
 [params]
 

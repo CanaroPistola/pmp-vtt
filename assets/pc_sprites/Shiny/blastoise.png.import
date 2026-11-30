@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbfoby16465pw"
-path="res://.godot/imported/blastoise.png-cffff06873c41f0474d4e6d5afc2a989.ctex"
+uid="uid://blur807c0xf76"
+path="res://.godot/imported/BLASTOISE.png-1a72f63a348a404ee612df1cc51cc9b4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/blastoise.png"
-dest_files=["res://.godot/imported/blastoise.png-cffff06873c41f0474d4e6d5afc2a989.ctex"]
+source_file="res://assets/pc_sprites/shiny/BLASTOISE.png"
+dest_files=["res://.godot/imported/BLASTOISE.png-1a72f63a348a404ee612df1cc51cc9b4.ctex"]
 
 [params]
 

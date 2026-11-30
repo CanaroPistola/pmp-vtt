@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx8nryd47x25r"
-path="res://.godot/imported/indeedee.png-8f1166a4b2cf20aeb270b02f44d32cee.ctex"
+uid="uid://bq4yidjhx48n5"
+path="res://.godot/imported/INDEEDEE.png-f5bcb45584c2ae1405563e5ba03ee9b8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/indeedee.png"
-dest_files=["res://.godot/imported/indeedee.png-8f1166a4b2cf20aeb270b02f44d32cee.ctex"]
+source_file="res://assets/pc_sprites/INDEEDEE.png"
+dest_files=["res://.godot/imported/INDEEDEE.png-f5bcb45584c2ae1405563e5ba03ee9b8.ctex"]
 
 [params]
 

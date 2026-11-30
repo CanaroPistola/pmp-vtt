@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d36yye8on5yxl"
-path="res://.godot/imported/dragapult.png-b9cde1df2c617a50a1a0ce8d49350b9b.ctex"
+uid="uid://ep8nhe60sbdo"
+path="res://.godot/imported/DRAGAPULT.png-09b9dc3a031c47c194c849f551f23446.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dragapult.png"
-dest_files=["res://.godot/imported/dragapult.png-b9cde1df2c617a50a1a0ce8d49350b9b.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRAGAPULT.png"
+dest_files=["res://.godot/imported/DRAGAPULT.png-09b9dc3a031c47c194c849f551f23446.ctex"]
 
 [params]
 

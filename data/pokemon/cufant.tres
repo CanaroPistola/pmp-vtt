@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://eldgq3tqldvg"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://gkhila0xnl6a"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_q22py"]
 
@@ -9,6 +9,8 @@ display_name = "Cufant"
 id = "cufant"
 types = Array[int]([16])
 sr = "4"
+size_category = "médio"
+size_meters = 1.2
 evolution_stage = 1
 armor_class = 12
 hit_points = 17

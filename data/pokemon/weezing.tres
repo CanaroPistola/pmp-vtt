@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c2ulkea1no3hb"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dy21kaikc4eau"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_homkl"]
 
@@ -9,11 +9,16 @@ display_name = "Weezing"
 id = "weezing"
 types = Array[int]([7])
 sr = "10"
+size_category = "médio"
+size_meters = 1.2
 min_level = 8
 evolution_stage = 2
 armor_class = 16
 hit_points = 88
 hit_dice = "d10"
+movement = {
+3: 9.0
+}
 attributes = {
 0: 16,
 1: 14,
@@ -48,7 +53,8 @@ variant_data = {
 "Weezing": {
 "diff": {},
 "display_name": "Weezing",
-"is_default": true
+"is_default": true,
+"original_species": "Weezing"
 },
 "Weezing de Galar": {
 "diff": {
@@ -70,9 +76,12 @@ variant_data = {
 "starting_moves": ["Aromatic Mist", "Defog", "Double Hit", "Haze", "Heat Wave", "Poison Gas", "Smog", "Smokescreen", "Strange Steam", "Tackle"],
 "tms": ["tm_1", "tm_12", "tm_13", "tm_25", "tm_31", "tm_47", "tm_51", "tm_52", "tm_53", "tm_59", "tm_83", "tm_87", "tm_91", "tm_97", "tm_113", "tm_120", "tm_121", "tm_124", "tm_127", "tm_136", "tm_172", "tm_173", "tm_183", "tm_184", "tm_186", "tm_190", "tm_199", "tm_200", "tm_209", "tm_214", "tm_228", "tm_234", "tm_236", "tm_239", "tm_240", "tm_248", "tm_249", "tm_250", "tm_255", "tm_261", "tm_270", "tm_271", "tm_282", "tm_283", "tm_286", "tm_288", "tm_290", "tm_294", "tm_296", "tm_297", "tm_307", "tm_316", "tm_317"]
 },
+"size_category": "grande",
+"size_meters": 3.0,
 "types": [7, 17]
 },
 "display_name": "Weezing de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Weezing de Galar"
 }
 }

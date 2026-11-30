@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cabxb18pt8vuh"
-path="res://.godot/imported/persian.png-71a5f09fc922564c2fd219a7edd6a841.ctex"
+uid="uid://dwyacnvf7svu"
+path="res://.godot/imported/PERSIAN.png-9a4dc4a474b5de9e929ffb5824feb68d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/persian.png"
-dest_files=["res://.godot/imported/persian.png-71a5f09fc922564c2fd219a7edd6a841.ctex"]
+source_file="res://assets/pc_sprites/shiny/PERSIAN.png"
+dest_files=["res://.godot/imported/PERSIAN.png-9a4dc4a474b5de9e929ffb5824feb68d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://su7xf8vuwvfy"
-path="res://.godot/imported/sewaddle.png-e40c06b82f72c8b9579fd7908c44a01a.ctex"
+uid="uid://clwv1rn8ec347"
+path="res://.godot/imported/SEWADDLE.png-8cf3c7419ba2b331b3bf85e77af5567d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sewaddle.png"
-dest_files=["res://.godot/imported/sewaddle.png-e40c06b82f72c8b9579fd7908c44a01a.ctex"]
+source_file="res://assets/pc_sprites/SEWADDLE.png"
+dest_files=["res://.godot/imported/SEWADDLE.png-8cf3c7419ba2b331b3bf85e77af5567d.ctex"]
 
 [params]
 

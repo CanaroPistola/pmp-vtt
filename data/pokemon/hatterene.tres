@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://hc688rx7b3ok"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cxsq27yjvskm"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_drdbk"]
 
@@ -9,6 +9,8 @@ display_name = "Hatterene"
 id = "hatterene"
 types = Array[int]([10, 17])
 sr = "13"
+size_category = "médio"
+size_meters = 2.1
 min_level = 10
 evolution_stage = 3
 armor_class = 16

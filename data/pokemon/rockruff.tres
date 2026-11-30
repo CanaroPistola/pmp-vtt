@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b2fejk1ba88ng"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cpn6wc5034vk2"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_aor40"]
 
@@ -9,6 +9,8 @@ display_name = "Rockruff"
 id = "rockruff"
 types = Array[int]([12])
 sr = "1/2"
+size_category = "miúdo"
+size_meters = 0.5
 evolution_stage = 1
 armor_class = 12
 hit_points = 17

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3qick6fpjffh"
-path="res://.godot/imported/terrakion.png-04019406709b222cac7de9b6345012f7.ctex"
+uid="uid://cu4m37exi0ghg"
+path="res://.godot/imported/TERRAKION.png-eb4b27c07b8c1379852541a11a12fc0f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/terrakion.png"
-dest_files=["res://.godot/imported/terrakion.png-04019406709b222cac7de9b6345012f7.ctex"]
+source_file="res://assets/pc_sprites/shiny/TERRAKION.png"
+dest_files=["res://.godot/imported/TERRAKION.png-eb4b27c07b8c1379852541a11a12fc0f.ctex"]
 
 [params]
 

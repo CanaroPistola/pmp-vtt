@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cc4kj3p0foqk1"
-path="res://.godot/imported/piloswine.png-4ceaab31e2daca16b65f864f3aede48f.ctex"
+uid="uid://c4pf1nni4607h"
+path="res://.godot/imported/PILOSWINE.png-20593de8416b39012b2f40e6704c9493.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/piloswine.png"
-dest_files=["res://.godot/imported/piloswine.png-4ceaab31e2daca16b65f864f3aede48f.ctex"]
+source_file="res://assets/pc_sprites/shiny/PILOSWINE.png"
+dest_files=["res://.godot/imported/PILOSWINE.png-20593de8416b39012b2f40e6704c9493.ctex"]
 
 [params]
 

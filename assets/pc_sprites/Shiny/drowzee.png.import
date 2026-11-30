@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt6b6rw3fxknc"
-path="res://.godot/imported/drowzee.png-1e051b3045d7ef6ddba8b57501a373ef.ctex"
+uid="uid://bpfdk8kh7qq7k"
+path="res://.godot/imported/DROWZEE.png-e1dc350552f150eee4ba20fc6bdd845c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/drowzee.png"
-dest_files=["res://.godot/imported/drowzee.png-1e051b3045d7ef6ddba8b57501a373ef.ctex"]
+source_file="res://assets/pc_sprites/shiny/DROWZEE.png"
+dest_files=["res://.godot/imported/DROWZEE.png-e1dc350552f150eee4ba20fc6bdd845c.ctex"]
 
 [params]
 

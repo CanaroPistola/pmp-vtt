@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6ihoxp8k5lf1"
-path="res://.godot/imported/vikavolt.png-5a607a042385fa62b49e77e590389d40.ctex"
+uid="uid://djnnossyq682t"
+path="res://.godot/imported/VIKAVOLT.png-e9785fa8e54aba50490e9e4a32fd94c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vikavolt.png"
-dest_files=["res://.godot/imported/vikavolt.png-5a607a042385fa62b49e77e590389d40.ctex"]
+source_file="res://assets/pc_sprites/shiny/VIKAVOLT.png"
+dest_files=["res://.godot/imported/VIKAVOLT.png-e9785fa8e54aba50490e9e4a32fd94c1.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dar3mssm3ails"
-path="res://.godot/imported/arrokuda.png-6288fd92dbe68dccc7a326667e7ad15b.ctex"
+uid="uid://bnd7p7qitkj2d"
+path="res://.godot/imported/ARROKUDA.png-d80079e80f29d0b4418d644c50d70a2f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/arrokuda.png"
-dest_files=["res://.godot/imported/arrokuda.png-6288fd92dbe68dccc7a326667e7ad15b.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARROKUDA.png"
+dest_files=["res://.godot/imported/ARROKUDA.png-d80079e80f29d0b4418d644c50d70a2f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biptclml4bnp2"
-path="res://.godot/imported/qwilfish.png-fc283144a6e1d4e01869971274c0ce70.ctex"
+uid="uid://6nyldx524t43"
+path="res://.godot/imported/QWILFISH.png-8cc9498ed2892333c6377da156f063bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/qwilfish.png"
-dest_files=["res://.godot/imported/qwilfish.png-fc283144a6e1d4e01869971274c0ce70.ctex"]
+source_file="res://assets/pc_sprites/shiny/QWILFISH.png"
+dest_files=["res://.godot/imported/QWILFISH.png-8cc9498ed2892333c6377da156f063bd.ctex"]
 
 [params]
 

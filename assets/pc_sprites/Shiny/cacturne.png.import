@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5bl87kabygo2"
-path="res://.godot/imported/cacturne.png-ba97ba808aea070d8e2a18d2dcded12f.ctex"
+uid="uid://c0t5vigej46my"
+path="res://.godot/imported/CACTURNE.png-6d07dfe2f7e5366a3a6809d0e4a357a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cacturne.png"
-dest_files=["res://.godot/imported/cacturne.png-ba97ba808aea070d8e2a18d2dcded12f.ctex"]
+source_file="res://assets/pc_sprites/shiny/CACTURNE.png"
+dest_files=["res://.godot/imported/CACTURNE.png-6d07dfe2f7e5366a3a6809d0e4a357a2.ctex"]
 
 [params]
 

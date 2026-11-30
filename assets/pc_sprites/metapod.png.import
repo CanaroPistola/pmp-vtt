@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjim8mnevby6l"
-path="res://.godot/imported/metapod.png-7a36463a2178155a88eca10c16ac4090.ctex"
+uid="uid://dldw5ek3k5fva"
+path="res://.godot/imported/METAPOD.png-dfe556b0d0b5e4a569f2fd3b32a4b216.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/metapod.png"
-dest_files=["res://.godot/imported/metapod.png-7a36463a2178155a88eca10c16ac4090.ctex"]
+source_file="res://assets/pc_sprites/METAPOD.png"
+dest_files=["res://.godot/imported/METAPOD.png-dfe556b0d0b5e4a569f2fd3b32a4b216.ctex"]
 
 [params]
 

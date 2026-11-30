@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccp4bpfan83gq"
-path="res://.godot/imported/meowth.png-a9cd3de6ed9e30c42b1c14d57c853f4d.ctex"
+uid="uid://cnil8duoud8ns"
+path="res://.godot/imported/MEOWTH.png-05f05af7c25d958b27c510e5d58967e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/meowth.png"
-dest_files=["res://.godot/imported/meowth.png-a9cd3de6ed9e30c42b1c14d57c853f4d.ctex"]
+source_file="res://assets/pc_sprites/shiny/MEOWTH.png"
+dest_files=["res://.godot/imported/MEOWTH.png-05f05af7c25d958b27c510e5d58967e0.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt63ssuh72v3c"
-path="res://.godot/imported/omanyte.png-81e0ae7f68a754c40b9dea5b277ba8d0.ctex"
+uid="uid://yhl3btnhu1fs"
+path="res://.godot/imported/OMANYTE.png-42453cf765c811359ec760fbb0933b00.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/omanyte.png"
-dest_files=["res://.godot/imported/omanyte.png-81e0ae7f68a754c40b9dea5b277ba8d0.ctex"]
+source_file="res://assets/pc_sprites/OMANYTE.png"
+dest_files=["res://.godot/imported/OMANYTE.png-42453cf765c811359ec760fbb0933b00.ctex"]
 
 [params]
 

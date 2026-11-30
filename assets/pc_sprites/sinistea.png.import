@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdatax1sofaij"
-path="res://.godot/imported/sinistea.png-34c980f4142e91fed1d9babe9b78e075.ctex"
+uid="uid://cusxec08jnl5"
+path="res://.godot/imported/SINISTEA.png-f14e827dd292ffdc17cd84b964bc1d12.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sinistea.png"
-dest_files=["res://.godot/imported/sinistea.png-34c980f4142e91fed1d9babe9b78e075.ctex"]
+source_file="res://assets/pc_sprites/SINISTEA.png"
+dest_files=["res://.godot/imported/SINISTEA.png-f14e827dd292ffdc17cd84b964bc1d12.ctex"]
 
 [params]
 

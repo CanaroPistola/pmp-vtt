@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmoo2wellpjtx"
-path="res://.godot/imported/glaceon.png-796948a6a992e8b5403ea3476b63583b.ctex"
+uid="uid://c32qyddiisxw0"
+path="res://.godot/imported/GLACEON.png-4718a403eee329268da93e0aa7dec577.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/glaceon.png"
-dest_files=["res://.godot/imported/glaceon.png-796948a6a992e8b5403ea3476b63583b.ctex"]
+source_file="res://assets/pc_sprites/GLACEON.png"
+dest_files=["res://.godot/imported/GLACEON.png-4718a403eee329268da93e0aa7dec577.ctex"]
 
 [params]
 

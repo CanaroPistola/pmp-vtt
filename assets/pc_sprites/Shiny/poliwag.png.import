@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjtigop45pd43"
-path="res://.godot/imported/poliwag.png-b8102bf5db891f07c21592e1660d6552.ctex"
+uid="uid://cydkkrj7dfr6w"
+path="res://.godot/imported/POLIWAG.png-6ab4a01bcd9cc09078f6f77cf1828f62.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/poliwag.png"
-dest_files=["res://.godot/imported/poliwag.png-b8102bf5db891f07c21592e1660d6552.ctex"]
+source_file="res://assets/pc_sprites/shiny/POLIWAG.png"
+dest_files=["res://.godot/imported/POLIWAG.png-6ab4a01bcd9cc09078f6f77cf1828f62.ctex"]
 
 [params]
 

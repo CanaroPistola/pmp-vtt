@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4oc0keitjnen"
-path="res://.godot/imported/combusken.png-752695173175ff20aa44d884463e9717.ctex"
+uid="uid://c18fguni053sc"
+path="res://.godot/imported/COMBUSKEN.png-e16f2cd843f48111aad395d2e30672f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/combusken.png"
-dest_files=["res://.godot/imported/combusken.png-752695173175ff20aa44d884463e9717.ctex"]
+source_file="res://assets/pc_sprites/shiny/COMBUSKEN.png"
+dest_files=["res://.godot/imported/COMBUSKEN.png-e16f2cd843f48111aad395d2e30672f4.ctex"]
 
 [params]
 

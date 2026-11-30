@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4euio0aoan8v"
-path="res://.godot/imported/aron.png-cd01e2e1710f525a2de1c4eb39c457eb.ctex"
+uid="uid://dituxpf7s6ymy"
+path="res://.godot/imported/ARON.png-c5f4588e72e774cd75ee166877963a16.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/aron.png"
-dest_files=["res://.godot/imported/aron.png-cd01e2e1710f525a2de1c4eb39c457eb.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARON.png"
+dest_files=["res://.godot/imported/ARON.png-c5f4588e72e774cd75ee166877963a16.ctex"]
 
 [params]
 

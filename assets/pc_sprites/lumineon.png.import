@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxoi7kyk7l6m"
-path="res://.godot/imported/lumineon.png-155c6d651b92399046ac9ba9fd2ea21b.ctex"
+uid="uid://bpi4aqojfik7r"
+path="res://.godot/imported/LUMINEON.png-24c8b6727e1a30a0d2345d3a6829c8de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lumineon.png"
-dest_files=["res://.godot/imported/lumineon.png-155c6d651b92399046ac9ba9fd2ea21b.ctex"]
+source_file="res://assets/pc_sprites/LUMINEON.png"
+dest_files=["res://.godot/imported/LUMINEON.png-24c8b6727e1a30a0d2345d3a6829c8de.ctex"]
 
 [params]
 

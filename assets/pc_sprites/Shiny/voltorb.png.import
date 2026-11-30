@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh66klhdalfim"
-path="res://.godot/imported/voltorb.png-f3ae3f087c8b079d24cdb5d5feabd936.ctex"
+uid="uid://hdutxoqwpno1"
+path="res://.godot/imported/VOLTORB.png-1fcb66d507cbcd56ec7bf09e3986f447.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/voltorb.png"
-dest_files=["res://.godot/imported/voltorb.png-f3ae3f087c8b079d24cdb5d5feabd936.ctex"]
+source_file="res://assets/pc_sprites/shiny/VOLTORB.png"
+dest_files=["res://.godot/imported/VOLTORB.png-1fcb66d507cbcd56ec7bf09e3986f447.ctex"]
 
 [params]
 

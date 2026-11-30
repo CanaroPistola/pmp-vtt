@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cr5aojvouvgdx"
-path="res://.godot/imported/lokix.png-08c218007ff52eda163b56df3015de4c.ctex"
+uid="uid://bqtvwbkq7kagj"
+path="res://.godot/imported/LOKIX.png-8ebd0caacee3e214e28b804b5dad2679.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lokix.png"
-dest_files=["res://.godot/imported/lokix.png-08c218007ff52eda163b56df3015de4c.ctex"]
+source_file="res://assets/pc_sprites/LOKIX.png"
+dest_files=["res://.godot/imported/LOKIX.png-8ebd0caacee3e214e28b804b5dad2679.ctex"]
 
 [params]
 

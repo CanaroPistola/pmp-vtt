@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tr0e3m8cqf3q"
-path="res://.godot/imported/forretress.png-85392c49155d7add73ab78e1b0cd794e.ctex"
+uid="uid://gawfrcj0ut5"
+path="res://.godot/imported/FORRETRESS.png-719ae7adfb81a138be90a4e7e7991482.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/forretress.png"
-dest_files=["res://.godot/imported/forretress.png-85392c49155d7add73ab78e1b0cd794e.ctex"]
+source_file="res://assets/pc_sprites/FORRETRESS.png"
+dest_files=["res://.godot/imported/FORRETRESS.png-719ae7adfb81a138be90a4e7e7991482.ctex"]
 
 [params]
 

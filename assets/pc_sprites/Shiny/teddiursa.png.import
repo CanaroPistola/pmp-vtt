@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2k0xcy2dh0bt"
-path="res://.godot/imported/teddiursa.png-a735567ebd02bbac31b531dda7263c9c.ctex"
+uid="uid://bqn7praov6adq"
+path="res://.godot/imported/TEDDIURSA.png-4076c456ca4c25ff22b3d2e0d5afc6ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/teddiursa.png"
-dest_files=["res://.godot/imported/teddiursa.png-a735567ebd02bbac31b531dda7263c9c.ctex"]
+source_file="res://assets/pc_sprites/shiny/TEDDIURSA.png"
+dest_files=["res://.godot/imported/TEDDIURSA.png-4076c456ca4c25ff22b3d2e0d5afc6ab.ctex"]
 
 [params]
 

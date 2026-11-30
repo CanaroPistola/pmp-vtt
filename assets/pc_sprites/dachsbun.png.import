@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dutvrdtruct18"
-path="res://.godot/imported/dachsbun.png-718144f0be9cc61de2f5100316241bcc.ctex"
+uid="uid://bv6qrxte1r1hh"
+path="res://.godot/imported/DACHSBUN.png-0c1b89b5380658e35f5acedc6f865b53.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dachsbun.png"
-dest_files=["res://.godot/imported/dachsbun.png-718144f0be9cc61de2f5100316241bcc.ctex"]
+source_file="res://assets/pc_sprites/DACHSBUN.png"
+dest_files=["res://.godot/imported/DACHSBUN.png-0c1b89b5380658e35f5acedc6f865b53.ctex"]
 
 [params]
 

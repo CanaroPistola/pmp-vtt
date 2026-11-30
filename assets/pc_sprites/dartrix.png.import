@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rkpbww7qnih0"
-path="res://.godot/imported/dartrix.png-be448b2ed2bf2137471e6503dffa4a58.ctex"
+uid="uid://1gfbqx0jpdcs"
+path="res://.godot/imported/DARTRIX.png-1ebf9f19a6464420b941baaee8b58000.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dartrix.png"
-dest_files=["res://.godot/imported/dartrix.png-be448b2ed2bf2137471e6503dffa4a58.ctex"]
+source_file="res://assets/pc_sprites/DARTRIX.png"
+dest_files=["res://.godot/imported/DARTRIX.png-1ebf9f19a6464420b941baaee8b58000.ctex"]
 
 [params]
 

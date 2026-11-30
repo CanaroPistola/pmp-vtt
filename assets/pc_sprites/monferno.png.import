@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ciwvlldtpdot5"
-path="res://.godot/imported/monferno.png-80b81cc535d842f5de6adfe5b50e543d.ctex"
+uid="uid://b2102q4c6v82a"
+path="res://.godot/imported/MONFERNO.png-918596eddd5ece1d69d36bca7f99a05d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/monferno.png"
-dest_files=["res://.godot/imported/monferno.png-80b81cc535d842f5de6adfe5b50e543d.ctex"]
+source_file="res://assets/pc_sprites/MONFERNO.png"
+dest_files=["res://.godot/imported/MONFERNO.png-918596eddd5ece1d69d36bca7f99a05d.ctex"]
 
 [params]
 

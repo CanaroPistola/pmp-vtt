@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bc6alsp2mnf0i"
-path="res://.godot/imported/raboot.png-b8767062a273137611c60c64f4728275.ctex"
+uid="uid://bsgalo1gk4l6u"
+path="res://.godot/imported/RABOOT.png-e1ee14c999c83ed86a3dd611a24c1af5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/raboot.png"
-dest_files=["res://.godot/imported/raboot.png-b8767062a273137611c60c64f4728275.ctex"]
+source_file="res://assets/pc_sprites/shiny/RABOOT.png"
+dest_files=["res://.godot/imported/RABOOT.png-e1ee14c999c83ed86a3dd611a24c1af5.ctex"]
 
 [params]
 

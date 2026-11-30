@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://di14riu73i28x"
-path="res://.godot/imported/cinderace.png-9b564761154811abc17a9be39e22c675.ctex"
+uid="uid://dcppqk57v4jfa"
+path="res://.godot/imported/CINDERACE.png-11581d0e7ac1472436a9667daf1b0f9d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cinderace.png"
-dest_files=["res://.godot/imported/cinderace.png-9b564761154811abc17a9be39e22c675.ctex"]
+source_file="res://assets/pc_sprites/CINDERACE.png"
+dest_files=["res://.godot/imported/CINDERACE.png-11581d0e7ac1472436a9667daf1b0f9d.ctex"]
 
 [params]
 

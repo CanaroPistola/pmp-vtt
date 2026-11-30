@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://defln8561u16i"
-path="res://.godot/imported/ursaluna.png-3c791fdf887738320d963b7e7e49456f.ctex"
+uid="uid://dse28bqo0wuw1"
+path="res://.godot/imported/URSALUNA.png-b31ea4b1f99a4f807bd8f814557b3c1a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ursaluna.png"
-dest_files=["res://.godot/imported/ursaluna.png-3c791fdf887738320d963b7e7e49456f.ctex"]
+source_file="res://assets/pc_sprites/shiny/URSALUNA.png"
+dest_files=["res://.godot/imported/URSALUNA.png-b31ea4b1f99a4f807bd8f814557b3c1a.ctex"]
 
 [params]
 

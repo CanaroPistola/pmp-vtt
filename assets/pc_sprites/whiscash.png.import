@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hlwnv05dd7ns"
-path="res://.godot/imported/whiscash.png-b1d0c8340f726c204fd37dd8ae32fa32.ctex"
+uid="uid://byojd5k408gam"
+path="res://.godot/imported/WHISCASH.png-6e1e7dcaa2da85102cfa7950635bb381.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/whiscash.png"
-dest_files=["res://.godot/imported/whiscash.png-b1d0c8340f726c204fd37dd8ae32fa32.ctex"]
+source_file="res://assets/pc_sprites/WHISCASH.png"
+dest_files=["res://.godot/imported/WHISCASH.png-6e1e7dcaa2da85102cfa7950635bb381.ctex"]
 
 [params]
 

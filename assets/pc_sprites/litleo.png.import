@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpgiyo3qpy557"
-path="res://.godot/imported/litleo.png-c076e54e2cd4fe0db10cfdc572ee8c90.ctex"
+uid="uid://7anbcul8eyl0"
+path="res://.godot/imported/LITLEO.png-79801bb57e86510d1dd5226e958393a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/litleo.png"
-dest_files=["res://.godot/imported/litleo.png-c076e54e2cd4fe0db10cfdc572ee8c90.ctex"]
+source_file="res://assets/pc_sprites/LITLEO.png"
+dest_files=["res://.godot/imported/LITLEO.png-79801bb57e86510d1dd5226e958393a9.ctex"]
 
 [params]
 

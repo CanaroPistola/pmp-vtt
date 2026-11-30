@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjk36i10r4lm2"
-path="res://.godot/imported/munchlax.png-3f258919a1bb15358935544ffdd85e1e.ctex"
+uid="uid://d3q6qpbfkeftf"
+path="res://.godot/imported/MUNCHLAX.png-3eb129e6df3b1502ac0303ff03c9bdb7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/munchlax.png"
-dest_files=["res://.godot/imported/munchlax.png-3f258919a1bb15358935544ffdd85e1e.ctex"]
+source_file="res://assets/pc_sprites/shiny/MUNCHLAX.png"
+dest_files=["res://.godot/imported/MUNCHLAX.png-3eb129e6df3b1502ac0303ff03c9bdb7.ctex"]
 
 [params]
 

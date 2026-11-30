@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8b6ybyc2qfk0"
-path="res://.godot/imported/munkidori.png-481eddf18a4009039304167d9b9caa4d.ctex"
+uid="uid://c45fjfohyvrpa"
+path="res://.godot/imported/MUNKIDORI.png-d9816f1f6e461a1fe00d6843132ef2ac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/munkidori.png"
-dest_files=["res://.godot/imported/munkidori.png-481eddf18a4009039304167d9b9caa4d.ctex"]
+source_file="res://assets/pc_sprites/MUNKIDORI.png"
+dest_files=["res://.godot/imported/MUNKIDORI.png-d9816f1f6e461a1fe00d6843132ef2ac.ctex"]
 
 [params]
 

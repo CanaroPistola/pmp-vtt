@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bemyqocgo51rm"
-path="res://.godot/imported/registeel.png-ba56dd98c7a079ed6260df7f8f7dd7d3.ctex"
+uid="uid://cf121v8dfvj0s"
+path="res://.godot/imported/REGISTEEL.png-a7c4d64dfa4d11b1adc1ea7f9d908073.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/registeel.png"
-dest_files=["res://.godot/imported/registeel.png-ba56dd98c7a079ed6260df7f8f7dd7d3.ctex"]
+source_file="res://assets/pc_sprites/REGISTEEL.png"
+dest_files=["res://.godot/imported/REGISTEEL.png-a7c4d64dfa4d11b1adc1ea7f9d908073.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de6bjisph5tme"
-path="res://.godot/imported/rhydon.png-e16ea475d32f7c89a8b2b82050267d44.ctex"
+uid="uid://l4hlyd3thl6"
+path="res://.godot/imported/RHYDON.png-f993e0073eae7280be94826eaa6c16c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rhydon.png"
-dest_files=["res://.godot/imported/rhydon.png-e16ea475d32f7c89a8b2b82050267d44.ctex"]
+source_file="res://assets/pc_sprites/RHYDON.png"
+dest_files=["res://.godot/imported/RHYDON.png-f993e0073eae7280be94826eaa6c16c0.ctex"]
 
 [params]
 

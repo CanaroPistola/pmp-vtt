@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://stdqmsy8msg6"
-path="res://.godot/imported/simipour.png-814ce416bd527e0a836becd464967ef2.ctex"
+uid="uid://py2h6iutieij"
+path="res://.godot/imported/SIMIPOUR.png-9ef686550651e107db57deff67c3089b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/simipour.png"
-dest_files=["res://.godot/imported/simipour.png-814ce416bd527e0a836becd464967ef2.ctex"]
+source_file="res://assets/pc_sprites/shiny/SIMIPOUR.png"
+dest_files=["res://.godot/imported/SIMIPOUR.png-9ef686550651e107db57deff67c3089b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://q0fifsokmnhd"
-path="res://.godot/imported/eelektrik.png-9fb5f5ee88cbff70e57721417a3dd339.ctex"
+uid="uid://dof2vwafppp0c"
+path="res://.godot/imported/EELEKTRIK.png-30639959ff840c5cdc2b7401aee38729.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/eelektrik.png"
-dest_files=["res://.godot/imported/eelektrik.png-9fb5f5ee88cbff70e57721417a3dd339.ctex"]
+source_file="res://assets/pc_sprites/shiny/EELEKTRIK.png"
+dest_files=["res://.godot/imported/EELEKTRIK.png-30639959ff840c5cdc2b7401aee38729.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o6ivq7pjdk7l"
-path="res://.godot/imported/vigoroth.png-db143b637c8264bc4766391ed556f3d7.ctex"
+uid="uid://fhkkkdw0kdgb"
+path="res://.godot/imported/VIGOROTH.png-34b8f6959ab3c61dda7bddb35918f4a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/vigoroth.png"
-dest_files=["res://.godot/imported/vigoroth.png-db143b637c8264bc4766391ed556f3d7.ctex"]
+source_file="res://assets/pc_sprites/VIGOROTH.png"
+dest_files=["res://.godot/imported/VIGOROTH.png-34b8f6959ab3c61dda7bddb35918f4a9.ctex"]
 
 [params]
 

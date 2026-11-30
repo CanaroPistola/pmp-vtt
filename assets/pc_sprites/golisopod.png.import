@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbqyvp2o02i8s"
-path="res://.godot/imported/golisopod.png-f0952f91df1e565e7d8a733f63846db1.ctex"
+uid="uid://bw836niigtdq6"
+path="res://.godot/imported/GOLISOPOD.png-ccfc636c0e2146f0e31a408dad473e9f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golisopod.png"
-dest_files=["res://.godot/imported/golisopod.png-f0952f91df1e565e7d8a733f63846db1.ctex"]
+source_file="res://assets/pc_sprites/GOLISOPOD.png"
+dest_files=["res://.godot/imported/GOLISOPOD.png-ccfc636c0e2146f0e31a408dad473e9f.ctex"]
 
 [params]
 

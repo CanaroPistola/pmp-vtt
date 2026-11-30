@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjmbmvjf3oun"
-path="res://.godot/imported/kabuto.png-db0f70d930fede6a3f1813cec76d67e3.ctex"
+uid="uid://bjas7pvdxcma8"
+path="res://.godot/imported/KABUTO.png-6577516a7f24a163c0731b13a59a9085.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kabuto.png"
-dest_files=["res://.godot/imported/kabuto.png-db0f70d930fede6a3f1813cec76d67e3.ctex"]
+source_file="res://assets/pc_sprites/shiny/KABUTO.png"
+dest_files=["res://.godot/imported/KABUTO.png-6577516a7f24a163c0731b13a59a9085.ctex"]
 
 [params]
 

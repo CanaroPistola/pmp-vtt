@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfjjnxrv2s6ok"
-path="res://.godot/imported/helioptile.png-655eab77d6fd7f172451e6dc6a89962c.ctex"
+uid="uid://snjtlbybondo"
+path="res://.godot/imported/HELIOPTILE.png-8e8106e384d945ac270327f1e196bb4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/helioptile.png"
-dest_files=["res://.godot/imported/helioptile.png-655eab77d6fd7f172451e6dc6a89962c.ctex"]
+source_file="res://assets/pc_sprites/HELIOPTILE.png"
+dest_files=["res://.godot/imported/HELIOPTILE.png-8e8106e384d945ac270327f1e196bb4f.ctex"]
 
 [params]
 

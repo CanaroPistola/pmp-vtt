@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bi0tuglcid5op"
-path="res://.godot/imported/phanpy.png-20c6d99ef036d8a882b31f552ea3cb1f.ctex"
+uid="uid://biysp4b8f5qre"
+path="res://.godot/imported/PHANPY.png-fe62481a49141ef2e245561c5b421cc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/phanpy.png"
-dest_files=["res://.godot/imported/phanpy.png-20c6d99ef036d8a882b31f552ea3cb1f.ctex"]
+source_file="res://assets/pc_sprites/shiny/PHANPY.png"
+dest_files=["res://.godot/imported/PHANPY.png-fe62481a49141ef2e245561c5b421cc7.ctex"]
 
 [params]
 

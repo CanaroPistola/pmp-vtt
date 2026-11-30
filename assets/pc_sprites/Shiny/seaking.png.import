@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3nqoe1x6lm3s"
-path="res://.godot/imported/seaking.png-7ba280846927e66a435478b0958136cc.ctex"
+uid="uid://c32vqh1cyku1o"
+path="res://.godot/imported/SEAKING.png-065b215c4ab77c2087da13591d03d6c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/seaking.png"
-dest_files=["res://.godot/imported/seaking.png-7ba280846927e66a435478b0958136cc.ctex"]
+source_file="res://assets/pc_sprites/shiny/SEAKING.png"
+dest_files=["res://.godot/imported/SEAKING.png-065b215c4ab77c2087da13591d03d6c5.ctex"]
 
 [params]
 

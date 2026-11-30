@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvs0hke1y6ao6"
-path="res://.godot/imported/gallade.png-cefb8aa7a52da7e818df83231436cff5.ctex"
+uid="uid://6u8hskcicmls"
+path="res://.godot/imported/GALLADE.png-c9b36a69cedd94cd454e0e51f5223eac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gallade.png"
-dest_files=["res://.godot/imported/gallade.png-cefb8aa7a52da7e818df83231436cff5.ctex"]
+source_file="res://assets/pc_sprites/shiny/GALLADE.png"
+dest_files=["res://.godot/imported/GALLADE.png-c9b36a69cedd94cd454e0e51f5223eac.ctex"]
 
 [params]
 

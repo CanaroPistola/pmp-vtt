@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d1itepdws7gyu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d0xw6mbsopuc6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_6ghe8"]
 
@@ -9,13 +9,16 @@ display_name = "Roaring Moon"
 id = "roaring_moon"
 types = Array[int]([14, 15])
 sr = "14"
+size_category = "médio"
+size_meters = 2.0
 min_level = 15
 evolution_stage = 1
 armor_class = 17
 hit_points = 128
 hit_dice = "d12"
 movement = {
-0: 9.0
+0: 9.0,
+3: 12.0
 }
 attributes = {
 0: 16,

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bd3yvwyyxxpu5"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ddne85l4itexg"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_20lcp"]
 
@@ -9,13 +9,16 @@ display_name = "Solgaleo"
 id = "solgaleo"
 types = Array[int]([10, 16])
 sr = "15"
+size_category = "grande"
+size_meters = 3.4
 min_level = 15
 evolution_stage = 3
 armor_class = 18
 hit_points = 335
 hit_dice = "d20"
 movement = {
-0: 15.0
+0: 15.0,
+3: 15.0
 }
 attributes = {
 0: 19,

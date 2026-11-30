@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c58dwk6pjbw1d"
-path="res://.godot/imported/mienshao.png-cb8ef4c009e6f0405c561aac7919190f.ctex"
+uid="uid://d0a6eif7ttlu0"
+path="res://.godot/imported/MIENSHAO.png-7236fd5ae2a697c6ab0790d3bd7f8785.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mienshao.png"
-dest_files=["res://.godot/imported/mienshao.png-cb8ef4c009e6f0405c561aac7919190f.ctex"]
+source_file="res://assets/pc_sprites/MIENSHAO.png"
+dest_files=["res://.godot/imported/MIENSHAO.png-7236fd5ae2a697c6ab0790d3bd7f8785.ctex"]
 
 [params]
 

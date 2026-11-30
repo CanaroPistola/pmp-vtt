@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b8mexvvvpfml7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b4xyw2k8b65vh"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_qdwe5"]
 
@@ -9,13 +9,15 @@ display_name = "Vikavolt"
 id = "vikavolt"
 types = Array[int]([11, 3])
 sr = "10"
+size_category = "médio"
 min_level = 5
 evolution_stage = 3
 armor_class = 15
 hit_points = 59
 hit_dice = "d10"
 movement = {
-0: 1.5
+0: 1.5,
+3: 9.0
 }
 attributes = {
 0: 16,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cde41nx2vqk6p"
-path="res://.godot/imported/combee.png-ce67c561d1e5e6f5877d69594b660f01.ctex"
+uid="uid://be18cl50prf4"
+path="res://.godot/imported/COMBEE.png-3507384cfe23037859d9e5656d111cf3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/combee.png"
-dest_files=["res://.godot/imported/combee.png-ce67c561d1e5e6f5877d69594b660f01.ctex"]
+source_file="res://assets/pc_sprites/COMBEE.png"
+dest_files=["res://.godot/imported/COMBEE.png-3507384cfe23037859d9e5656d111cf3.ctex"]
 
 [params]
 

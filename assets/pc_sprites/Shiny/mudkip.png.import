@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dixcbafk37iq5"
-path="res://.godot/imported/mudkip.png-e5337ce92808cec62bb76a22f972e8d3.ctex"
+uid="uid://bw105nufa72yp"
+path="res://.godot/imported/MUDKIP.png-485bd8e8b38ef71681757b94cf3315ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mudkip.png"
-dest_files=["res://.godot/imported/mudkip.png-e5337ce92808cec62bb76a22f972e8d3.ctex"]
+source_file="res://assets/pc_sprites/shiny/MUDKIP.png"
+dest_files=["res://.godot/imported/MUDKIP.png-485bd8e8b38ef71681757b94cf3315ee.ctex"]
 
 [params]
 

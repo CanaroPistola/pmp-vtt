@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djkidtnqwrm35"
-path="res://.godot/imported/sylveon.png-a5bf76c254eccd9530332d511113e765.ctex"
+uid="uid://b5j1rkath8hy6"
+path="res://.godot/imported/SYLVEON.png-de4765c1f58259f09aa336323a7925dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sylveon.png"
-dest_files=["res://.godot/imported/sylveon.png-a5bf76c254eccd9530332d511113e765.ctex"]
+source_file="res://assets/pc_sprites/SYLVEON.png"
+dest_files=["res://.godot/imported/SYLVEON.png-de4765c1f58259f09aa336323a7925dd.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://40vcq464mnxs"
-path="res://.godot/imported/slowking.png-57bb2a2f5d7623a25497ced8951ecf66.ctex"
+uid="uid://dxyikf1dxythr"
+path="res://.godot/imported/SLOWKING.png-05329c0e7042f72e723437975d309e31.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slowking.png"
-dest_files=["res://.godot/imported/slowking.png-57bb2a2f5d7623a25497ced8951ecf66.ctex"]
+source_file="res://assets/pc_sprites/SLOWKING.png"
+dest_files=["res://.godot/imported/SLOWKING.png-05329c0e7042f72e723437975d309e31.ctex"]
 
 [params]
 

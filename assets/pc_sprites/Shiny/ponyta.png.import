@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs51ntrhag86v"
-path="res://.godot/imported/ponyta.png-34a77c6300d7ae2bc31ce1263868bfb9.ctex"
+uid="uid://cxxgb1ni7mjmi"
+path="res://.godot/imported/PONYTA.png-e79a110a5253b8b9a918ccde8fe577e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ponyta.png"
-dest_files=["res://.godot/imported/ponyta.png-34a77c6300d7ae2bc31ce1263868bfb9.ctex"]
+source_file="res://assets/pc_sprites/shiny/PONYTA.png"
+dest_files=["res://.godot/imported/PONYTA.png-e79a110a5253b8b9a918ccde8fe577e6.ctex"]
 
 [params]
 

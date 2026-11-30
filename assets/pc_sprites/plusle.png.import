@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fnn43lh1wisu"
-path="res://.godot/imported/plusle.png-e5b27fa6f382793ed16b5ae09302706d.ctex"
+uid="uid://bqseks34c0p8k"
+path="res://.godot/imported/PLUSLE.png-d160d1143f564995617a9c9a1e8ddc6e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/plusle.png"
-dest_files=["res://.godot/imported/plusle.png-e5b27fa6f382793ed16b5ae09302706d.ctex"]
+source_file="res://assets/pc_sprites/PLUSLE.png"
+dest_files=["res://.godot/imported/PLUSLE.png-d160d1143f564995617a9c9a1e8ddc6e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0goivsoulqvx"
-path="res://.godot/imported/incineroar.png-e43a693a3be29f49263c748929da18cf.ctex"
+uid="uid://bdtjb06mno6y5"
+path="res://.godot/imported/INCINEROAR.png-fd876593716ddf0b28458ea89590900c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/incineroar.png"
-dest_files=["res://.godot/imported/incineroar.png-e43a693a3be29f49263c748929da18cf.ctex"]
+source_file="res://assets/pc_sprites/INCINEROAR.png"
+dest_files=["res://.godot/imported/INCINEROAR.png-fd876593716ddf0b28458ea89590900c.ctex"]
 
 [params]
 

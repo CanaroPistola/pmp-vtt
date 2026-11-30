@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0aialdtywtmb"
-path="res://.godot/imported/gloom.png-dfb2c31c9c8be8a8b2ff9b8f45458327.ctex"
+uid="uid://rtylejw2la8k"
+path="res://.godot/imported/GLOOM.png-dbdfdb3195d696bd7cdffc0fb64e5459.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gloom.png"
-dest_files=["res://.godot/imported/gloom.png-dfb2c31c9c8be8a8b2ff9b8f45458327.ctex"]
+source_file="res://assets/pc_sprites/GLOOM.png"
+dest_files=["res://.godot/imported/GLOOM.png-dbdfdb3195d696bd7cdffc0fb64e5459.ctex"]
 
 [params]
 

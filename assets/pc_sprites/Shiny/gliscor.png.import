@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtfam7kohmasm"
-path="res://.godot/imported/gliscor.png-b010099150eb979fc95ffe2a2066843c.ctex"
+uid="uid://ckxnp3fas1iag"
+path="res://.godot/imported/GLISCOR.png-55d33f7be67abd8f08e15107f5e85974.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gliscor.png"
-dest_files=["res://.godot/imported/gliscor.png-b010099150eb979fc95ffe2a2066843c.ctex"]
+source_file="res://assets/pc_sprites/shiny/GLISCOR.png"
+dest_files=["res://.godot/imported/GLISCOR.png-55d33f7be67abd8f08e15107f5e85974.ctex"]
 
 [params]
 

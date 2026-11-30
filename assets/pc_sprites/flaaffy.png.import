@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh7iw7bwecao6"
-path="res://.godot/imported/flaaffy.png-24c9c1a900e7dd78bdba089e14d7d6e1.ctex"
+uid="uid://1lsl16fa2652"
+path="res://.godot/imported/FLAAFFY.png-08f9bb8d7d9abe5a368781f054619050.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/flaaffy.png"
-dest_files=["res://.godot/imported/flaaffy.png-24c9c1a900e7dd78bdba089e14d7d6e1.ctex"]
+source_file="res://assets/pc_sprites/FLAAFFY.png"
+dest_files=["res://.godot/imported/FLAAFFY.png-08f9bb8d7d9abe5a368781f054619050.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bal48m5xus6jb"
-path="res://.godot/imported/politoed.png-ad2e104c448e21b41306057cd551fee3.ctex"
+uid="uid://5gtumvmrdw6p"
+path="res://.godot/imported/POLITOED.png-9c7b84bae889943433f69ce2aeb45c0a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/politoed.png"
-dest_files=["res://.godot/imported/politoed.png-ad2e104c448e21b41306057cd551fee3.ctex"]
+source_file="res://assets/pc_sprites/shiny/POLITOED.png"
+dest_files=["res://.godot/imported/POLITOED.png-9c7b84bae889943433f69ce2aeb45c0a.ctex"]
 
 [params]
 

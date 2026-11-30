@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqu86at5tijqt"
-path="res://.godot/imported/inkay.png-c8b5d7e9c7b7bd61b4a54f1f203064a8.ctex"
+uid="uid://dmy781q0v8ejm"
+path="res://.godot/imported/INKAY.png-d918c73f0156dd017065bc5184443907.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/inkay.png"
-dest_files=["res://.godot/imported/inkay.png-c8b5d7e9c7b7bd61b4a54f1f203064a8.ctex"]
+source_file="res://assets/pc_sprites/INKAY.png"
+dest_files=["res://.godot/imported/INKAY.png-d918c73f0156dd017065bc5184443907.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bb0de5mjo7e6o"
-path="res://.godot/imported/unown.png-41ec6ca11f69dfff2fc8aa74a6bed44d.ctex"
+uid="uid://daeryfp6u1oe6"
+path="res://.godot/imported/UNOWN.png-4668ee6d494672e33d3d047081805f5d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/unown.png"
-dest_files=["res://.godot/imported/unown.png-41ec6ca11f69dfff2fc8aa74a6bed44d.ctex"]
+source_file="res://assets/pc_sprites/shiny/UNOWN.png"
+dest_files=["res://.godot/imported/UNOWN.png-4668ee6d494672e33d3d047081805f5d.ctex"]
 
 [params]
 

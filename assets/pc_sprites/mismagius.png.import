@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gmybpe820yo5"
-path="res://.godot/imported/mismagius.png-37f9b54a17c79c2bfda8882846b6b897.ctex"
+uid="uid://wtqg8bvv7rb3"
+path="res://.godot/imported/MISMAGIUS.png-0d08bbd2970cb543124e405022dd9ec7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mismagius.png"
-dest_files=["res://.godot/imported/mismagius.png-37f9b54a17c79c2bfda8882846b6b897.ctex"]
+source_file="res://assets/pc_sprites/MISMAGIUS.png"
+dest_files=["res://.godot/imported/MISMAGIUS.png-0d08bbd2970cb543124e405022dd9ec7.ctex"]
 
 [params]
 

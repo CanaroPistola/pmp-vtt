@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://nc3g1iow1ag5"
-path="res://.godot/imported/tadbulb.png-e22331a8f376f546320ecd5c6186007d.ctex"
+uid="uid://dvqis52mjhik5"
+path="res://.godot/imported/TADBULB.png-a0d697fc5bf17d129689ebd603b62215.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tadbulb.png"
-dest_files=["res://.godot/imported/tadbulb.png-e22331a8f376f546320ecd5c6186007d.ctex"]
+source_file="res://assets/pc_sprites/TADBULB.png"
+dest_files=["res://.godot/imported/TADBULB.png-a0d697fc5bf17d129689ebd603b62215.ctex"]
 
 [params]
 

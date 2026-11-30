@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjogggclpgmih"
-path="res://.godot/imported/pachirisu.png-6417971d75d8bbf62bdbb12f6a887516.ctex"
+uid="uid://blw1ipcrp8o15"
+path="res://.godot/imported/PACHIRISU.png-4620b853c082aecd7ab881a266645377.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pachirisu.png"
-dest_files=["res://.godot/imported/pachirisu.png-6417971d75d8bbf62bdbb12f6a887516.ctex"]
+source_file="res://assets/pc_sprites/shiny/PACHIRISU.png"
+dest_files=["res://.godot/imported/PACHIRISU.png-4620b853c082aecd7ab881a266645377.ctex"]
 
 [params]
 

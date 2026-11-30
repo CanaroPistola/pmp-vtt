@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0tqgddtooxxb"
-path="res://.godot/imported/spinarak.png-a402789a872cc23e65863eb4007d6638.ctex"
+uid="uid://c2l8wie26ypw"
+path="res://.godot/imported/SPINARAK.png-ce3d6c92baaa4d4e558c12238adaa4e4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/spinarak.png"
-dest_files=["res://.godot/imported/spinarak.png-a402789a872cc23e65863eb4007d6638.ctex"]
+source_file="res://assets/pc_sprites/shiny/SPINARAK.png"
+dest_files=["res://.godot/imported/SPINARAK.png-ce3d6c92baaa4d4e558c12238adaa4e4.ctex"]
 
 [params]
 

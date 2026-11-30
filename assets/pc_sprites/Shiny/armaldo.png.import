@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnba2ueu0es60"
-path="res://.godot/imported/armaldo.png-8e9c867d549d39fcdfd0edf69edc6ac4.ctex"
+uid="uid://knxjx6upyu85"
+path="res://.godot/imported/ARMALDO.png-dca5530254cb81d419f09592ee05ef74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/armaldo.png"
-dest_files=["res://.godot/imported/armaldo.png-8e9c867d549d39fcdfd0edf69edc6ac4.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARMALDO.png"
+dest_files=["res://.godot/imported/ARMALDO.png-dca5530254cb81d419f09592ee05ef74.ctex"]
 
 [params]
 

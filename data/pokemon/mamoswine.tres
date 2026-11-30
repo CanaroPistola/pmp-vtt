@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://vyshxbqw5apq"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d8u603qwrsp2"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_jyrg8"]
 
@@ -9,6 +9,8 @@ display_name = "Mamoswine"
 id = "mamoswine"
 types = Array[int]([5, 8])
 sr = "13"
+size_category = "grande"
+size_meters = 2.5
 min_level = 10
 evolution_stage = 3
 armor_class = 15

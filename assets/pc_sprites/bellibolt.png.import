@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bp4bbtehnqr0e"
-path="res://.godot/imported/bellibolt.png-5595b167515e77402a92b0f1fb488578.ctex"
+uid="uid://dmwxxnj4xovw6"
+path="res://.godot/imported/BELLIBOLT.png-71698c317f4bccbb4278d483a17a2e1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bellibolt.png"
-dest_files=["res://.godot/imported/bellibolt.png-5595b167515e77402a92b0f1fb488578.ctex"]
+source_file="res://assets/pc_sprites/BELLIBOLT.png"
+dest_files=["res://.godot/imported/BELLIBOLT.png-71698c317f4bccbb4278d483a17a2e1b.ctex"]
 
 [params]
 

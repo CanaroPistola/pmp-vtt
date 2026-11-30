@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wgcll8mqoqpu"
-path="res://.godot/imported/espeon.png-700779208a7bb6e724be82507031a7a0.ctex"
+uid="uid://b2lhltnslcfhr"
+path="res://.godot/imported/ESPEON.png-46cbad0e4eaeaf3bf2f46ac75d814fd6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/espeon.png"
-dest_files=["res://.godot/imported/espeon.png-700779208a7bb6e724be82507031a7a0.ctex"]
+source_file="res://assets/pc_sprites/ESPEON.png"
+dest_files=["res://.godot/imported/ESPEON.png-46cbad0e4eaeaf3bf2f46ac75d814fd6.ctex"]
 
 [params]
 

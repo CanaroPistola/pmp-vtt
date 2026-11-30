@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://73ctx66n45md"
-path="res://.godot/imported/aipom.png-a030d1e14a16dd5871031c9d809c30db.ctex"
+uid="uid://um7tfil375gs"
+path="res://.godot/imported/AIPOM.png-18da559d7e5c28776d017e47c03d3f6f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/aipom.png"
-dest_files=["res://.godot/imported/aipom.png-a030d1e14a16dd5871031c9d809c30db.ctex"]
+source_file="res://assets/pc_sprites/AIPOM.png"
+dest_files=["res://.godot/imported/AIPOM.png-18da559d7e5c28776d017e47c03d3f6f.ctex"]
 
 [params]
 

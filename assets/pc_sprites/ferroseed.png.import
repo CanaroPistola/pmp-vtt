@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qkgsde46fc7l"
-path="res://.godot/imported/ferroseed.png-8d20e08939b0482c5c1e3ba80c2a3ff4.ctex"
+uid="uid://drchj1gygoskm"
+path="res://.godot/imported/FERROSEED.png-0a81d8b0cd6852c1fe1587df27108961.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ferroseed.png"
-dest_files=["res://.godot/imported/ferroseed.png-8d20e08939b0482c5c1e3ba80c2a3ff4.ctex"]
+source_file="res://assets/pc_sprites/FERROSEED.png"
+dest_files=["res://.godot/imported/FERROSEED.png-0a81d8b0cd6852c1fe1587df27108961.ctex"]
 
 [params]
 

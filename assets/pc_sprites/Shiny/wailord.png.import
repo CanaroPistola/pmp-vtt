@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rxml5ytep2rk"
-path="res://.godot/imported/wailord.png-4ece9fe4234498b1df7d5d894d749881.ctex"
+uid="uid://hythmsajq3yf"
+path="res://.godot/imported/WAILORD.png-7e06e02aad9579bb444d221c95763f26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wailord.png"
-dest_files=["res://.godot/imported/wailord.png-4ece9fe4234498b1df7d5d894d749881.ctex"]
+source_file="res://assets/pc_sprites/shiny/WAILORD.png"
+dest_files=["res://.godot/imported/WAILORD.png-7e06e02aad9579bb444d221c95763f26.ctex"]
 
 [params]
 

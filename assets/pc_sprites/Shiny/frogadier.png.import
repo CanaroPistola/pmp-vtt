@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlbkowot1heu4"
-path="res://.godot/imported/frogadier.png-8012773aa7ec0cbf3cf6fc25ffdcc682.ctex"
+uid="uid://dj3qhpp6d700d"
+path="res://.godot/imported/FROGADIER.png-ced63cfa001ebc9e77dc7623e1f98326.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/frogadier.png"
-dest_files=["res://.godot/imported/frogadier.png-8012773aa7ec0cbf3cf6fc25ffdcc682.ctex"]
+source_file="res://assets/pc_sprites/shiny/FROGADIER.png"
+dest_files=["res://.godot/imported/FROGADIER.png-ced63cfa001ebc9e77dc7623e1f98326.ctex"]
 
 [params]
 

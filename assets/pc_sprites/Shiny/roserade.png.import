@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhkdw5s0klpb4"
-path="res://.godot/imported/roserade.png-b1d226337b6d900cf276371cdada9ca3.ctex"
+uid="uid://clwie6lbjg4gx"
+path="res://.godot/imported/ROSERADE.png-0ce6f34283bcabf1653b02a85b41c95b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/roserade.png"
-dest_files=["res://.godot/imported/roserade.png-b1d226337b6d900cf276371cdada9ca3.ctex"]
+source_file="res://assets/pc_sprites/shiny/ROSERADE.png"
+dest_files=["res://.godot/imported/ROSERADE.png-0ce6f34283bcabf1653b02a85b41c95b.ctex"]
 
 [params]
 

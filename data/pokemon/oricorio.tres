@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bm0ki5knc14tr"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bx5d3quijc8jq"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_e0tju"]
 
@@ -9,13 +9,16 @@ display_name = "Oricorio"
 id = "oricorio"
 types = Array[int]([1, 9])
 sr = "7"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 5
 evolution_stage = 1
 armor_class = 15
 hit_points = 50
 hit_dice = "d10"
 movement = {
-0: 9.0
+0: 9.0,
+3: 9.0
 }
 attributes = {
 0: 15,
@@ -49,27 +52,31 @@ variant_data = {
 "Oricorio Estilo Baile": {
 "diff": {},
 "display_name": "Oricorio Estilo Baile",
-"is_default": true
+"is_default": true,
+"original_species": "Oricorio Estilo Baile"
 },
 "Oricorio Estilo Pa'u": {
 "diff": {
 "types": [10, 9]
 },
 "display_name": "Oricorio Estilo Pa'u",
-"is_default": false
+"is_default": false,
+"original_species": "Oricorio Estilo Pa'u"
 },
 "Oricorio Estilo Pom-Pom": {
 "diff": {
 "types": [3, 9]
 },
 "display_name": "Oricorio Estilo Pom-Pom",
-"is_default": false
+"is_default": false,
+"original_species": "Oricorio Estilo Pom-Pom"
 },
 "Oricorio Estilo Sensu": {
 "diff": {
 "types": [13, 9]
 },
 "display_name": "Oricorio Estilo Sensu",
-"is_default": false
+"is_default": false,
+"original_species": "Oricorio Estilo Sensu"
 }
 }

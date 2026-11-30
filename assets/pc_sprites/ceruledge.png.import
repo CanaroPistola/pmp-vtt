@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmfg8bqg22k6y"
-path="res://.godot/imported/ceruledge.png-718b2cb5d33ed3e3fded96c18f84581c.ctex"
+uid="uid://dv0awpsrs11x7"
+path="res://.godot/imported/CERULEDGE.png-7bdc27c6b6fb1dce51a6329eb4469c8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ceruledge.png"
-dest_files=["res://.godot/imported/ceruledge.png-718b2cb5d33ed3e3fded96c18f84581c.ctex"]
+source_file="res://assets/pc_sprites/CERULEDGE.png"
+dest_files=["res://.godot/imported/CERULEDGE.png-7bdc27c6b6fb1dce51a6329eb4469c8f.ctex"]
 
 [params]
 

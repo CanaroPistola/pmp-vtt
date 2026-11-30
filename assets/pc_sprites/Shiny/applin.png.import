@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc0w3o0ql8732"
-path="res://.godot/imported/applin.png-3210e3248a2301f89f0b5b51afac14e6.ctex"
+uid="uid://cc20basi5aftr"
+path="res://.godot/imported/APPLIN.png-86ee25764c032ca20b59bdf9516af755.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/applin.png"
-dest_files=["res://.godot/imported/applin.png-3210e3248a2301f89f0b5b51afac14e6.ctex"]
+source_file="res://assets/pc_sprites/shiny/APPLIN.png"
+dest_files=["res://.godot/imported/APPLIN.png-86ee25764c032ca20b59bdf9516af755.ctex"]
 
 [params]
 

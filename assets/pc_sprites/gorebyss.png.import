@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddwgteyvlr6ec"
-path="res://.godot/imported/gorebyss.png-c9998fdc0b4060da135d364e9ac6c1a5.ctex"
+uid="uid://dq6nm241cru5i"
+path="res://.godot/imported/GOREBYSS.png-394f577f950bcbd2c3c0033fa8ec4c09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gorebyss.png"
-dest_files=["res://.godot/imported/gorebyss.png-c9998fdc0b4060da135d364e9ac6c1a5.ctex"]
+source_file="res://assets/pc_sprites/GOREBYSS.png"
+dest_files=["res://.godot/imported/GOREBYSS.png-394f577f950bcbd2c3c0033fa8ec4c09.ctex"]
 
 [params]
 

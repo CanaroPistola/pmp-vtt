@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcjmxffpdvur"
-path="res://.godot/imported/whimsicott.png-28e0fb2bfcefa483d6149121d8d1df9c.ctex"
+uid="uid://chkpp1g5dpn5o"
+path="res://.godot/imported/WHIMSICOTT.png-a9696be16d6d93e400593284e0086c1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/whimsicott.png"
-dest_files=["res://.godot/imported/whimsicott.png-28e0fb2bfcefa483d6149121d8d1df9c.ctex"]
+source_file="res://assets/pc_sprites/shiny/WHIMSICOTT.png"
+dest_files=["res://.godot/imported/WHIMSICOTT.png-a9696be16d6d93e400593284e0086c1b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjv17elq76eqq"
-path="res://.godot/imported/vileplume.png-f5df483e8c23f4943a83d7a8c076c7af.ctex"
+uid="uid://df6iyu1vhf3jd"
+path="res://.godot/imported/VILEPLUME.png-a879878525551bd212b093dc27c07a7d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vileplume.png"
-dest_files=["res://.godot/imported/vileplume.png-f5df483e8c23f4943a83d7a8c076c7af.ctex"]
+source_file="res://assets/pc_sprites/shiny/VILEPLUME.png"
+dest_files=["res://.godot/imported/VILEPLUME.png-a879878525551bd212b093dc27c07a7d.ctex"]
 
 [params]
 

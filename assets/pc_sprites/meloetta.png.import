@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://w2kbxi1qypno"
-path="res://.godot/imported/meloetta.png-15276eb3d8cea8cf24975c6f73fde184.ctex"
+uid="uid://bj74cft2jur8r"
+path="res://.godot/imported/MELOETTA.png-e669779dfba0591bf33014ec4a3e51ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/meloetta.png"
-dest_files=["res://.godot/imported/meloetta.png-15276eb3d8cea8cf24975c6f73fde184.ctex"]
+source_file="res://assets/pc_sprites/MELOETTA.png"
+dest_files=["res://.godot/imported/MELOETTA.png-e669779dfba0591bf33014ec4a3e51ea.ctex"]
 
 [params]
 

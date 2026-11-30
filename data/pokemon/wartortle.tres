@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dgkvrh6yngnfn"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://csnmcqrndv8lk"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_atlkl"]
 
@@ -9,6 +9,8 @@ display_name = "Wartortle"
 id = "wartortle"
 types = Array[int]([2])
 sr = "5"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 5
 evolution_stage = 2
 armor_class = 15

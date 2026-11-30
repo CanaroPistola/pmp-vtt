@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvd24l470jd7r"
-path="res://.godot/imported/gothita.png-65ef35ada2e44202335007cf8da85d36.ctex"
+uid="uid://cjhrg5v5l2ssh"
+path="res://.godot/imported/GOTHITA.png-0f43c9f70b3a91b615359eb3c4b86336.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gothita.png"
-dest_files=["res://.godot/imported/gothita.png-65ef35ada2e44202335007cf8da85d36.ctex"]
+source_file="res://assets/pc_sprites/shiny/GOTHITA.png"
+dest_files=["res://.godot/imported/GOTHITA.png-0f43c9f70b3a91b615359eb3c4b86336.ctex"]
 
 [params]
 

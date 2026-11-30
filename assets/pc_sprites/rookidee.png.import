@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3e7705ychyk3"
-path="res://.godot/imported/rookidee.png-1f7b142b77cb6aacf7b339e7ba326a6f.ctex"
+uid="uid://c33aaydnww6c8"
+path="res://.godot/imported/ROOKIDEE.png-da56915202d2f2cffee8d69593f66f0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rookidee.png"
-dest_files=["res://.godot/imported/rookidee.png-1f7b142b77cb6aacf7b339e7ba326a6f.ctex"]
+source_file="res://assets/pc_sprites/ROOKIDEE.png"
+dest_files=["res://.godot/imported/ROOKIDEE.png-da56915202d2f2cffee8d69593f66f0c.ctex"]
 
 [params]
 

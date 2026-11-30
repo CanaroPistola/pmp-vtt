@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1eig4ge2xpjd"
-path="res://.godot/imported/lycanroc.png-630b61124d1ad8cc24d006fb42bd34ae.ctex"
+uid="uid://ckvyrk0oh3lm4"
+path="res://.godot/imported/LYCANROC.png-eb0142fc06956d57d7392ea952d9a257.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lycanroc.png"
-dest_files=["res://.godot/imported/lycanroc.png-630b61124d1ad8cc24d006fb42bd34ae.ctex"]
+source_file="res://assets/pc_sprites/LYCANROC.png"
+dest_files=["res://.godot/imported/LYCANROC.png-eb0142fc06956d57d7392ea952d9a257.ctex"]
 
 [params]
 

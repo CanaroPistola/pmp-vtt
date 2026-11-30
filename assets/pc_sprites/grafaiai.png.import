@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkkvhm8iitgop"
-path="res://.godot/imported/grafaiai.png-14bb04471ebac494d195d335965a3549.ctex"
+uid="uid://20le5rnrdgae"
+path="res://.godot/imported/GRAFAIAI.png-57995a8d13b0ba63f030cb24301efc21.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grafaiai.png"
-dest_files=["res://.godot/imported/grafaiai.png-14bb04471ebac494d195d335965a3549.ctex"]
+source_file="res://assets/pc_sprites/GRAFAIAI.png"
+dest_files=["res://.godot/imported/GRAFAIAI.png-57995a8d13b0ba63f030cb24301efc21.ctex"]
 
 [params]
 

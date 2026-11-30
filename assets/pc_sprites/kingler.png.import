@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dgpoigmrqb7bw"
-path="res://.godot/imported/kingler.png-2801fca69e2df420158feef82d410968.ctex"
+uid="uid://dmnf6w5bbnt0o"
+path="res://.godot/imported/KINGLER.png-7d58f76fcf870bddbca31ff6252310df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kingler.png"
-dest_files=["res://.godot/imported/kingler.png-2801fca69e2df420158feef82d410968.ctex"]
+source_file="res://assets/pc_sprites/KINGLER.png"
+dest_files=["res://.godot/imported/KINGLER.png-7d58f76fcf870bddbca31ff6252310df.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csel7pyk3k4px"
-path="res://.godot/imported/squirtle.png-f848c0fabd73f4363fefc1998f08a274.ctex"
+uid="uid://crvgwxjvuxkpo"
+path="res://.godot/imported/SQUIRTLE.png-04992a532986ed8a9d3b3f27e7ef9181.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/squirtle.png"
-dest_files=["res://.godot/imported/squirtle.png-f848c0fabd73f4363fefc1998f08a274.ctex"]
+source_file="res://assets/pc_sprites/SQUIRTLE.png"
+dest_files=["res://.godot/imported/SQUIRTLE.png-04992a532986ed8a9d3b3f27e7ef9181.ctex"]
 
 [params]
 

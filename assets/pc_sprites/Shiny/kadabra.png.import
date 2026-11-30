@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://012ny3537bqq"
-path="res://.godot/imported/kadabra.png-5fdbeb2e65d899bf654135346d52ef99.ctex"
+uid="uid://3r315kvpur3l"
+path="res://.godot/imported/KADABRA.png-c2c9aecc1d2225b7e53fa842b4f9563b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kadabra.png"
-dest_files=["res://.godot/imported/kadabra.png-5fdbeb2e65d899bf654135346d52ef99.ctex"]
+source_file="res://assets/pc_sprites/shiny/KADABRA.png"
+dest_files=["res://.godot/imported/KADABRA.png-c2c9aecc1d2225b7e53fa842b4f9563b.ctex"]
 
 [params]
 

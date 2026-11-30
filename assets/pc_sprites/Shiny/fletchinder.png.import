@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlykvpyyhxy4v"
-path="res://.godot/imported/fletchinder.png-4904cd034c1e8e1ab605449f7c185fc8.ctex"
+uid="uid://bk2kl5xa5u4ck"
+path="res://.godot/imported/FLETCHINDER.png-f5c7c328919931dd25549dd9bf86dcb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/fletchinder.png"
-dest_files=["res://.godot/imported/fletchinder.png-4904cd034c1e8e1ab605449f7c185fc8.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLETCHINDER.png"
+dest_files=["res://.godot/imported/FLETCHINDER.png-f5c7c328919931dd25549dd9bf86dcb6.ctex"]
 
 [params]
 

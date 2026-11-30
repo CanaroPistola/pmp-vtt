@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chds7y4j4l7bg"
-path="res://.godot/imported/pidove.png-cc3610b5926c31a5a72afc2295dc44d7.ctex"
+uid="uid://dte5xao387y48"
+path="res://.godot/imported/PIDOVE.png-283168a5b184e30ef99b8dc2d4a0bae9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pidove.png"
-dest_files=["res://.godot/imported/pidove.png-cc3610b5926c31a5a72afc2295dc44d7.ctex"]
+source_file="res://assets/pc_sprites/PIDOVE.png"
+dest_files=["res://.godot/imported/PIDOVE.png-283168a5b184e30ef99b8dc2d4a0bae9.ctex"]
 
 [params]
 

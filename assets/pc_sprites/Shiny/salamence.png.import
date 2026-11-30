@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpug1wwk5g476"
-path="res://.godot/imported/salamence.png-9185b7e1e8ec8efd9206275c8ff685fc.ctex"
+uid="uid://7xy8ectcyvjl"
+path="res://.godot/imported/SALAMENCE.png-900481466a64002e238670aedff82798.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/salamence.png"
-dest_files=["res://.godot/imported/salamence.png-9185b7e1e8ec8efd9206275c8ff685fc.ctex"]
+source_file="res://assets/pc_sprites/shiny/SALAMENCE.png"
+dest_files=["res://.godot/imported/SALAMENCE.png-900481466a64002e238670aedff82798.ctex"]
 
 [params]
 

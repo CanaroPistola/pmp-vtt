@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l5fmwq5bfr3e"
-path="res://.godot/imported/quilladin.png-c18fb849c850f0f1e3b64c8cf97be7b2.ctex"
+uid="uid://d00pubp7ug88p"
+path="res://.godot/imported/QUILLADIN.png-ee6baa689613780d60d74edb4c50cda1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/quilladin.png"
-dest_files=["res://.godot/imported/quilladin.png-c18fb849c850f0f1e3b64c8cf97be7b2.ctex"]
+source_file="res://assets/pc_sprites/shiny/QUILLADIN.png"
+dest_files=["res://.godot/imported/QUILLADIN.png-ee6baa689613780d60d74edb4c50cda1.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqhdgyabctqmb"
-path="res://.godot/imported/mightyena.png-22a0ddd87cddb4ccb6f657bae00375db.ctex"
+uid="uid://bhwvioj4esr"
+path="res://.godot/imported/MIGHTYENA.png-787f82a6124264cce215690180e41260.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mightyena.png"
-dest_files=["res://.godot/imported/mightyena.png-22a0ddd87cddb4ccb6f657bae00375db.ctex"]
+source_file="res://assets/pc_sprites/MIGHTYENA.png"
+dest_files=["res://.godot/imported/MIGHTYENA.png-787f82a6124264cce215690180e41260.ctex"]
 
 [params]
 

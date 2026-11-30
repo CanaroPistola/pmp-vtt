@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gs5otcuok0wh"
-path="res://.godot/imported/chinchou.png-ba95a610e46428a06500b9d07e535705.ctex"
+uid="uid://ddas6qjyk8322"
+path="res://.godot/imported/CHINCHOU.png-00797ba9bb96604f0e7a54a22f67393a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chinchou.png"
-dest_files=["res://.godot/imported/chinchou.png-ba95a610e46428a06500b9d07e535705.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHINCHOU.png"
+dest_files=["res://.godot/imported/CHINCHOU.png-00797ba9bb96604f0e7a54a22f67393a.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cq5iccliwv0v4"
-path="res://.godot/imported/igglybuff.png-97507f28f8074e6df6d5c674a9111e28.ctex"
+uid="uid://dlqryrbg0mjv0"
+path="res://.godot/imported/IGGLYBUFF.png-c804a438bf481de00c900b1ff75e6d99.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/igglybuff.png"
-dest_files=["res://.godot/imported/igglybuff.png-97507f28f8074e6df6d5c674a9111e28.ctex"]
+source_file="res://assets/pc_sprites/shiny/IGGLYBUFF.png"
+dest_files=["res://.godot/imported/IGGLYBUFF.png-c804a438bf481de00c900b1ff75e6d99.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://doe31i7qe0d52"
-path="res://.godot/imported/clefairy.png-4276c3115a751b884cf1d63ede1aa04a.ctex"
+uid="uid://bhgafyx4cwum"
+path="res://.godot/imported/CLEFAIRY.png-7a0b7becce044fe77a9c1ae520780175.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/clefairy.png"
-dest_files=["res://.godot/imported/clefairy.png-4276c3115a751b884cf1d63ede1aa04a.ctex"]
+source_file="res://assets/pc_sprites/CLEFAIRY.png"
+dest_files=["res://.godot/imported/CLEFAIRY.png-7a0b7becce044fe77a9c1ae520780175.ctex"]
 
 [params]
 

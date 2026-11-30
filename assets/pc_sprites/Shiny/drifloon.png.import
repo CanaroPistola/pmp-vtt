@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o1agh3j5t5x3"
-path="res://.godot/imported/drifloon.png-71d6fe027c64ae1027a8481628015bb8.ctex"
+uid="uid://0w83sglvh32j"
+path="res://.godot/imported/DRIFLOON.png-82738a0ad87d54de758fc9e74b9b6e2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/drifloon.png"
-dest_files=["res://.godot/imported/drifloon.png-71d6fe027c64ae1027a8481628015bb8.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRIFLOON.png"
+dest_files=["res://.godot/imported/DRIFLOON.png-82738a0ad87d54de758fc9e74b9b6e2c.ctex"]
 
 [params]
 

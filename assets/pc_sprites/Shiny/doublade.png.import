@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://beqbm1dbwm8jj"
-path="res://.godot/imported/doublade.png-2f9de4e98a0a515d0e2230540c191bd9.ctex"
+uid="uid://dth85gk3ym3fv"
+path="res://.godot/imported/DOUBLADE.png-f3957bfcadfea72c9a90664a874aa75d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/doublade.png"
-dest_files=["res://.godot/imported/doublade.png-2f9de4e98a0a515d0e2230540c191bd9.ctex"]
+source_file="res://assets/pc_sprites/shiny/DOUBLADE.png"
+dest_files=["res://.godot/imported/DOUBLADE.png-f3957bfcadfea72c9a90664a874aa75d.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ba6x0qi85d28c"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b8ljokykvai68"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_tf354"]
 
@@ -9,6 +9,8 @@ display_name = "Amoonguss"
 id = "amoonguss"
 types = Array[int]([4, 7])
 sr = "8"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 5
 evolution_stage = 2
 armor_class = 14

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bi6ptllguqekn"
-path="res://.godot/imported/scyther.png-d4cef767dfcc98de047148d372aadc52.ctex"
+uid="uid://nb3xr5ur5gga"
+path="res://.godot/imported/SCYTHER.png-76ba4736b8fc7d159ff3771b0bce7219.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/scyther.png"
-dest_files=["res://.godot/imported/scyther.png-d4cef767dfcc98de047148d372aadc52.ctex"]
+source_file="res://assets/pc_sprites/shiny/SCYTHER.png"
+dest_files=["res://.godot/imported/SCYTHER.png-76ba4736b8fc7d159ff3771b0bce7219.ctex"]
 
 [params]
 

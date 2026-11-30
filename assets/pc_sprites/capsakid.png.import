@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8uruuy4x4exc"
-path="res://.godot/imported/capsakid.png-2bbd4e644b6d4e74a656fe0b925d3896.ctex"
+uid="uid://cntfag3hmi4sg"
+path="res://.godot/imported/CAPSAKID.png-072f7a981e06fc57aabef12bd1698b56.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/capsakid.png"
-dest_files=["res://.godot/imported/capsakid.png-2bbd4e644b6d4e74a656fe0b925d3896.ctex"]
+source_file="res://assets/pc_sprites/CAPSAKID.png"
+dest_files=["res://.godot/imported/CAPSAKID.png-072f7a981e06fc57aabef12bd1698b56.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2b7rvhqa63yh"
-path="res://.godot/imported/tentacool.png-41b25a700d7fbdc80c851053451826a9.ctex"
+uid="uid://c65giikm7rko"
+path="res://.godot/imported/TENTACOOL.png-0d7480fb58a56243fa43838263051f17.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tentacool.png"
-dest_files=["res://.godot/imported/tentacool.png-41b25a700d7fbdc80c851053451826a9.ctex"]
+source_file="res://assets/pc_sprites/shiny/TENTACOOL.png"
+dest_files=["res://.godot/imported/TENTACOOL.png-0d7480fb58a56243fa43838263051f17.ctex"]
 
 [params]
 

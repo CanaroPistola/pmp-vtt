@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dorlcr4gb5lve"
-path="res://.godot/imported/purrloin.png-5bef5e0c5a0a9c56eaf246e7793fac59.ctex"
+uid="uid://b261atilh0qa8"
+path="res://.godot/imported/PURRLOIN.png-64ffa83d4ca63f324328f402536b3899.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/purrloin.png"
-dest_files=["res://.godot/imported/purrloin.png-5bef5e0c5a0a9c56eaf246e7793fac59.ctex"]
+source_file="res://assets/pc_sprites/shiny/PURRLOIN.png"
+dest_files=["res://.godot/imported/PURRLOIN.png-64ffa83d4ca63f324328f402536b3899.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://be17xi58hfsdl"
-path="res://.godot/imported/bellossom.png-6702d1a215abe2c8a9f0ece3b3c15d8c.ctex"
+uid="uid://csep6biqc6s1g"
+path="res://.godot/imported/BELLOSSOM.png-b2c09713fbba6134e502a4f784872aa0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bellossom.png"
-dest_files=["res://.godot/imported/bellossom.png-6702d1a215abe2c8a9f0ece3b3c15d8c.ctex"]
+source_file="res://assets/pc_sprites/BELLOSSOM.png"
+dest_files=["res://.godot/imported/BELLOSSOM.png-b2c09713fbba6134e502a4f784872aa0.ctex"]
 
 [params]
 

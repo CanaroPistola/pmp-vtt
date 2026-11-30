@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsnaxb6i4p54i"
-path="res://.godot/imported/crobat.png-5de963c440565a8ff119dbce3f6fe8fe.ctex"
+uid="uid://cct2uy24xxllg"
+path="res://.godot/imported/CROBAT.png-2946d128b23765c0cecf3b76ed668e7e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/crobat.png"
-dest_files=["res://.godot/imported/crobat.png-5de963c440565a8ff119dbce3f6fe8fe.ctex"]
+source_file="res://assets/pc_sprites/CROBAT.png"
+dest_files=["res://.godot/imported/CROBAT.png-2946d128b23765c0cecf3b76ed668e7e.ctex"]
 
 [params]
 

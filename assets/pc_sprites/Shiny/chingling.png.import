@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dy63ghco5wqos"
-path="res://.godot/imported/chingling.png-b9963bba68c453a676c1d67804d81927.ctex"
+uid="uid://7bjxdtmjyf6r"
+path="res://.godot/imported/CHINGLING.png-f11c1cf57558009e1e83d8a7282a5a6e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chingling.png"
-dest_files=["res://.godot/imported/chingling.png-b9963bba68c453a676c1d67804d81927.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHINGLING.png"
+dest_files=["res://.godot/imported/CHINGLING.png-f11c1cf57558009e1e83d8a7282a5a6e.ctex"]
 
 [params]
 

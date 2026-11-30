@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c2lfjs3t1ceuk"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://y7df43vi1j6f"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_jhykd"]
 
@@ -9,6 +9,8 @@ display_name = "Glaceon"
 id = "glaceon"
 types = Array[int]([5])
 sr = "8"
+size_category = "pequeno"
+size_meters = 0.8
 min_level = 5
 evolution_stage = 2
 armor_class = 16

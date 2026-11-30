@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://vygfgx46610p"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b3dj01w75c7fq"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_ty66r"]
 
@@ -9,13 +9,16 @@ display_name = "Eldegoss"
 id = "eldegoss"
 types = Array[int]([4])
 sr = "7"
+size_category = "miúdo"
+size_meters = 0.5
 min_level = 5
 evolution_stage = 2
 armor_class = 17
 hit_points = 50
 hit_dice = "d10"
 movement = {
-0: 9.0
+0: 9.0,
+3: 9.0
 }
 attributes = {
 0: 12,

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dgb5ylq5wt2f4"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ccq3mab4vkts3"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_4bmvx"]
 
@@ -9,6 +9,8 @@ display_name = "Basculegion"
 id = "basculegion"
 types = Array[int]([2, 13])
 sr = "11"
+size_category = "grande"
+size_meters = 3.0
 min_level = 8
 evolution_stage = 2
 armor_class = 15
@@ -59,11 +61,13 @@ variant_data = {
 }
 },
 "display_name": "Basculegion Fêmea",
-"is_default": false
+"is_default": false,
+"original_species": "Basculegion Fêmea"
 },
 "Basculegion Macho": {
 "diff": {},
 "display_name": "Basculegion Macho",
-"is_default": true
+"is_default": true,
+"original_species": "Basculegion Macho"
 }
 }

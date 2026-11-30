@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dqfgylnvci7nm"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cfwxph3lactpv"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wflub"]
 
@@ -9,11 +9,16 @@ display_name = "Claydol"
 id = "claydol"
 types = Array[int]([8, 10])
 sr = "11"
+size_category = "médio"
+size_meters = 1.5
 min_level = 8
 evolution_stage = 2
 armor_class = 18
 hit_points = 88
 hit_dice = "d10"
+movement = {
+3: 7.5
+}
 attributes = {
 0: 16,
 1: 15,

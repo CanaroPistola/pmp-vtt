@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uhaqud0fo57n"
-path="res://.godot/imported/orthworm.png-71c4830e0d3fe205c3a804f150e0345a.ctex"
+uid="uid://okhg3xrt4fy"
+path="res://.godot/imported/ORTHWORM.png-926dbea62c1e04000a0a6c45485c3c27.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/orthworm.png"
-dest_files=["res://.godot/imported/orthworm.png-71c4830e0d3fe205c3a804f150e0345a.ctex"]
+source_file="res://assets/pc_sprites/ORTHWORM.png"
+dest_files=["res://.godot/imported/ORTHWORM.png-926dbea62c1e04000a0a6c45485c3c27.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mumbcmp8xjso"
-path="res://.godot/imported/tyranitar.png-591c3318ed1e370471e8fad8f95df3b3.ctex"
+uid="uid://bqiuu3wudq3b6"
+path="res://.godot/imported/TYRANITAR.png-dfd7f3f15b28653500d1ef1424aecd59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tyranitar.png"
-dest_files=["res://.godot/imported/tyranitar.png-591c3318ed1e370471e8fad8f95df3b3.ctex"]
+source_file="res://assets/pc_sprites/TYRANITAR.png"
+dest_files=["res://.godot/imported/TYRANITAR.png-dfd7f3f15b28653500d1ef1424aecd59.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4b825wjncldo"
-path="res://.godot/imported/magikarp.png-35f5805f23d89c331228bc8cfa9f8f29.ctex"
+uid="uid://bjn7a0yl7rb80"
+path="res://.godot/imported/MAGIKARP.png-cdc557d8bac74801e61d72434627b2f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magikarp.png"
-dest_files=["res://.godot/imported/magikarp.png-35f5805f23d89c331228bc8cfa9f8f29.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGIKARP.png"
+dest_files=["res://.godot/imported/MAGIKARP.png-cdc557d8bac74801e61d72434627b2f9.ctex"]
 
 [params]
 

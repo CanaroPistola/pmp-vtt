@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cthig0yojvc70"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://oiqhv7afmkq5"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_icy6q"]
 
@@ -9,6 +9,8 @@ display_name = "Eelektrik"
 id = "eelektrik"
 types = Array[int]([3])
 sr = "5"
+size_category = "médio"
+size_meters = 1.2
 min_level = 5
 evolution_stage = 2
 armor_class = 14
@@ -16,7 +18,8 @@ hit_points = 50
 hit_dice = "d8"
 movement = {
 0: 1.5,
-1: 9.0
+1: 9.0,
+3: 9.0
 }
 attributes = {
 0: 15,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8piifqv05x1s"
-path="res://.godot/imported/finizen.png-42867da8f9f57d41f5746338698346c9.ctex"
+uid="uid://bjmy0vqk8qtuv"
+path="res://.godot/imported/FINIZEN.png-2e24dca79a927d96d480dbc2e0e0d942.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/finizen.png"
-dest_files=["res://.godot/imported/finizen.png-42867da8f9f57d41f5746338698346c9.ctex"]
+source_file="res://assets/pc_sprites/FINIZEN.png"
+dest_files=["res://.godot/imported/FINIZEN.png-2e24dca79a927d96d480dbc2e0e0d942.ctex"]
 
 [params]
 

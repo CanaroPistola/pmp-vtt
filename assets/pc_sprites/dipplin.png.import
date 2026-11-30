@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnjgd7bo8uipk"
-path="res://.godot/imported/dipplin.png-3ac9e2d4af148cb96394c59bc43c65e1.ctex"
+uid="uid://dyd8n1rt8lm1d"
+path="res://.godot/imported/DIPPLIN.png-d0248ca5b07d4bb68409b5b65762db91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dipplin.png"
-dest_files=["res://.godot/imported/dipplin.png-3ac9e2d4af148cb96394c59bc43c65e1.ctex"]
+source_file="res://assets/pc_sprites/DIPPLIN.png"
+dest_files=["res://.godot/imported/DIPPLIN.png-d0248ca5b07d4bb68409b5b65762db91.ctex"]
 
 [params]
 

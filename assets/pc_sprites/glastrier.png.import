@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2nx4nj5f3u5e"
-path="res://.godot/imported/glastrier.png-5caa892efc8f4190a17a24e8f5e83b8c.ctex"
+uid="uid://b2fxgducxdfog"
+path="res://.godot/imported/GLASTRIER.png-04848820b0e2030816f1f0061b094a5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/glastrier.png"
-dest_files=["res://.godot/imported/glastrier.png-5caa892efc8f4190a17a24e8f5e83b8c.ctex"]
+source_file="res://assets/pc_sprites/GLASTRIER.png"
+dest_files=["res://.godot/imported/GLASTRIER.png-04848820b0e2030816f1f0061b094a5f.ctex"]
 
 [params]
 

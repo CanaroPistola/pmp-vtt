@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c1c7xyj1foynn"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dhju5fwwnwb8y"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_t1vqr"]
 
@@ -9,11 +9,16 @@ display_name = "Tapu Bulu"
 id = "tapu_bulu"
 types = Array[int]([4, 17])
 sr = "15"
+size_category = "médio"
+size_meters = 1.9
 min_level = 15
 evolution_stage = 1
 armor_class = 20
 hit_points = 366
 hit_dice = "d20"
+movement = {
+3: 15.0
+}
 attributes = {
 0: 22,
 1: 17,

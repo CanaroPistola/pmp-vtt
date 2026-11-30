@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dquisfb21fx8r"
-path="res://.godot/imported/goomy.png-0c829e572ffb30cc4f73d46b62533ea2.ctex"
+uid="uid://5mnbudo0iew5"
+path="res://.godot/imported/GOOMY.png-3da6023de1fc780b45d9a4671fa9639a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/goomy.png"
-dest_files=["res://.godot/imported/goomy.png-0c829e572ffb30cc4f73d46b62533ea2.ctex"]
+source_file="res://assets/pc_sprites/shiny/GOOMY.png"
+dest_files=["res://.godot/imported/GOOMY.png-3da6023de1fc780b45d9a4671fa9639a.ctex"]
 
 [params]
 

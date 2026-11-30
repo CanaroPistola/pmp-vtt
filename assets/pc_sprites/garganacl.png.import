@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgwog0c50p5fa"
-path="res://.godot/imported/garganacl.png-58e953161296798d8bd79431097bb46e.ctex"
+uid="uid://lhcn0x7fgqlw"
+path="res://.godot/imported/GARGANACL.png-13ef3c4b3094d9f4bb9ad71d6e08097e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/garganacl.png"
-dest_files=["res://.godot/imported/garganacl.png-58e953161296798d8bd79431097bb46e.ctex"]
+source_file="res://assets/pc_sprites/GARGANACL.png"
+dest_files=["res://.godot/imported/GARGANACL.png-13ef3c4b3094d9f4bb9ad71d6e08097e.ctex"]
 
 [params]
 

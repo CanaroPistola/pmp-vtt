@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpr5yq41eljpq"
-path="res://.godot/imported/deoxys.png-024b0888091779c477898eb57b9dbf94.ctex"
+uid="uid://7t1cugiyqr5g"
+path="res://.godot/imported/DEOXYS.png-6d9206e74fb8ef9d3491073bbeaa762e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/deoxys.png"
-dest_files=["res://.godot/imported/deoxys.png-024b0888091779c477898eb57b9dbf94.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEOXYS.png"
+dest_files=["res://.godot/imported/DEOXYS.png-6d9206e74fb8ef9d3491073bbeaa762e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6hv8kfe0j52d"
-path="res://.godot/imported/karrablast.png-33062523fb36775c18684e544df663e0.ctex"
+uid="uid://b7hrqgaamd21v"
+path="res://.godot/imported/KARRABLAST.png-df9853f28aa1c239111cd567c848bb94.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/karrablast.png"
-dest_files=["res://.godot/imported/karrablast.png-33062523fb36775c18684e544df663e0.ctex"]
+source_file="res://assets/pc_sprites/shiny/KARRABLAST.png"
+dest_files=["res://.godot/imported/KARRABLAST.png-df9853f28aa1c239111cd567c848bb94.ctex"]
 
 [params]
 

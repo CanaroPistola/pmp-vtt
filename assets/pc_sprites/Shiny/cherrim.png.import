@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b77eujhkmdook"
-path="res://.godot/imported/cherrim.png-ec6acd66e271796b89cc9bbec2328ff0.ctex"
+uid="uid://wc2g7ft2kc8j"
+path="res://.godot/imported/CHERRIM.png-785bd5d8238826a38863da6239ce7c0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cherrim.png"
-dest_files=["res://.godot/imported/cherrim.png-ec6acd66e271796b89cc9bbec2328ff0.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHERRIM.png"
+dest_files=["res://.godot/imported/CHERRIM.png-785bd5d8238826a38863da6239ce7c0c.ctex"]
 
 [params]
 

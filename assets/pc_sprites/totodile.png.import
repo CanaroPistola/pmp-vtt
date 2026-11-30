@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8rxffwemta25"
-path="res://.godot/imported/totodile.png-b75b8b1fce1d8c812dfb9db291197c60.ctex"
+uid="uid://cq536ouogvw8y"
+path="res://.godot/imported/TOTODILE.png-544a4aceb4cad4b7b60d8d89438c5a02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/totodile.png"
-dest_files=["res://.godot/imported/totodile.png-b75b8b1fce1d8c812dfb9db291197c60.ctex"]
+source_file="res://assets/pc_sprites/TOTODILE.png"
+dest_files=["res://.godot/imported/TOTODILE.png-544a4aceb4cad4b7b60d8d89438c5a02.ctex"]
 
 [params]
 

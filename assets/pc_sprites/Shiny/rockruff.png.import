@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpvufifu2h1ux"
-path="res://.godot/imported/rockruff.png-cfd7ad4b69677c7424669340282b7915.ctex"
+uid="uid://c4m45fv1vfcik"
+path="res://.godot/imported/ROCKRUFF.png-56bb320d853b05c06141198be9c426ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rockruff.png"
-dest_files=["res://.godot/imported/rockruff.png-cfd7ad4b69677c7424669340282b7915.ctex"]
+source_file="res://assets/pc_sprites/shiny/ROCKRUFF.png"
+dest_files=["res://.godot/imported/ROCKRUFF.png-56bb320d853b05c06141198be9c426ef.ctex"]
 
 [params]
 

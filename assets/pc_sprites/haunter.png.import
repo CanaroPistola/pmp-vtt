@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://60rlpew1mw3c"
-path="res://.godot/imported/haunter.png-dd4fe434214e028c80ff315a4b9704f0.ctex"
+uid="uid://dgf36libw5bko"
+path="res://.godot/imported/HAUNTER.png-72b4490b93a6659a512c9914c768fe4c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/haunter.png"
-dest_files=["res://.godot/imported/haunter.png-dd4fe434214e028c80ff315a4b9704f0.ctex"]
+source_file="res://assets/pc_sprites/HAUNTER.png"
+dest_files=["res://.godot/imported/HAUNTER.png-72b4490b93a6659a512c9914c768fe4c.ctex"]
 
 [params]
 

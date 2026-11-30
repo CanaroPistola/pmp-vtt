@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o3wpfhu1mnnx"
-path="res://.godot/imported/cramorant.png-1edd94b333517ece74104750e04e9821.ctex"
+uid="uid://b187lh862g3n"
+path="res://.godot/imported/CRAMORANT.png-482ab2c9c4027a6b38e3b586521d21d0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cramorant.png"
-dest_files=["res://.godot/imported/cramorant.png-1edd94b333517ece74104750e04e9821.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRAMORANT.png"
+dest_files=["res://.godot/imported/CRAMORANT.png-482ab2c9c4027a6b38e3b586521d21d0.ctex"]
 
 [params]
 

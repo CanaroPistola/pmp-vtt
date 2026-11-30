@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cietjtmqw63vn"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b8anaa6ayhoqo"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_em3ye"]
 
@@ -9,6 +9,8 @@ display_name = "Cacturne"
 id = "cacturne"
 types = Array[int]([4, 15])
 sr = "8"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 14

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ykp2c6qp4ub3"
-path="res://.godot/imported/tarountula.png-73251be36aba20d830128de078944bc3.ctex"
+uid="uid://bhjr58peq8lfv"
+path="res://.godot/imported/TAROUNTULA.png-37a92a3bbbac6513527261e7f59929d8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tarountula.png"
-dest_files=["res://.godot/imported/tarountula.png-73251be36aba20d830128de078944bc3.ctex"]
+source_file="res://assets/pc_sprites/TAROUNTULA.png"
+dest_files=["res://.godot/imported/TAROUNTULA.png-37a92a3bbbac6513527261e7f59929d8.ctex"]
 
 [params]
 

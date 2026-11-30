@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qxr7gipsuvpw"
-path="res://.godot/imported/shelgon.png-0f7e323bb91e225cb8f322d47fa1a57a.ctex"
+uid="uid://bcoautk7ncc2i"
+path="res://.godot/imported/SHELGON.png-355da1a059c00a3491ed6a0e5b6f9ef5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shelgon.png"
-dest_files=["res://.godot/imported/shelgon.png-0f7e323bb91e225cb8f322d47fa1a57a.ctex"]
+source_file="res://assets/pc_sprites/SHELGON.png"
+dest_files=["res://.godot/imported/SHELGON.png-355da1a059c00a3491ed6a0e5b6f9ef5.ctex"]
 
 [params]
 

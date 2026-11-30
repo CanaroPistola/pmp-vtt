@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://debme8yv5gtng"
-path="res://.godot/imported/pheromosa.png-11da9dc3edfc564cad1e1f3977834dfa.ctex"
+uid="uid://c223yosxnu65d"
+path="res://.godot/imported/PHEROMOSA.png-ddf6114208a11c62dd0d3ddb23be8ffc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pheromosa.png"
-dest_files=["res://.godot/imported/pheromosa.png-11da9dc3edfc564cad1e1f3977834dfa.ctex"]
+source_file="res://assets/pc_sprites/PHEROMOSA.png"
+dest_files=["res://.godot/imported/PHEROMOSA.png-ddf6114208a11c62dd0d3ddb23be8ffc.ctex"]
 
 [params]
 

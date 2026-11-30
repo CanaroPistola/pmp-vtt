@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dixwv5lm6j371"
-path="res://.godot/imported/toedscruel.png-02012be49f109b24e7104879c0113367.ctex"
+uid="uid://djjwmy0h2luh3"
+path="res://.godot/imported/TOEDSCRUEL.png-d0aa94d7f254717cce6343c90db2c0e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/toedscruel.png"
-dest_files=["res://.godot/imported/toedscruel.png-02012be49f109b24e7104879c0113367.ctex"]
+source_file="res://assets/pc_sprites/TOEDSCRUEL.png"
+dest_files=["res://.godot/imported/TOEDSCRUEL.png-d0aa94d7f254717cce6343c90db2c0e2.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dymewmt5dlr8o"
-path="res://.godot/imported/rapidash.png-b6438025d8f3d2ffa530bdad74e0e8b1.ctex"
+uid="uid://b1juetwfws4l7"
+path="res://.godot/imported/RAPIDASH.png-564bb7b04b242aca7f1d49f861e4736a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rapidash.png"
-dest_files=["res://.godot/imported/rapidash.png-b6438025d8f3d2ffa530bdad74e0e8b1.ctex"]
+source_file="res://assets/pc_sprites/RAPIDASH.png"
+dest_files=["res://.godot/imported/RAPIDASH.png-564bb7b04b242aca7f1d49f861e4736a.ctex"]
 
 [params]
 

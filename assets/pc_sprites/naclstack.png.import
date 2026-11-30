@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqp0pk3mov4sw"
-path="res://.godot/imported/naclstack.png-274263e6f3db089fa90316632cfd0271.ctex"
+uid="uid://bwjl8344nlgr2"
+path="res://.godot/imported/NACLSTACK.png-c5e2ad2ca1daa6901186de7bf32938c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/naclstack.png"
-dest_files=["res://.godot/imported/naclstack.png-274263e6f3db089fa90316632cfd0271.ctex"]
+source_file="res://assets/pc_sprites/NACLSTACK.png"
+dest_files=["res://.godot/imported/NACLSTACK.png-c5e2ad2ca1daa6901186de7bf32938c0.ctex"]
 
 [params]
 

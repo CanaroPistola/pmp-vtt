@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjw5v8fuvchme"
-path="res://.godot/imported/mantyke.png-a5370ea42219334ab2abd6e7f6320e58.ctex"
+uid="uid://d2i5cwxgby78r"
+path="res://.godot/imported/MANTYKE.png-0fcdea613989721a2af07b057d5660c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mantyke.png"
-dest_files=["res://.godot/imported/mantyke.png-a5370ea42219334ab2abd6e7f6320e58.ctex"]
+source_file="res://assets/pc_sprites/shiny/MANTYKE.png"
+dest_files=["res://.godot/imported/MANTYKE.png-0fcdea613989721a2af07b057d5660c9.ctex"]
 
 [params]
 

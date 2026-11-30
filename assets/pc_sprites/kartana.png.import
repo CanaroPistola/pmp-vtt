@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv0h7dx63vix8"
-path="res://.godot/imported/kartana.png-d6faebd9808a03a36c4242aafc183572.ctex"
+uid="uid://dfemnbuimkjbj"
+path="res://.godot/imported/KARTANA.png-d3ccd94b47ff240493d77f0b72707cbb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kartana.png"
-dest_files=["res://.godot/imported/kartana.png-d6faebd9808a03a36c4242aafc183572.ctex"]
+source_file="res://assets/pc_sprites/KARTANA.png"
+dest_files=["res://.godot/imported/KARTANA.png-d3ccd94b47ff240493d77f0b72707cbb.ctex"]
 
 [params]
 

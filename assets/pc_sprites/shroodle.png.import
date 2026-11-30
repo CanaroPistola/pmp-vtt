@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b67dgu1yr08ev"
-path="res://.godot/imported/shroodle.png-48c607f92efcb074fe351a01bc03fa25.ctex"
+uid="uid://dgmmw6ructmp6"
+path="res://.godot/imported/SHROODLE.png-3ced3f2349878490ef8a7a317a98ab6f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shroodle.png"
-dest_files=["res://.godot/imported/shroodle.png-48c607f92efcb074fe351a01bc03fa25.ctex"]
+source_file="res://assets/pc_sprites/SHROODLE.png"
+dest_files=["res://.godot/imported/SHROODLE.png-3ced3f2349878490ef8a7a317a98ab6f.ctex"]
 
 [params]
 

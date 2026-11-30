@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5uuud4a6nxaj"
-path="res://.godot/imported/cetoddle.png-12223e4d47691e7038bf75b3e2964bfb.ctex"
+uid="uid://digxbrimyiaec"
+path="res://.godot/imported/CETODDLE.png-ec90933aa06426b3f3218e4ccbfbbd8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cetoddle.png"
-dest_files=["res://.godot/imported/cetoddle.png-12223e4d47691e7038bf75b3e2964bfb.ctex"]
+source_file="res://assets/pc_sprites/CETODDLE.png"
+dest_files=["res://.godot/imported/CETODDLE.png-ec90933aa06426b3f3218e4ccbfbbd8d.ctex"]
 
 [params]
 

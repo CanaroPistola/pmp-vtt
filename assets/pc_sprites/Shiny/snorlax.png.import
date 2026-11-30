@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cd0ose4cry4lu"
-path="res://.godot/imported/snorlax.png-e284096b62a7476d20bce9299b9ea639.ctex"
+uid="uid://nqqdtuefj6wc"
+path="res://.godot/imported/SNORLAX.png-0808efba2b3ee009dbb539529cc59bcb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/snorlax.png"
-dest_files=["res://.godot/imported/snorlax.png-e284096b62a7476d20bce9299b9ea639.ctex"]
+source_file="res://assets/pc_sprites/shiny/SNORLAX.png"
+dest_files=["res://.godot/imported/SNORLAX.png-0808efba2b3ee009dbb539529cc59bcb.ctex"]
 
 [params]
 

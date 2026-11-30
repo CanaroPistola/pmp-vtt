@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cic0sv5hgk2oh"
-path="res://.godot/imported/surskit.png-8c58737f1283a9af2ef7056171e8a82d.ctex"
+uid="uid://c6ig8hsy7qwub"
+path="res://.godot/imported/SURSKIT.png-4862fde099f84fce622dd1c657c8c30b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/surskit.png"
-dest_files=["res://.godot/imported/surskit.png-8c58737f1283a9af2ef7056171e8a82d.ctex"]
+source_file="res://assets/pc_sprites/shiny/SURSKIT.png"
+dest_files=["res://.godot/imported/SURSKIT.png-4862fde099f84fce622dd1c657c8c30b.ctex"]
 
 [params]
 

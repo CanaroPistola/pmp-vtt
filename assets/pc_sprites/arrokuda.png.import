@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjb02yxljn73u"
-path="res://.godot/imported/arrokuda.png-939d2e0e99c72ecd1e548e9234fb7265.ctex"
+uid="uid://sgtf4c3vrps5"
+path="res://.godot/imported/ARROKUDA.png-6aafeec1bdf2964cfdd596a3a4d39215.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arrokuda.png"
-dest_files=["res://.godot/imported/arrokuda.png-939d2e0e99c72ecd1e548e9234fb7265.ctex"]
+source_file="res://assets/pc_sprites/ARROKUDA.png"
+dest_files=["res://.godot/imported/ARROKUDA.png-6aafeec1bdf2964cfdd596a3a4d39215.ctex"]
 
 [params]
 

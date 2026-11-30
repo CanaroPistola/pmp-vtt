@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://doayrpm2nvk3"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dnobac6dl3nmo"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_2oaca"]
 
@@ -9,11 +9,16 @@ display_name = "Diancie"
 id = "diancie"
 types = Array[int]([12, 17])
 sr = "15"
+size_category = "pequeno"
+size_meters = 0.7
 min_level = 20
 evolution_stage = 1
 armor_class = 20
 hit_points = 288
 hit_dice = "d12"
+movement = {
+3: 10.5
+}
 attributes = {
 0: 18,
 1: 20,

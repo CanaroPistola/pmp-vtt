@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qm2j054uqyr"
-path="res://.godot/imported/pawniard.png-3a0176cf369fe7a29b19c3bd10359d39.ctex"
+uid="uid://m58ke4uxb6q6"
+path="res://.godot/imported/PAWNIARD.png-e0b338e4f454f42a91f735b27d5050bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pawniard.png"
-dest_files=["res://.godot/imported/pawniard.png-3a0176cf369fe7a29b19c3bd10359d39.ctex"]
+source_file="res://assets/pc_sprites/PAWNIARD.png"
+dest_files=["res://.godot/imported/PAWNIARD.png-e0b338e4f454f42a91f735b27d5050bd.ctex"]
 
 [params]
 

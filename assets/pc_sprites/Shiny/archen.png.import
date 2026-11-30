@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blr1y12kafxgp"
-path="res://.godot/imported/archen.png-2f88ea286e228cf4ae8abf14a70a0ccc.ctex"
+uid="uid://12ayj08edcm0"
+path="res://.godot/imported/ARCHEN.png-676b67c7c54dfb1466076968953c1883.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/archen.png"
-dest_files=["res://.godot/imported/archen.png-2f88ea286e228cf4ae8abf14a70a0ccc.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARCHEN.png"
+dest_files=["res://.godot/imported/ARCHEN.png-676b67c7c54dfb1466076968953c1883.ctex"]
 
 [params]
 

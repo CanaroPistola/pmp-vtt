@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6x7p00wpyhbn"
-path="res://.godot/imported/mabosstiff.png-cf3c00cf231b4da9b10b36913bce00d5.ctex"
+uid="uid://cksq7u4skjjw2"
+path="res://.godot/imported/MABOSSTIFF.png-dfdc278c72d57d203a5638b793bc7e83.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mabosstiff.png"
-dest_files=["res://.godot/imported/mabosstiff.png-cf3c00cf231b4da9b10b36913bce00d5.ctex"]
+source_file="res://assets/pc_sprites/MABOSSTIFF.png"
+dest_files=["res://.godot/imported/MABOSSTIFF.png-dfdc278c72d57d203a5638b793bc7e83.ctex"]
 
 [params]
 

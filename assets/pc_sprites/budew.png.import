@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxj8e13eucpei"
-path="res://.godot/imported/budew.png-88a1d7fd124e8341a42c1c4152a1a124.ctex"
+uid="uid://cwnjoqpenghwe"
+path="res://.godot/imported/BUDEW.png-14f0060de2cc7d1b011841a580b9d6ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/budew.png"
-dest_files=["res://.godot/imported/budew.png-88a1d7fd124e8341a42c1c4152a1a124.ctex"]
+source_file="res://assets/pc_sprites/BUDEW.png"
+dest_files=["res://.godot/imported/BUDEW.png-14f0060de2cc7d1b011841a580b9d6ef.ctex"]
 
 [params]
 

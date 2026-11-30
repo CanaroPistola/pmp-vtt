@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwre15tq6jljn"
-path="res://.godot/imported/samurott.png-1978904def078e88289b8b766a0752e9.ctex"
+uid="uid://ctwhgw10v85bo"
+path="res://.godot/imported/SAMUROTT.png-ffc585be4b110a6069d909eda038475d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/samurott.png"
-dest_files=["res://.godot/imported/samurott.png-1978904def078e88289b8b766a0752e9.ctex"]
+source_file="res://assets/pc_sprites/SAMUROTT.png"
+dest_files=["res://.godot/imported/SAMUROTT.png-ffc585be4b110a6069d909eda038475d.ctex"]
 
 [params]
 

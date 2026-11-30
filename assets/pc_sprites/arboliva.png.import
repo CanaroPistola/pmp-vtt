@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnkoh2m110jfg"
-path="res://.godot/imported/arboliva.png-44990707a443eacad9027e011dc1e963.ctex"
+uid="uid://c40w71ek0qlof"
+path="res://.godot/imported/ARBOLIVA.png-b3e61925f18dbd02f9ed06d8128ccb51.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arboliva.png"
-dest_files=["res://.godot/imported/arboliva.png-44990707a443eacad9027e011dc1e963.ctex"]
+source_file="res://assets/pc_sprites/ARBOLIVA.png"
+dest_files=["res://.godot/imported/ARBOLIVA.png-b3e61925f18dbd02f9ed06d8128ccb51.ctex"]
 
 [params]
 

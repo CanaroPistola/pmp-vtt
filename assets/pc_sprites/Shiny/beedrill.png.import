@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwtwb8cdhg2ta"
-path="res://.godot/imported/beedrill.png-0bf09aac4b1f76469dfdd0d86ef4238a.ctex"
+uid="uid://cdqgnoglx8lx3"
+path="res://.godot/imported/BEEDRILL.png-10bf23844ef82bde3b100251c7e72584.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/beedrill.png"
-dest_files=["res://.godot/imported/beedrill.png-0bf09aac4b1f76469dfdd0d86ef4238a.ctex"]
+source_file="res://assets/pc_sprites/shiny/BEEDRILL.png"
+dest_files=["res://.godot/imported/BEEDRILL.png-10bf23844ef82bde3b100251c7e72584.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw82yqvw03iav"
-path="res://.godot/imported/pyroar.png-7d247fd997c584746a2c5ee20247d834.ctex"
+uid="uid://whqsid3sfjii"
+path="res://.godot/imported/PYROAR.png-c1a45f01ecff4d88df30e915c4b85f4c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pyroar.png"
-dest_files=["res://.godot/imported/pyroar.png-7d247fd997c584746a2c5ee20247d834.ctex"]
+source_file="res://assets/pc_sprites/shiny/PYROAR.png"
+dest_files=["res://.godot/imported/PYROAR.png-c1a45f01ecff4d88df30e915c4b85f4c.ctex"]
 
 [params]
 

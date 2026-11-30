@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv8lnjxplvwt6"
-path="res://.godot/imported/woobat.png-84d8dd2b656515d0b552d12fa8839153.ctex"
+uid="uid://v4hauwcx0eyp"
+path="res://.godot/imported/WOOBAT.png-f3adab84558d75919ac6b286fb04a937.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/woobat.png"
-dest_files=["res://.godot/imported/woobat.png-84d8dd2b656515d0b552d12fa8839153.ctex"]
+source_file="res://assets/pc_sprites/WOOBAT.png"
+dest_files=["res://.godot/imported/WOOBAT.png-f3adab84558d75919ac6b286fb04a937.ctex"]
 
 [params]
 

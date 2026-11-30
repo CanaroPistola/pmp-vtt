@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtgbbqjvmtha5"
-path="res://.godot/imported/meowstic.png-877c54ce55d4a2cce3f86fe9e811db19.ctex"
+uid="uid://cgps6xhidk3iy"
+path="res://.godot/imported/MEOWSTIC.png-2a84dd047dcd1cdf186859505e7bd3ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/meowstic.png"
-dest_files=["res://.godot/imported/meowstic.png-877c54ce55d4a2cce3f86fe9e811db19.ctex"]
+source_file="res://assets/pc_sprites/shiny/MEOWSTIC.png"
+dest_files=["res://.godot/imported/MEOWSTIC.png-2a84dd047dcd1cdf186859505e7bd3ee.ctex"]
 
 [params]
 

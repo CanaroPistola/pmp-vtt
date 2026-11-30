@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckxxhlbx5ifig"
-path="res://.godot/imported/sobble.png-558ddabdccdccc3c20e231f4bbbec86e.ctex"
+uid="uid://d1atvls0p2od"
+path="res://.godot/imported/SOBBLE.png-ffccbcb632fdcba38a07dd212a993c6b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sobble.png"
-dest_files=["res://.godot/imported/sobble.png-558ddabdccdccc3c20e231f4bbbec86e.ctex"]
+source_file="res://assets/pc_sprites/SOBBLE.png"
+dest_files=["res://.godot/imported/SOBBLE.png-ffccbcb632fdcba38a07dd212a993c6b.ctex"]
 
 [params]
 

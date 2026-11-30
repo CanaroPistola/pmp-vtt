@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://s27q64eejw1a"
-path="res://.godot/imported/serperior.png-9dda81f949bd23ac87d31bb503404845.ctex"
+uid="uid://dblinxmtxvk4"
+path="res://.godot/imported/SERPERIOR.png-7a4e7cc3ff46cc94730288bb2c1171e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/serperior.png"
-dest_files=["res://.godot/imported/serperior.png-9dda81f949bd23ac87d31bb503404845.ctex"]
+source_file="res://assets/pc_sprites/shiny/SERPERIOR.png"
+dest_files=["res://.godot/imported/SERPERIOR.png-7a4e7cc3ff46cc94730288bb2c1171e9.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b8w85pjb48tvg"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d27xax7k0amac"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_i5j2q"]
 
@@ -9,6 +9,8 @@ display_name = "Zigzagoon"
 id = "zigzagoon"
 types = Array[int]([0])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.4
 evolution_stage = 1
 armor_class = 12
 hit_points = 16
@@ -53,7 +55,8 @@ variant_data = {
 "Zigzagoon": {
 "diff": {},
 "display_name": "Zigzagoon",
-"is_default": true
+"is_default": true,
+"original_species": "Zigzagoon"
 },
 "Zigzagoon de Galar": {
 "diff": {
@@ -79,6 +82,7 @@ variant_data = {
 "types": [15, 0]
 },
 "display_name": "Zigzagoon de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Zigzagoon de Galar"
 }
 }

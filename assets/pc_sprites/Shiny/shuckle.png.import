@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuvsybe30wdfb"
-path="res://.godot/imported/shuckle.png-c44a1fd117182e2ac68152d734f30a21.ctex"
+uid="uid://bl1plg88kwuyu"
+path="res://.godot/imported/SHUCKLE.png-0fb21c0bd7eddf9965dcde664e84d5f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shuckle.png"
-dest_files=["res://.godot/imported/shuckle.png-c44a1fd117182e2ac68152d734f30a21.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHUCKLE.png"
+dest_files=["res://.godot/imported/SHUCKLE.png-0fb21c0bd7eddf9965dcde664e84d5f7.ctex"]
 
 [params]
 

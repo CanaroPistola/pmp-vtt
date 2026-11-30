@@ -9,11 +9,6 @@ const DATA := {
 		"skills_fixed": [Constants.Skill.ACROBACIA],
 		"skills_expert": [Constants.Skill.ACROBACIA]
 	},
-	"alerta": {
-		"display_name": "Alerta",
-		"description": "Você recebe +5 de bônus em iniciativa. Você não pode ser surpreso enquanto estiver consciente. Outras criaturas não ganham vantagem nas jogadas de ataque contra você por estarem escondidas de você.",
-		"attribute_bonus": {}, "skills_fixed": [], "skills_expert": []
-	},
 	"atleta": {
 		"display_name": "Atleta",
 		"description": "Aumente seu valor de Força ou Destreza em 1. Quando você estiver caído, se levantar requer apenas 1,5 metro do seu deslocamento. Escalar não custa movimento adicional a você. Você pode realizar um salto em distância correndo ou um salto em altura correndo se movendo apenas um passo de ajuste de 1,5 metro, ao invés de 3 metros.",

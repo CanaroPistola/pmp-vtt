@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b22d1x5u464ei"
-path="res://.godot/imported/krabby.png-5b91652adad93fa7ed0cfd5cd86c8343.ctex"
+uid="uid://dxiy6qkw7l7vn"
+path="res://.godot/imported/KRABBY.png-45dfb7a1d9663eeb202b446648ed12d5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/krabby.png"
-dest_files=["res://.godot/imported/krabby.png-5b91652adad93fa7ed0cfd5cd86c8343.ctex"]
+source_file="res://assets/pc_sprites/shiny/KRABBY.png"
+dest_files=["res://.godot/imported/KRABBY.png-45dfb7a1d9663eeb202b446648ed12d5.ctex"]
 
 [params]
 

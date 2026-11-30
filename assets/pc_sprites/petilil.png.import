@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://sy5t8uofnjc7"
-path="res://.godot/imported/petilil.png-8da964aa5cc7a9ff413d40b4d0a83092.ctex"
+uid="uid://cd2lfvjtns084"
+path="res://.godot/imported/PETILIL.png-5c89b61a22c22e41f58e55c5948bacb4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/petilil.png"
-dest_files=["res://.godot/imported/petilil.png-8da964aa5cc7a9ff413d40b4d0a83092.ctex"]
+source_file="res://assets/pc_sprites/PETILIL.png"
+dest_files=["res://.godot/imported/PETILIL.png-5c89b61a22c22e41f58e55c5948bacb4.ctex"]
 
 [params]
 

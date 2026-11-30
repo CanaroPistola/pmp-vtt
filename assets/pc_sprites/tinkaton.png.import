@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cd3b3w40vhs3d"
-path="res://.godot/imported/tinkaton.png-4f094c4f7f45e4a3b669eb56fe3d2c80.ctex"
+uid="uid://yemmspwpma2q"
+path="res://.godot/imported/TINKATON.png-956a35aae0906e6c7b3504c1154f71fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tinkaton.png"
-dest_files=["res://.godot/imported/tinkaton.png-4f094c4f7f45e4a3b669eb56fe3d2c80.ctex"]
+source_file="res://assets/pc_sprites/TINKATON.png"
+dest_files=["res://.godot/imported/TINKATON.png-956a35aae0906e6c7b3504c1154f71fb.ctex"]
 
 [params]
 

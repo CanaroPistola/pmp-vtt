@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mcvu4rexra4x"
-path="res://.godot/imported/orbeetle.png-c15f47e05a92bcd440c618ecbe6af5fd.ctex"
+uid="uid://b3vrf6ivkf1q6"
+path="res://.godot/imported/ORBEETLE.png-a9f7e389f2b226d07cee06c86dfafca3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/orbeetle.png"
-dest_files=["res://.godot/imported/orbeetle.png-c15f47e05a92bcd440c618ecbe6af5fd.ctex"]
+source_file="res://assets/pc_sprites/shiny/ORBEETLE.png"
+dest_files=["res://.godot/imported/ORBEETLE.png-a9f7e389f2b226d07cee06c86dfafca3.ctex"]
 
 [params]
 

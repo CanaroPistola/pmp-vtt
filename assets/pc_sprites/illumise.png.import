@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xpe00yh3deaj"
-path="res://.godot/imported/illumise.png-d013087810026dfe3251f306776609c8.ctex"
+uid="uid://dsehk7wswxrjg"
+path="res://.godot/imported/ILLUMISE.png-8f7c1c5591461ac212319cbaf28180bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/illumise.png"
-dest_files=["res://.godot/imported/illumise.png-d013087810026dfe3251f306776609c8.ctex"]
+source_file="res://assets/pc_sprites/ILLUMISE.png"
+dest_files=["res://.godot/imported/ILLUMISE.png-8f7c1c5591461ac212319cbaf28180bc.ctex"]
 
 [params]
 

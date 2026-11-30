@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://13sof3faktd"
-path="res://.godot/imported/machop.png-bd34ae129a530b74995b3853a5554214.ctex"
+uid="uid://v1akm0pjhic5"
+path="res://.godot/imported/MACHOP.png-63c1c16e3234bd14b4a0011ed514080f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/machop.png"
-dest_files=["res://.godot/imported/machop.png-bd34ae129a530b74995b3853a5554214.ctex"]
+source_file="res://assets/pc_sprites/shiny/MACHOP.png"
+dest_files=["res://.godot/imported/MACHOP.png-63c1c16e3234bd14b4a0011ed514080f.ctex"]
 
 [params]
 

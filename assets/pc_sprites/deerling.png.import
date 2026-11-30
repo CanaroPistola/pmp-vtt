@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4b1ml8igv61r"
-path="res://.godot/imported/deerling.png-6cf56a4d6b317d711a63416903ed3cde.ctex"
+uid="uid://0a6c127wwfy4"
+path="res://.godot/imported/DEERLING.png-3ae5de58320844508a0c789fe3d6c1bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/deerling.png"
-dest_files=["res://.godot/imported/deerling.png-6cf56a4d6b317d711a63416903ed3cde.ctex"]
+source_file="res://assets/pc_sprites/DEERLING.png"
+dest_files=["res://.godot/imported/DEERLING.png-3ae5de58320844508a0c789fe3d6c1bd.ctex"]
 
 [params]
 

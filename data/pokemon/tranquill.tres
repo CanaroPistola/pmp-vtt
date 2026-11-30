@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bal13t4tphty7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://varw1etxayuw"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pqbp0"]
 
@@ -9,13 +9,16 @@ display_name = "Tranquill"
 id = "tranquill"
 types = Array[int]([0, 9])
 sr = "4"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 5
 evolution_stage = 2
 armor_class = 13
 hit_points = 50
 hit_dice = "d8"
 movement = {
-0: 6.0
+0: 6.0,
+3: 9.0
 }
 attributes = {
 0: 13,

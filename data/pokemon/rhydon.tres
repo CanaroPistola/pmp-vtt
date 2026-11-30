@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cfn37gy4nrb1y"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://1eprp2fxk7k4"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_2viyg"]
 
@@ -9,6 +9,8 @@ display_name = "Rhydon"
 id = "rhydon"
 types = Array[int]([8, 12])
 sr = "11"
+size_category = "médio"
+size_meters = 1.9
 min_level = 10
 evolution_stage = 2
 armor_class = 15

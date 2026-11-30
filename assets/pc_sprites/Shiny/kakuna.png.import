@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0x5twsr6u17j"
-path="res://.godot/imported/kakuna.png-60676bc045379b0930f1c83a9740d171.ctex"
+uid="uid://bmd47vj8tbcvb"
+path="res://.godot/imported/KAKUNA.png-7af4f6126f4ce27b4189c5b4dfbb304f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kakuna.png"
-dest_files=["res://.godot/imported/kakuna.png-60676bc045379b0930f1c83a9740d171.ctex"]
+source_file="res://assets/pc_sprites/shiny/KAKUNA.png"
+dest_files=["res://.godot/imported/KAKUNA.png-7af4f6126f4ce27b4189c5b4dfbb304f.ctex"]
 
 [params]
 

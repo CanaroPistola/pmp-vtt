@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ufpgoepgqumd"
-path="res://.godot/imported/primeape.png-ff507e0c01d362e8e463bf989c98bc56.ctex"
+uid="uid://bvf7cy04oqvsf"
+path="res://.godot/imported/PRIMEAPE.png-988bc275089e1bab9bb8ca91d3d8a6bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/primeape.png"
-dest_files=["res://.godot/imported/primeape.png-ff507e0c01d362e8e463bf989c98bc56.ctex"]
+source_file="res://assets/pc_sprites/PRIMEAPE.png"
+dest_files=["res://.godot/imported/PRIMEAPE.png-988bc275089e1bab9bb8ca91d3d8a6bf.ctex"]
 
 [params]
 

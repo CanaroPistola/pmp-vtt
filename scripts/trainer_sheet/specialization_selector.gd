@@ -22,10 +22,11 @@ func _on_cell_pressed(id: String) -> void:
 		specialization_chosen.emit(id, {"skill": -1, "attribute": -1})
 		hide()
 
-## mode: "skill" | "attribute". options: índices de Skill ou Attribute.
-func _ask_single(id: String, _mode: String, options: Array) -> void:
+## kind: "skill" | "attribute". options: índices de Skill ou Attribute.
+## (Não use o nome `mode`: é propriedade de Window e a referência sai errada.)
+func _ask_single(id: String, kind: String, options: Array) -> void:
 	_needed = 1
-	var is_skill := _mode == "skill"
+	var is_skill := kind == "skill"
 	var display := Specializations.get_display_name(id)
 	var box := _begin_choice(("%s: escolha uma perícia" if is_skill
 			else "%s: escolha um atributo para +1") % display)
@@ -36,6 +37,6 @@ func _ask_single(id: String, _mode: String, options: Array) -> void:
 		_add_option(box, label, value, group)
 	_add_confirm(box, func() -> void:
 		var result := {"skill": -1, "attribute": -1}
-		result[mode] = _picked_values()[0]
+		result[kind] = _picked_values()[0]
 		specialization_chosen.emit(id, result)
 		_close())

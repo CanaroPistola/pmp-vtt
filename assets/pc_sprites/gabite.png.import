@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brgr06pky2ns2"
-path="res://.godot/imported/gabite.png-3ae1f6c624a89cac13ba9578fb6db28f.ctex"
+uid="uid://bapovxjvc1x3m"
+path="res://.godot/imported/GABITE.png-571fe3170527c7da5f0e124ef4d4f1ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gabite.png"
-dest_files=["res://.godot/imported/gabite.png-3ae1f6c624a89cac13ba9578fb6db28f.ctex"]
+source_file="res://assets/pc_sprites/GABITE.png"
+dest_files=["res://.godot/imported/GABITE.png-571fe3170527c7da5f0e124ef4d4f1ab.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://clcvykak2sa0b"
-path="res://.godot/imported/chandelure.png-218b70b24fe10af6e2b4eac4d69b2bca.ctex"
+uid="uid://css3ddrx8e1wt"
+path="res://.godot/imported/CHANDELURE.png-2bec4561a88917ae57ef39eef756d00f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chandelure.png"
-dest_files=["res://.godot/imported/chandelure.png-218b70b24fe10af6e2b4eac4d69b2bca.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHANDELURE.png"
+dest_files=["res://.godot/imported/CHANDELURE.png-2bec4561a88917ae57ef39eef756d00f.ctex"]
 
 [params]
 

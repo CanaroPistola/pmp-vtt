@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dr03vit3dyk2h"
-path="res://.godot/imported/dewgong.png-2c2c9fd2c4c2c7c926cf5f8565acf76a.ctex"
+uid="uid://boeh7wbc3g1a"
+path="res://.godot/imported/DEWGONG.png-ca5a9686c4fdbcb4313ce3af8df671e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dewgong.png"
-dest_files=["res://.godot/imported/dewgong.png-2c2c9fd2c4c2c7c926cf5f8565acf76a.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEWGONG.png"
+dest_files=["res://.godot/imported/DEWGONG.png-ca5a9686c4fdbcb4313ce3af8df671e5.ctex"]
 
 [params]
 

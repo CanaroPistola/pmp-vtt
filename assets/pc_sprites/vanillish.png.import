@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ndaero54imra"
-path="res://.godot/imported/vanillish.png-911431530b3136bb7def844f6506869b.ctex"
+uid="uid://shqnpbojx3nh"
+path="res://.godot/imported/VANILLISH.png-f2069bd8ae248fd950b37693f5bd4d8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/vanillish.png"
-dest_files=["res://.godot/imported/vanillish.png-911431530b3136bb7def844f6506869b.ctex"]
+source_file="res://assets/pc_sprites/VANILLISH.png"
+dest_files=["res://.godot/imported/VANILLISH.png-f2069bd8ae248fd950b37693f5bd4d8c.ctex"]
 
 [params]
 

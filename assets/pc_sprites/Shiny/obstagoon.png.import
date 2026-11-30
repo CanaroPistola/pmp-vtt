@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcgcf67jdsuts"
-path="res://.godot/imported/obstagoon.png-cb03eb60e88bbda0c8b919c9ee74e11d.ctex"
+uid="uid://cht3g6ckx7ly0"
+path="res://.godot/imported/OBSTAGOON.png-8b42f079de06ee066f0a4cf453af46ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/obstagoon.png"
-dest_files=["res://.godot/imported/obstagoon.png-cb03eb60e88bbda0c8b919c9ee74e11d.ctex"]
+source_file="res://assets/pc_sprites/shiny/OBSTAGOON.png"
+dest_files=["res://.godot/imported/OBSTAGOON.png-8b42f079de06ee066f0a4cf453af46ee.ctex"]
 
 [params]
 

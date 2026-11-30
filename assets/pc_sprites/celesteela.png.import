@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpvf1lmkx26vv"
-path="res://.godot/imported/celesteela.png-81bd689e718f1acf0ee88928100be81c.ctex"
+uid="uid://b8y2qsfh305o6"
+path="res://.godot/imported/CELESTEELA.png-16012153efd6d254056cf276ad779404.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/celesteela.png"
-dest_files=["res://.godot/imported/celesteela.png-81bd689e718f1acf0ee88928100be81c.ctex"]
+source_file="res://assets/pc_sprites/CELESTEELA.png"
+dest_files=["res://.godot/imported/CELESTEELA.png-16012153efd6d254056cf276ad779404.ctex"]
 
 [params]
 

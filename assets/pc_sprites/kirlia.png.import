@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d14hpppseayqo"
-path="res://.godot/imported/kirlia.png-c17ef0ae3395fd7b65c81e898693b5be.ctex"
+uid="uid://ckmng0q2jan4o"
+path="res://.godot/imported/KIRLIA.png-f44ac4ccd9cbb6bdb3417fae8753da11.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kirlia.png"
-dest_files=["res://.godot/imported/kirlia.png-c17ef0ae3395fd7b65c81e898693b5be.ctex"]
+source_file="res://assets/pc_sprites/KIRLIA.png"
+dest_files=["res://.godot/imported/KIRLIA.png-f44ac4ccd9cbb6bdb3417fae8753da11.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cj1kelgyx5rd3"
-path="res://.godot/imported/silcoon.png-16e88d98d6cd25923f9a4466996508db.ctex"
+uid="uid://djco6g00jt3hj"
+path="res://.godot/imported/SILCOON.png-93997cd04086a706d47029d2241227fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/silcoon.png"
-dest_files=["res://.godot/imported/silcoon.png-16e88d98d6cd25923f9a4466996508db.ctex"]
+source_file="res://assets/pc_sprites/SILCOON.png"
+dest_files=["res://.godot/imported/SILCOON.png-93997cd04086a706d47029d2241227fb.ctex"]
 
 [params]
 

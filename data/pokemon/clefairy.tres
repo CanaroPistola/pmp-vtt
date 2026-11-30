@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://uupo2yept6wh"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://df14w38einrgo"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_sog06"]
 
@@ -9,12 +9,15 @@ display_name = "Clefairy"
 id = "clefairy"
 types = Array[int]([17])
 sr = "1"
+size_category = "miúdo"
+size_meters = 0.6
 evolution_stage = 2
 armor_class = 13
 hit_points = 18
 hit_dice = "d8"
 movement = {
-0: 9.0
+0: 9.0,
+3: 7.5
 }
 attributes = {
 0: 12,

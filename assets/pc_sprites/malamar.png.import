@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbkv6m1cwvj68"
-path="res://.godot/imported/malamar.png-784662ea4024b5ed113e0a7f18f4dc3d.ctex"
+uid="uid://b0g2i3jek63m6"
+path="res://.godot/imported/MALAMAR.png-50598ff39ddf59babfdd1836a8c42198.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/malamar.png"
-dest_files=["res://.godot/imported/malamar.png-784662ea4024b5ed113e0a7f18f4dc3d.ctex"]
+source_file="res://assets/pc_sprites/MALAMAR.png"
+dest_files=["res://.godot/imported/MALAMAR.png-50598ff39ddf59babfdd1836a8c42198.ctex"]
 
 [params]
 

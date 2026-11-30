@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdwc0v22hf5y4"
-path="res://.godot/imported/metang.png-9ebeea6a631119ce34dc4352abe979af.ctex"
+uid="uid://bcqpxbv4buaw4"
+path="res://.godot/imported/METANG.png-15f43c575733f6903df4b19f7e400024.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/metang.png"
-dest_files=["res://.godot/imported/metang.png-9ebeea6a631119ce34dc4352abe979af.ctex"]
+source_file="res://assets/pc_sprites/METANG.png"
+dest_files=["res://.godot/imported/METANG.png-15f43c575733f6903df4b19f7e400024.ctex"]
 
 [params]
 

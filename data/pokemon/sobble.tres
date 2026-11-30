@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c8dj7rw12poq6"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cekagoybxepm1"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_6uxbd"]
 
@@ -9,6 +9,8 @@ display_name = "Sobble"
 id = "sobble"
 types = Array[int]([2])
 sr = "1/2"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 12
 hit_points = 16

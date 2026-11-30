@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqvrxlsciuyqs"
-path="res://.godot/imported/boltund.png-9f776ba28a05d1881f45bfc6b2ddde33.ctex"
+uid="uid://bebuf7umx2sta"
+path="res://.godot/imported/BOLTUND.png-b95cba170a1f72723954004d333734aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/boltund.png"
-dest_files=["res://.godot/imported/boltund.png-9f776ba28a05d1881f45bfc6b2ddde33.ctex"]
+source_file="res://assets/pc_sprites/BOLTUND.png"
+dest_files=["res://.godot/imported/BOLTUND.png-b95cba170a1f72723954004d333734aa.ctex"]
 
 [params]
 

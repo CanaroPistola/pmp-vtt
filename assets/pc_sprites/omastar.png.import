@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bc5yl5b0hnkhd"
-path="res://.godot/imported/omastar.png-15d9e6802994b5b9c0c13bf4b9132f36.ctex"
+uid="uid://o4hgvg4lkwmt"
+path="res://.godot/imported/OMASTAR.png-bc6a52f9943d9b8c8258b01dca0ffdfc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/omastar.png"
-dest_files=["res://.godot/imported/omastar.png-15d9e6802994b5b9c0c13bf4b9132f36.ctex"]
+source_file="res://assets/pc_sprites/OMASTAR.png"
+dest_files=["res://.godot/imported/OMASTAR.png-bc6a52f9943d9b8c8258b01dca0ffdfc.ctex"]
 
 [params]
 

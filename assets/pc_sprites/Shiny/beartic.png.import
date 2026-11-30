@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3p1ikyvccjyj"
-path="res://.godot/imported/beartic.png-8346599829aae4db41000c291ae90628.ctex"
+uid="uid://v81oqxn7374d"
+path="res://.godot/imported/BEARTIC.png-9abdbe8a2845580341af303b7e5d92cb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/beartic.png"
-dest_files=["res://.godot/imported/beartic.png-8346599829aae4db41000c291ae90628.ctex"]
+source_file="res://assets/pc_sprites/shiny/BEARTIC.png"
+dest_files=["res://.godot/imported/BEARTIC.png-9abdbe8a2845580341af303b7e5d92cb.ctex"]
 
 [params]
 

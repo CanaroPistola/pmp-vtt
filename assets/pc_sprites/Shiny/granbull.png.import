@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://culo4gffedi5t"
-path="res://.godot/imported/granbull.png-a783ce0307c351838d05c427b970e3e2.ctex"
+uid="uid://4qin1ujry8yd"
+path="res://.godot/imported/GRANBULL.png-5e90e8e1d5f1e51f5d47e8d3edbb91d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/granbull.png"
-dest_files=["res://.godot/imported/granbull.png-a783ce0307c351838d05c427b970e3e2.ctex"]
+source_file="res://assets/pc_sprites/shiny/GRANBULL.png"
+dest_files=["res://.godot/imported/GRANBULL.png-5e90e8e1d5f1e51f5d47e8d3edbb91d3.ctex"]
 
 [params]
 

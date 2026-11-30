@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dldn50qyxx8wk"
-path="res://.godot/imported/elgyem.png-cea1a5d0bd0d28a6fa871376c751c017.ctex"
+uid="uid://d1j1a6fo41030"
+path="res://.godot/imported/ELGYEM.png-ea5cba089e2393fb039219274127e838.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/elgyem.png"
-dest_files=["res://.godot/imported/elgyem.png-cea1a5d0bd0d28a6fa871376c751c017.ctex"]
+source_file="res://assets/pc_sprites/shiny/ELGYEM.png"
+dest_files=["res://.godot/imported/ELGYEM.png-ea5cba089e2393fb039219274127e838.ctex"]
 
 [params]
 

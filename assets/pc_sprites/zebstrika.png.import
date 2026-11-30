@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvirb2tsd6moa"
-path="res://.godot/imported/zebstrika.png-7573cd5c87cf95d1d4772ee70bbe64d7.ctex"
+uid="uid://dl53mt3hbkx5l"
+path="res://.godot/imported/ZEBSTRIKA.png-835d1e41007176103029d0f9695b957b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zebstrika.png"
-dest_files=["res://.godot/imported/zebstrika.png-7573cd5c87cf95d1d4772ee70bbe64d7.ctex"]
+source_file="res://assets/pc_sprites/ZEBSTRIKA.png"
+dest_files=["res://.godot/imported/ZEBSTRIKA.png-835d1e41007176103029d0f9695b957b.ctex"]
 
 [params]
 

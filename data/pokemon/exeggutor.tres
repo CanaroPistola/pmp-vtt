@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://crpmt0mde47lh"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://wm486c4x5ynq"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_m6akl"]
 
@@ -9,6 +9,8 @@ display_name = "Exeggutor"
 id = "exeggutor"
 types = Array[int]([4, 10])
 sr = "8"
+size_category = "médio"
+size_meters = 2.0
 min_level = 5
 evolution_stage = 2
 armor_class = 15
@@ -42,7 +44,8 @@ variant_data = {
 "Exeggutor": {
 "diff": {},
 "display_name": "Exeggutor",
-"is_default": true
+"is_default": true,
+"original_species": "Exeggutor"
 },
 "Exeggutor de Alola": {
 "diff": {
@@ -58,9 +61,12 @@ variant_data = {
 "starting_moves": ["Absorb", "Barrage", "Bullet Seed", "Confusion", "Dragon Hammer", "Extrasensory", "Giga Drain", "Hypnosis", "Leech Seed", "Mega Drain", "Reflect", "Seed Bomb", "Solar Beam", "Synthesis", "Uproar", "Worry Seed"],
 "tms": ["tm_13", "tm_23", "tm_25", "tm_28", "tm_29", "tm_31", "tm_35", "tm_36", "tm_38", "tm_45", "tm_51", "tm_58", "tm_59", "tm_60", "tm_62", "tm_65", "tm_66", "tm_69", "tm_74", "tm_83", "tm_84", "tm_86", "tm_87", "tm_97", "tm_109", "tm_112", "tm_113", "tm_114", "tm_116", "tm_117", "tm_118", "tm_129", "tm_131", "tm_136", "tm_145", "tm_146", "tm_148", "tm_149", "tm_150", "tm_154", "tm_156", "tm_158", "tm_163", "tm_179", "tm_182", "tm_198", "tm_199", "tm_200", "tm_201", "tm_202", "tm_204", "tm_205", "tm_207", "tm_212", "tm_214", "tm_216", "tm_228", "tm_238", "tm_239", "tm_244", "tm_248", "tm_249", "tm_255", "tm_257", "tm_266", "tm_268", "tm_270", "tm_271", "tm_274", "tm_276", "tm_278", "tm_279", "tm_282", "tm_284", "tm_286", "tm_287", "tm_288", "tm_296", "tm_298", "tm_300", "tm_301", "tm_305", "tm_319", "tm_321"]
 },
+"size_category": "imenso",
+"size_meters": 10.9,
 "types": [4, 14]
 },
 "display_name": "Exeggutor de Alola",
-"is_default": false
+"is_default": false,
+"original_species": "Exeggutor de Alola"
 }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvhn6id5ci80p"
-path="res://.godot/imported/charmander.png-a61ac373a9bab4d18f03c68597b7472c.ctex"
+uid="uid://bt84a81uyxkcw"
+path="res://.godot/imported/CHARMANDER.png-2c4c8019f554bac1d2078e550d3de827.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/charmander.png"
-dest_files=["res://.godot/imported/charmander.png-a61ac373a9bab4d18f03c68597b7472c.ctex"]
+source_file="res://assets/pc_sprites/CHARMANDER.png"
+dest_files=["res://.godot/imported/CHARMANDER.png-2c4c8019f554bac1d2078e550d3de827.ctex"]
 
 [params]
 

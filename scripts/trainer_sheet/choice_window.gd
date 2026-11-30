@@ -33,6 +33,13 @@ func _ready() -> void:
 		btn.pressed.connect(_on_cell_pressed.bind(id))
 	close_requested.connect(_close)
 
+## Garante um tamanho mínimo para etapas com muitos controles (ex.: o distribuidor de pontos).
+func _grow_to(wanted: Vector2i) -> void:
+	var grown := Vector2i(maxi(size.x, wanted.x), maxi(size.y, wanted.y))
+	if grown != size:
+		size = grown
+		move_to_center()
+
 func _close() -> void:
 	_reset()
 	hide()

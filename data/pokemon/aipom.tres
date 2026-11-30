@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bxjh78f7a60f3"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dfe2dx2a47hf3"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_c6e8e"]
 
@@ -9,6 +9,8 @@ display_name = "Aipom"
 id = "aipom"
 types = Array[int]([0])
 sr = "3"
+size_category = "pequeno"
+size_meters = 0.8
 evolution_stage = 1
 armor_class = 14
 hit_points = 25

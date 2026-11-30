@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://brlyfd06fnkhm"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dck6oreeyiytu"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_g3yea"]
 
@@ -9,6 +9,8 @@ display_name = "Barbaracle"
 id = "barbaracle"
 types = Array[int]([12, 2])
 sr = "12"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 17

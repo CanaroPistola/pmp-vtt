@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qv3rquyuu6nc"
-path="res://.godot/imported/toxtricity.png-bc1895f39496c0840855cc12ff8ea03a.ctex"
+uid="uid://d3yx1ntqlegsa"
+path="res://.godot/imported/TOXTRICITY.png-c5f7c1c76447ea6f8d3c6934c0583a18.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/toxtricity.png"
-dest_files=["res://.godot/imported/toxtricity.png-bc1895f39496c0840855cc12ff8ea03a.ctex"]
+source_file="res://assets/pc_sprites/TOXTRICITY.png"
+dest_files=["res://.godot/imported/TOXTRICITY.png-c5f7c1c76447ea6f8d3c6934c0583a18.ctex"]
 
 [params]
 

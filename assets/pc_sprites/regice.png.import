@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ei6ixvlufd1q"
-path="res://.godot/imported/regice.png-25dbcc56719d3e06edc8bd04436b71e8.ctex"
+uid="uid://cy1lak7ew8k1c"
+path="res://.godot/imported/REGICE.png-724c9841fdc4f9cc6825fde915b73441.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/regice.png"
-dest_files=["res://.godot/imported/regice.png-25dbcc56719d3e06edc8bd04436b71e8.ctex"]
+source_file="res://assets/pc_sprites/REGICE.png"
+dest_files=["res://.godot/imported/REGICE.png-724c9841fdc4f9cc6825fde915b73441.ctex"]
 
 [params]
 

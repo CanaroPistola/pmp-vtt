@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bby77576mciii"
-path="res://.godot/imported/dedenne.png-48379c511682c0b9177790602e70d938.ctex"
+uid="uid://3y8f2pndq08k"
+path="res://.godot/imported/DEDENNE.png-02471b245f28281028767848c222b0f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dedenne.png"
-dest_files=["res://.godot/imported/dedenne.png-48379c511682c0b9177790602e70d938.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEDENNE.png"
+dest_files=["res://.godot/imported/DEDENNE.png-02471b245f28281028767848c222b0f9.ctex"]
 
 [params]
 

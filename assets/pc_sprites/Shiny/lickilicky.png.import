@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bg2ethq3fsf7j"
-path="res://.godot/imported/lickilicky.png-fe6dc1514af4c1141e1400dd4b626115.ctex"
+uid="uid://ciy0x81rmpa1i"
+path="res://.godot/imported/LICKILICKY.png-8716b4af68bc8cb3b4cc59021419e5c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lickilicky.png"
-dest_files=["res://.godot/imported/lickilicky.png-fe6dc1514af4c1141e1400dd4b626115.ctex"]
+source_file="res://assets/pc_sprites/shiny/LICKILICKY.png"
+dest_files=["res://.godot/imported/LICKILICKY.png-8716b4af68bc8cb3b4cc59021419e5c6.ctex"]
 
 [params]
 

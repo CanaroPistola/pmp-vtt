@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4fj1n2kjqcej"
-path="res://.godot/imported/cutiefly.png-b8d98601a70e5812ffea800bfa1b59ef.ctex"
+uid="uid://xwq2m1p3ck8j"
+path="res://.godot/imported/CUTIEFLY.png-d85b8c93d4ead240392d15c10d87bdd8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cutiefly.png"
-dest_files=["res://.godot/imported/cutiefly.png-b8d98601a70e5812ffea800bfa1b59ef.ctex"]
+source_file="res://assets/pc_sprites/CUTIEFLY.png"
+dest_files=["res://.godot/imported/CUTIEFLY.png-d85b8c93d4ead240392d15c10d87bdd8.ctex"]
 
 [params]
 

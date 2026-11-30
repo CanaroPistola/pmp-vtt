@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://nqtdl3r4eah0"
-path="res://.godot/imported/prinplup.png-be75cde2917d70b34fdbaf76bd3eafa4.ctex"
+uid="uid://caxc7lx7f2sb8"
+path="res://.godot/imported/PRINPLUP.png-678bfa387929a83dc6b13b6638f8478c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/prinplup.png"
-dest_files=["res://.godot/imported/prinplup.png-be75cde2917d70b34fdbaf76bd3eafa4.ctex"]
+source_file="res://assets/pc_sprites/PRINPLUP.png"
+dest_files=["res://.godot/imported/PRINPLUP.png-678bfa387929a83dc6b13b6638f8478c.ctex"]
 
 [params]
 

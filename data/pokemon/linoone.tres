@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cqhgj3gist7al"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ckayoojlm3x52"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_05r31"]
 
@@ -9,6 +9,8 @@ display_name = "Linoone"
 id = "linoone"
 types = Array[int]([0])
 sr = "7"
+size_category = "miúdo"
+size_meters = 0.5
 min_level = 5
 evolution_stage = 2
 armor_class = 15
@@ -56,7 +58,8 @@ variant_data = {
 "Linoone": {
 "diff": {},
 "display_name": "Linoone",
-"is_default": true
+"is_default": true,
+"original_species": "Linoone"
 },
 "Linoone de Galar": {
 "diff": {
@@ -80,6 +83,7 @@ variant_data = {
 "types": [15, 0]
 },
 "display_name": "Linoone de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Linoone de Galar"
 }
 }

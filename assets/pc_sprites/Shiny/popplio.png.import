@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0gfc1cgqa5uu"
-path="res://.godot/imported/popplio.png-f19f79eee70d92d13e909f29bf0077c1.ctex"
+uid="uid://bt3dex6q40k5n"
+path="res://.godot/imported/POPPLIO.png-a316db55ea8d244568e376c54bf970a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/popplio.png"
-dest_files=["res://.godot/imported/popplio.png-f19f79eee70d92d13e909f29bf0077c1.ctex"]
+source_file="res://assets/pc_sprites/shiny/POPPLIO.png"
+dest_files=["res://.godot/imported/POPPLIO.png-a316db55ea8d244568e376c54bf970a8.ctex"]
 
 [params]
 

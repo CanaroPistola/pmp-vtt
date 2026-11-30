@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bok7o5bjifivp"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b17321s2c3t4k"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_k3dlt"]
 
@@ -9,13 +9,16 @@ display_name = "Articuno"
 id = "articuno"
 types = Array[int]([5, 9])
 sr = "15"
+size_category = "médio"
+size_meters = 1.7
 min_level = 15
 evolution_stage = 1
 armor_class = 18
 hit_points = 246
 hit_dice = "d12"
 movement = {
-0: 6.0
+0: 6.0,
+3: 18.0
 }
 attributes = {
 0: 18,
@@ -52,7 +55,8 @@ variant_data = {
 "Articuno": {
 "diff": {},
 "display_name": "Articuno",
-"is_default": true
+"is_default": true,
+"original_species": "Articuno"
 },
 "Articuno de Galar": {
 "diff": {
@@ -88,9 +92,12 @@ variant_data = {
 "range_m": 18.0,
 "type": 2
 }],
+"size_category": "médio",
+"size_meters": 1.7,
 "types": [10, 9]
 },
 "display_name": "Articuno de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Articuno de Galar"
 }
 }

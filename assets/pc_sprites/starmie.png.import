@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dubemohuecxia"
-path="res://.godot/imported/starmie.png-40b25e6fc44f852b281f64fb27dddd7d.ctex"
+uid="uid://bp2y3mtaokdas"
+path="res://.godot/imported/STARMIE.png-2cb253be3cf9d3bb24fda50916cb9833.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/starmie.png"
-dest_files=["res://.godot/imported/starmie.png-40b25e6fc44f852b281f64fb27dddd7d.ctex"]
+source_file="res://assets/pc_sprites/STARMIE.png"
+dest_files=["res://.godot/imported/STARMIE.png-2cb253be3cf9d3bb24fda50916cb9833.ctex"]
 
 [params]
 

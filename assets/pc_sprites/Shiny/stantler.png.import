@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1mtemja4opby"
-path="res://.godot/imported/stantler.png-77abd68cd811d834b1ac159fb2c3adde.ctex"
+uid="uid://v7wprrqc55st"
+path="res://.godot/imported/STANTLER.png-ed3067df87b6a0e2dca3e1310eea2fa5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/stantler.png"
-dest_files=["res://.godot/imported/stantler.png-77abd68cd811d834b1ac159fb2c3adde.ctex"]
+source_file="res://assets/pc_sprites/shiny/STANTLER.png"
+dest_files=["res://.godot/imported/STANTLER.png-ed3067df87b6a0e2dca3e1310eea2fa5.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfnxsbrckvy1k"
-path="res://.godot/imported/fuecoco.png-e1326cf94096eb0de0c3779eee5aa7df.ctex"
+uid="uid://qbtovedxbh0t"
+path="res://.godot/imported/FUECOCO.png-b1065778ec494a06cb8edcbe9c8ed368.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/fuecoco.png"
-dest_files=["res://.godot/imported/fuecoco.png-e1326cf94096eb0de0c3779eee5aa7df.ctex"]
+source_file="res://assets/pc_sprites/FUECOCO.png"
+dest_files=["res://.godot/imported/FUECOCO.png-b1065778ec494a06cb8edcbe9c8ed368.ctex"]
 
 [params]
 

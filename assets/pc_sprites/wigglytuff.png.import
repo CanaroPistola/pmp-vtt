@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de3b81eti40vs"
-path="res://.godot/imported/wigglytuff.png-9618b1f5540c82fcc5ed19b0f158eb28.ctex"
+uid="uid://cukixu7hjmpit"
+path="res://.godot/imported/WIGGLYTUFF.png-edf8023d36e61aa82561a24cd6e338ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wigglytuff.png"
-dest_files=["res://.godot/imported/wigglytuff.png-9618b1f5540c82fcc5ed19b0f158eb28.ctex"]
+source_file="res://assets/pc_sprites/WIGGLYTUFF.png"
+dest_files=["res://.godot/imported/WIGGLYTUFF.png-edf8023d36e61aa82561a24cd6e338ea.ctex"]
 
 [params]
 

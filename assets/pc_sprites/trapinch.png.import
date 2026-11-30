@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://422psutrqn2i"
-path="res://.godot/imported/trapinch.png-01ab0265ebf26bd038e5f0dbe5cc334c.ctex"
+uid="uid://cy3k8ccn48fu2"
+path="res://.godot/imported/TRAPINCH.png-8bc522a9971bddf74b15588be81a6537.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/trapinch.png"
-dest_files=["res://.godot/imported/trapinch.png-01ab0265ebf26bd038e5f0dbe5cc334c.ctex"]
+source_file="res://assets/pc_sprites/TRAPINCH.png"
+dest_files=["res://.godot/imported/TRAPINCH.png-8bc522a9971bddf74b15588be81a6537.ctex"]
 
 [params]
 

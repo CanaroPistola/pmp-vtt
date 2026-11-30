@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7anwg4ed5nw3"
-path="res://.godot/imported/ledian.png-620b80dfdbd10651714b08b4b6c4addf.ctex"
+uid="uid://bfvv1f8ke0wor"
+path="res://.godot/imported/LEDIAN.png-ef33693ff5a1134d10fae9d8c17faae2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ledian.png"
-dest_files=["res://.godot/imported/ledian.png-620b80dfdbd10651714b08b4b6c4addf.ctex"]
+source_file="res://assets/pc_sprites/shiny/LEDIAN.png"
+dest_files=["res://.godot/imported/LEDIAN.png-ef33693ff5a1134d10fae9d8c17faae2.ctex"]
 
 [params]
 

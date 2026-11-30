@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dka3fiapkd0ct"
-path="res://.godot/imported/grubbin.png-6f953bfd2acf78fc543269bb95d139c9.ctex"
+uid="uid://bqqejkamup26x"
+path="res://.godot/imported/GRUBBIN.png-a437385811e104e5c622dadcac67b5e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grubbin.png"
-dest_files=["res://.godot/imported/grubbin.png-6f953bfd2acf78fc543269bb95d139c9.ctex"]
+source_file="res://assets/pc_sprites/GRUBBIN.png"
+dest_files=["res://.godot/imported/GRUBBIN.png-a437385811e104e5c622dadcac67b5e0.ctex"]
 
 [params]
 

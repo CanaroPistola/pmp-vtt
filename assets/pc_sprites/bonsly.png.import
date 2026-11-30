@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cygxtie6v8klb"
-path="res://.godot/imported/bonsly.png-96c796b0a57656e98b55a9160d3f8982.ctex"
+uid="uid://bu38nu5lam0w6"
+path="res://.godot/imported/BONSLY.png-4e7bc9de15fba7eacb59498b52ff72e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bonsly.png"
-dest_files=["res://.godot/imported/bonsly.png-96c796b0a57656e98b55a9160d3f8982.ctex"]
+source_file="res://assets/pc_sprites/BONSLY.png"
+dest_files=["res://.godot/imported/BONSLY.png-4e7bc9de15fba7eacb59498b52ff72e5.ctex"]
 
 [params]
 

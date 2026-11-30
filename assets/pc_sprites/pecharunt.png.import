@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cirqrvd0lu0a"
-path="res://.godot/imported/pecharunt.png-11ca8183993e71cca793afff1da350a3.ctex"
+uid="uid://cfnm2oeoghhnl"
+path="res://.godot/imported/PECHARUNT.png-3346680e71570df628d810fe8e2719c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pecharunt.png"
-dest_files=["res://.godot/imported/pecharunt.png-11ca8183993e71cca793afff1da350a3.ctex"]
+source_file="res://assets/pc_sprites/PECHARUNT.png"
+dest_files=["res://.godot/imported/PECHARUNT.png-3346680e71570df628d810fe8e2719c3.ctex"]
 
 [params]
 

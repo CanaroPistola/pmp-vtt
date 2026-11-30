@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyv3c8v6pwcn5"
-path="res://.godot/imported/trevenant.png-31f6fc0fc3e7fba3f5c902ed05f4cc57.ctex"
+uid="uid://snpodndfk4a0"
+path="res://.godot/imported/TREVENANT.png-7e4b9d6478fd02b46ca72f1c4c29ae15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/trevenant.png"
-dest_files=["res://.godot/imported/trevenant.png-31f6fc0fc3e7fba3f5c902ed05f4cc57.ctex"]
+source_file="res://assets/pc_sprites/shiny/TREVENANT.png"
+dest_files=["res://.godot/imported/TREVENANT.png-7e4b9d6478fd02b46ca72f1c4c29ae15.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bxhqsm6a4anut"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bq8k1kk6xtchq"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_0jolu"]
 
@@ -9,6 +9,8 @@ display_name = "Heatmor"
 id = "heatmor"
 types = Array[int]([1])
 sr = "8"
+size_category = "médio"
+size_meters = 1.4
 min_level = 5
 evolution_stage = 1
 armor_class = 14

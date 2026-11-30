@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://y4ueysnqlghg"
-path="res://.godot/imported/hariyama.png-10574077d166b8f1f99c064c981d40f5.ctex"
+uid="uid://cjmkvbjas7wde"
+path="res://.godot/imported/HARIYAMA.png-53e1f3baf28b3f8962a329be52abd1a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hariyama.png"
-dest_files=["res://.godot/imported/hariyama.png-10574077d166b8f1f99c064c981d40f5.ctex"]
+source_file="res://assets/pc_sprites/HARIYAMA.png"
+dest_files=["res://.godot/imported/HARIYAMA.png-53e1f3baf28b3f8962a329be52abd1a9.ctex"]
 
 [params]
 

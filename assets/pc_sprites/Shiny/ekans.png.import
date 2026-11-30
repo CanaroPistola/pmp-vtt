@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbhwpkao2cv4t"
-path="res://.godot/imported/ekans.png-0e18c1703ecfd362b8bbe74c6b21af18.ctex"
+uid="uid://dhhhmefc4832s"
+path="res://.godot/imported/EKANS.png-11a09798886dfe780c73587e083aa322.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ekans.png"
-dest_files=["res://.godot/imported/ekans.png-0e18c1703ecfd362b8bbe74c6b21af18.ctex"]
+source_file="res://assets/pc_sprites/shiny/EKANS.png"
+dest_files=["res://.godot/imported/EKANS.png-11a09798886dfe780c73587e083aa322.ctex"]
 
 [params]
 

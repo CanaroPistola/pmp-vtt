@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://p3sfrcya64gl"
-path="res://.godot/imported/spearow.png-370dd9feeace6da5ce34b918d580ba50.ctex"
+uid="uid://c8vyal8sqpb76"
+path="res://.godot/imported/SPEAROW.png-ead702963387337d013015e75de86dc4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/spearow.png"
-dest_files=["res://.godot/imported/spearow.png-370dd9feeace6da5ce34b918d580ba50.ctex"]
+source_file="res://assets/pc_sprites/SPEAROW.png"
+dest_files=["res://.godot/imported/SPEAROW.png-ead702963387337d013015e75de86dc4.ctex"]
 
 [params]
 

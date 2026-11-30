@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c65syqeo74qof"
-path="res://.godot/imported/tympole.png-26b49ce1d447fd305237e7aca7d73557.ctex"
+uid="uid://3k8ha2u5h77o"
+path="res://.godot/imported/TYMPOLE.png-c1290037048407517c9c4230ce845eea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tympole.png"
-dest_files=["res://.godot/imported/tympole.png-26b49ce1d447fd305237e7aca7d73557.ctex"]
+source_file="res://assets/pc_sprites/TYMPOLE.png"
+dest_files=["res://.godot/imported/TYMPOLE.png-c1290037048407517c9c4230ce845eea.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjpamnsc34533"
-path="res://.godot/imported/feebas.png-29ba2254f9c9686c0ac7e48d2590ab61.ctex"
+uid="uid://ch1ox6wux18cq"
+path="res://.godot/imported/FEEBAS.png-5c84c4b726dfcf7d8a67ab4277e76654.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/feebas.png"
-dest_files=["res://.godot/imported/feebas.png-29ba2254f9c9686c0ac7e48d2590ab61.ctex"]
+source_file="res://assets/pc_sprites/FEEBAS.png"
+dest_files=["res://.godot/imported/FEEBAS.png-5c84c4b726dfcf7d8a67ab4277e76654.ctex"]
 
 [params]
 

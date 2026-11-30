@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b14v6swe5liay"
-path="res://.godot/imported/koffing.png-e3b8c2355c3a6b2d13299510084e6a4d.ctex"
+uid="uid://bcmechtnyewov"
+path="res://.godot/imported/KOFFING.png-cff6c1da0ca53a51d3dc1fcd1eaaf3e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/koffing.png"
-dest_files=["res://.godot/imported/koffing.png-e3b8c2355c3a6b2d13299510084e6a4d.ctex"]
+source_file="res://assets/pc_sprites/KOFFING.png"
+dest_files=["res://.godot/imported/KOFFING.png-cff6c1da0ca53a51d3dc1fcd1eaaf3e8.ctex"]
 
 [params]
 

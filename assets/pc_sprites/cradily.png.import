@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://eykl1a3cwb08"
-path="res://.godot/imported/cradily.png-8e5b8b055780b89c69a471f577f3817b.ctex"
+uid="uid://dmi6kjmb13api"
+path="res://.godot/imported/CRADILY.png-c3673ee9e57ab549b382436affbc1425.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cradily.png"
-dest_files=["res://.godot/imported/cradily.png-8e5b8b055780b89c69a471f577f3817b.ctex"]
+source_file="res://assets/pc_sprites/CRADILY.png"
+dest_files=["res://.godot/imported/CRADILY.png-c3673ee9e57ab549b382436affbc1425.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rbprq8m1u6oi"
-path="res://.godot/imported/banette.png-e94c675ffdc30f42b6437b288d145094.ctex"
+uid="uid://wboqley3kuq8"
+path="res://.godot/imported/BANETTE.png-86c7ae138ec23c1cb6f357747e3324c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/banette.png"
-dest_files=["res://.godot/imported/banette.png-e94c675ffdc30f42b6437b288d145094.ctex"]
+source_file="res://assets/pc_sprites/BANETTE.png"
+dest_files=["res://.godot/imported/BANETTE.png-86c7ae138ec23c1cb6f357747e3324c1.ctex"]
 
 [params]
 

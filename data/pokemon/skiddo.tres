@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dit67ytsuwhys"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d2f1w7f0y6x77"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_84nws"]
 
@@ -9,6 +9,8 @@ display_name = "Skiddo"
 id = "skiddo"
 types = Array[int]([4])
 sr = "1"
+size_category = "pequeno"
+size_meters = 0.9
 evolution_stage = 1
 armor_class = 13
 hit_points = 20

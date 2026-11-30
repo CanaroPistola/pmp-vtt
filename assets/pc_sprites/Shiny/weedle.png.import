@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq30vakbp8ikj"
-path="res://.godot/imported/weedle.png-4d0ec241eec79c858b6359342f8745c1.ctex"
+uid="uid://bgt12h0hjr1ui"
+path="res://.godot/imported/WEEDLE.png-a66b7c7d249c5088e83fdbd376026a42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/weedle.png"
-dest_files=["res://.godot/imported/weedle.png-4d0ec241eec79c858b6359342f8745c1.ctex"]
+source_file="res://assets/pc_sprites/shiny/WEEDLE.png"
+dest_files=["res://.godot/imported/WEEDLE.png-a66b7c7d249c5088e83fdbd376026a42.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhfk1a680uq4g"
-path="res://.godot/imported/kleavor.png-cba732ff01625a1cb7b40faa59c78025.ctex"
+uid="uid://benib2vtiek0n"
+path="res://.godot/imported/KLEAVOR.png-dbebbe3143dddd00dd49bc21b739fe2b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kleavor.png"
-dest_files=["res://.godot/imported/kleavor.png-cba732ff01625a1cb7b40faa59c78025.ctex"]
+source_file="res://assets/pc_sprites/shiny/KLEAVOR.png"
+dest_files=["res://.godot/imported/KLEAVOR.png-dbebbe3143dddd00dd49bc21b739fe2b.ctex"]
 
 [params]
 

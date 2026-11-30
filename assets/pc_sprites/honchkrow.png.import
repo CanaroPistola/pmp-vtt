@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ka6c0dfw44y1"
-path="res://.godot/imported/honchkrow.png-77905f852ad56093b9115d428491dc9a.ctex"
+uid="uid://belq7yv1brdht"
+path="res://.godot/imported/HONCHKROW.png-ed2647bcbc0123ddfd28a0eb2a0aed5c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/honchkrow.png"
-dest_files=["res://.godot/imported/honchkrow.png-77905f852ad56093b9115d428491dc9a.ctex"]
+source_file="res://assets/pc_sprites/HONCHKROW.png"
+dest_files=["res://.godot/imported/HONCHKROW.png-ed2647bcbc0123ddfd28a0eb2a0aed5c.ctex"]
 
 [params]
 

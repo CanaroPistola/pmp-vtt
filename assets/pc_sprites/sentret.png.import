@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6qfgvy5l7s5s"
-path="res://.godot/imported/sentret.png-eafb5a4b6e232675b9660af27996ac29.ctex"
+uid="uid://mw8p11rnf85t"
+path="res://.godot/imported/SENTRET.png-bf467955cbffe730d5ac89edf5386922.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sentret.png"
-dest_files=["res://.godot/imported/sentret.png-eafb5a4b6e232675b9660af27996ac29.ctex"]
+source_file="res://assets/pc_sprites/SENTRET.png"
+dest_files=["res://.godot/imported/SENTRET.png-bf467955cbffe730d5ac89edf5386922.ctex"]
 
 [params]
 

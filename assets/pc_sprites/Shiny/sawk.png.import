@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuyp8gouk47u8"
-path="res://.godot/imported/sawk.png-c5ee03a49486b48a0992d989b9b25d38.ctex"
+uid="uid://na7yrbcf12u"
+path="res://.godot/imported/SAWK.png-f4dbca059ae5a89cc46f961876d98d04.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sawk.png"
-dest_files=["res://.godot/imported/sawk.png-c5ee03a49486b48a0992d989b9b25d38.ctex"]
+source_file="res://assets/pc_sprites/shiny/SAWK.png"
+dest_files=["res://.godot/imported/SAWK.png-f4dbca059ae5a89cc46f961876d98d04.ctex"]
 
 [params]
 

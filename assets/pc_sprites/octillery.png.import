@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1xnvx73wbs64"
-path="res://.godot/imported/octillery.png-b8327c744331dd0aae20722079b63b64.ctex"
+uid="uid://cd2iqrtyolt15"
+path="res://.godot/imported/OCTILLERY.png-bce0af493aa6a51596fbcd1e01bf28d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/octillery.png"
-dest_files=["res://.godot/imported/octillery.png-b8327c744331dd0aae20722079b63b64.ctex"]
+source_file="res://assets/pc_sprites/OCTILLERY.png"
+dest_files=["res://.godot/imported/OCTILLERY.png-bce0af493aa6a51596fbcd1e01bf28d4.ctex"]
 
 [params]
 

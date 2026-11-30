@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1ob7krfrpubh"
-path="res://.godot/imported/lunatone.png-d721e1f94a4f23e71fe03867dfbf8810.ctex"
+uid="uid://cbtveve8ryia7"
+path="res://.godot/imported/LUNATONE.png-24bfdf2b3e9ab6cc04a5b01a2217e15a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lunatone.png"
-dest_files=["res://.godot/imported/lunatone.png-d721e1f94a4f23e71fe03867dfbf8810.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUNATONE.png"
+dest_files=["res://.godot/imported/LUNATONE.png-24bfdf2b3e9ab6cc04a5b01a2217e15a.ctex"]
 
 [params]
 

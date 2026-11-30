@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crwsiyfnl5il0"
-path="res://.godot/imported/arceus.png-e1c7cdedb72981160d3f3c57e54fe50c.ctex"
+uid="uid://cxewdx5bxqyfr"
+path="res://.godot/imported/ARCEUS.png-8c27d08846348f68f28d49883f90a165.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arceus.png"
-dest_files=["res://.godot/imported/arceus.png-e1c7cdedb72981160d3f3c57e54fe50c.ctex"]
+source_file="res://assets/pc_sprites/ARCEUS.png"
+dest_files=["res://.godot/imported/ARCEUS.png-8c27d08846348f68f28d49883f90a165.ctex"]
 
 [params]
 

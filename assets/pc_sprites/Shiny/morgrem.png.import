@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oy1e4fqa7x2h"
-path="res://.godot/imported/morgrem.png-cd139918fdac5860896788c81c623dcb.ctex"
+uid="uid://d3qdsfx65esg0"
+path="res://.godot/imported/MORGREM.png-54f6b411031d91599225debc36c0b16d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/morgrem.png"
-dest_files=["res://.godot/imported/morgrem.png-cd139918fdac5860896788c81c623dcb.ctex"]
+source_file="res://assets/pc_sprites/shiny/MORGREM.png"
+dest_files=["res://.godot/imported/MORGREM.png-54f6b411031d91599225debc36c0b16d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://g86xcfhqjps1"
-path="res://.godot/imported/ambipom.png-b7cf8870c3914229798687269bc5684e.ctex"
+uid="uid://beh1hyavvdecc"
+path="res://.godot/imported/AMBIPOM.png-88b1d5fb07b6647e424e29d18e5bb390.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ambipom.png"
-dest_files=["res://.godot/imported/ambipom.png-b7cf8870c3914229798687269bc5684e.ctex"]
+source_file="res://assets/pc_sprites/shiny/AMBIPOM.png"
+dest_files=["res://.godot/imported/AMBIPOM.png-88b1d5fb07b6647e424e29d18e5bb390.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br7muoa0au6eg"
-path="res://.godot/imported/musharna.png-f65934236c12668ad2904a86204a4e0c.ctex"
+uid="uid://cnoctpqjfsnsm"
+path="res://.godot/imported/MUSHARNA.png-bea84a2660f68ea7c9d5c15a3ce66d9e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/musharna.png"
-dest_files=["res://.godot/imported/musharna.png-f65934236c12668ad2904a86204a4e0c.ctex"]
+source_file="res://assets/pc_sprites/MUSHARNA.png"
+dest_files=["res://.godot/imported/MUSHARNA.png-bea84a2660f68ea7c9d5c15a3ce66d9e.ctex"]
 
 [params]
 

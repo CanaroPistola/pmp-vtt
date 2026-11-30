@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fm084prd08nc"
-path="res://.godot/imported/flittle.png-88e858cc47e6d4840569706557a3009f.ctex"
+uid="uid://408e8fcx68lc"
+path="res://.godot/imported/FLITTLE.png-f5d979f85fc507b7796674b83b35f912.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/flittle.png"
-dest_files=["res://.godot/imported/flittle.png-88e858cc47e6d4840569706557a3009f.ctex"]
+source_file="res://assets/pc_sprites/FLITTLE.png"
+dest_files=["res://.godot/imported/FLITTLE.png-f5d979f85fc507b7796674b83b35f912.ctex"]
 
 [params]
 

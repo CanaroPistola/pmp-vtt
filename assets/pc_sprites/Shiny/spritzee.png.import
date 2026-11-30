@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckrfmtfkc445a"
-path="res://.godot/imported/spritzee.png-03bbbfdbece51b731975f5fced0b4fe8.ctex"
+uid="uid://dluvm50dm74p8"
+path="res://.godot/imported/SPRITZEE.png-049754eca7bccc1635dffa96cbef4244.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/spritzee.png"
-dest_files=["res://.godot/imported/spritzee.png-03bbbfdbece51b731975f5fced0b4fe8.ctex"]
+source_file="res://assets/pc_sprites/shiny/SPRITZEE.png"
+dest_files=["res://.godot/imported/SPRITZEE.png-049754eca7bccc1635dffa96cbef4244.ctex"]
 
 [params]
 

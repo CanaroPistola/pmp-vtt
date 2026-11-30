@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://p830diafy8od"
-path="res://.godot/imported/seviper.png-defa48b470e698a1bc70d9c6102b7fa3.ctex"
+uid="uid://bgleu83cg0v8y"
+path="res://.godot/imported/SEVIPER.png-cbcd45596ca68cbaf27e5c250179a497.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/seviper.png"
-dest_files=["res://.godot/imported/seviper.png-defa48b470e698a1bc70d9c6102b7fa3.ctex"]
+source_file="res://assets/pc_sprites/shiny/SEVIPER.png"
+dest_files=["res://.godot/imported/SEVIPER.png-cbcd45596ca68cbaf27e5c250179a497.ctex"]
 
 [params]
 

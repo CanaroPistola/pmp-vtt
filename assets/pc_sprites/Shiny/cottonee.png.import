@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pgyheaa51yp7"
-path="res://.godot/imported/cottonee.png-ba8abe0663babf5e431cc1f8c75f8346.ctex"
+uid="uid://bhktpdiceeoee"
+path="res://.godot/imported/COTTONEE.png-329effae53afac2869b8a18150dd1145.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cottonee.png"
-dest_files=["res://.godot/imported/cottonee.png-ba8abe0663babf5e431cc1f8c75f8346.ctex"]
+source_file="res://assets/pc_sprites/shiny/COTTONEE.png"
+dest_files=["res://.godot/imported/COTTONEE.png-329effae53afac2869b8a18150dd1145.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cu66kgyqbc1lg"
-path="res://.godot/imported/venonat.png-5eb84195810307e332e708580bc2d592.ctex"
+uid="uid://d155yo1y1624w"
+path="res://.godot/imported/VENONAT.png-ac247c6c1caa3bc36b31482ffa94f992.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/venonat.png"
-dest_files=["res://.godot/imported/venonat.png-5eb84195810307e332e708580bc2d592.ctex"]
+source_file="res://assets/pc_sprites/VENONAT.png"
+dest_files=["res://.godot/imported/VENONAT.png-ac247c6c1caa3bc36b31482ffa94f992.ctex"]
 
 [params]
 

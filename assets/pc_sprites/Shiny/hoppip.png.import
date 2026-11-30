@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mklvich5jjh6"
-path="res://.godot/imported/hoppip.png-dc115c7698ea09b2fd04f242ce86071c.ctex"
+uid="uid://cv47kjpp58js3"
+path="res://.godot/imported/HOPPIP.png-78387c76b4f226e9dc3c3194e90a9450.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hoppip.png"
-dest_files=["res://.godot/imported/hoppip.png-dc115c7698ea09b2fd04f242ce86071c.ctex"]
+source_file="res://assets/pc_sprites/shiny/HOPPIP.png"
+dest_files=["res://.godot/imported/HOPPIP.png-78387c76b4f226e9dc3c3194e90a9450.ctex"]
 
 [params]
 

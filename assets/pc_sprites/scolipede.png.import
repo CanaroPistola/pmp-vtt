@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8cxb73e4itxc"
-path="res://.godot/imported/scolipede.png-9dca0e21d0027a63d7623f2d0baed458.ctex"
+uid="uid://ddr11ydlsoadr"
+path="res://.godot/imported/SCOLIPEDE.png-3ff75fed6bee57c64a3fde3c93b8ae0f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/scolipede.png"
-dest_files=["res://.godot/imported/scolipede.png-9dca0e21d0027a63d7623f2d0baed458.ctex"]
+source_file="res://assets/pc_sprites/SCOLIPEDE.png"
+dest_files=["res://.godot/imported/SCOLIPEDE.png-3ff75fed6bee57c64a3fde3c93b8ae0f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7ild2ls2xo1y"
-path="res://.godot/imported/frosmoth.png-4e677560ce8dec91eafab9fab554f0d7.ctex"
+uid="uid://dtxw77n5tdc5f"
+path="res://.godot/imported/FROSMOTH.png-7bf5994aa128c4e92c58d574e1af3114.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/frosmoth.png"
-dest_files=["res://.godot/imported/frosmoth.png-4e677560ce8dec91eafab9fab554f0d7.ctex"]
+source_file="res://assets/pc_sprites/FROSMOTH.png"
+dest_files=["res://.godot/imported/FROSMOTH.png-7bf5994aa128c4e92c58d574e1af3114.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://g7avyyi6cjuq"
-path="res://.godot/imported/togedemaru.png-b1893e8c8a712c38767c2fde61190174.ctex"
+uid="uid://bxm1fwkbey2m5"
+path="res://.godot/imported/TOGEDEMARU.png-f03d309c23d106181cfbe57c6fc22adb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/togedemaru.png"
-dest_files=["res://.godot/imported/togedemaru.png-b1893e8c8a712c38767c2fde61190174.ctex"]
+source_file="res://assets/pc_sprites/shiny/TOGEDEMARU.png"
+dest_files=["res://.godot/imported/TOGEDEMARU.png-f03d309c23d106181cfbe57c6fc22adb.ctex"]
 
 [params]
 

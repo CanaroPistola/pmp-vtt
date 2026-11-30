@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8gmyyi3qwkyf"
-path="res://.godot/imported/salandit.png-8ec0f4ee199c3618a35834fff9002985.ctex"
+uid="uid://c8nr5d1diwxta"
+path="res://.godot/imported/SALANDIT.png-631148fa06c0706fd756ca91abf95386.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/salandit.png"
-dest_files=["res://.godot/imported/salandit.png-8ec0f4ee199c3618a35834fff9002985.ctex"]
+source_file="res://assets/pc_sprites/shiny/SALANDIT.png"
+dest_files=["res://.godot/imported/SALANDIT.png-631148fa06c0706fd756ca91abf95386.ctex"]
 
 [params]
 

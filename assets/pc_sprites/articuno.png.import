@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chte54ssrsed6"
-path="res://.godot/imported/articuno.png-b569121d28f545d0f8d82c7c9e2fa0a7.ctex"
+uid="uid://bol5c87w0f220"
+path="res://.godot/imported/ARTICUNO.png-6422b0dbfe694184aa18740b7a3d9828.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/articuno.png"
-dest_files=["res://.godot/imported/articuno.png-b569121d28f545d0f8d82c7c9e2fa0a7.ctex"]
+source_file="res://assets/pc_sprites/ARTICUNO.png"
+dest_files=["res://.godot/imported/ARTICUNO.png-6422b0dbfe694184aa18740b7a3d9828.ctex"]
 
 [params]
 

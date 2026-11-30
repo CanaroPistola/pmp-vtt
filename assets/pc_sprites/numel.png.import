@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cph6dyueatp8v"
-path="res://.godot/imported/numel.png-89f977f4a1fc0a9f665b5e48b6408205.ctex"
+uid="uid://cko4uuafalags"
+path="res://.godot/imported/NUMEL.png-dc3cd29f89170cb555a6f297e8cac515.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/numel.png"
-dest_files=["res://.godot/imported/numel.png-89f977f4a1fc0a9f665b5e48b6408205.ctex"]
+source_file="res://assets/pc_sprites/NUMEL.png"
+dest_files=["res://.godot/imported/NUMEL.png-dc3cd29f89170cb555a6f297e8cac515.ctex"]
 
 [params]
 

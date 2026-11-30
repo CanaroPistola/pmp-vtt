@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://clnmr1ysjtnir"
-path="res://.godot/imported/poochyena.png-163b0aed918773194ba9000416a9b316.ctex"
+uid="uid://dat3c28ir05x2"
+path="res://.godot/imported/POOCHYENA.png-ea28f9303895aba3f21d04cdc9f10c65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/poochyena.png"
-dest_files=["res://.godot/imported/poochyena.png-163b0aed918773194ba9000416a9b316.ctex"]
+source_file="res://assets/pc_sprites/POOCHYENA.png"
+dest_files=["res://.godot/imported/POOCHYENA.png-ea28f9303895aba3f21d04cdc9f10c65.ctex"]
 
 [params]
 

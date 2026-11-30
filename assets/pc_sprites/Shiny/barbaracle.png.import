@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b34ds8dcctiva"
-path="res://.godot/imported/barbaracle.png-4eaf9e4e14d5c581533f326298f5989e.ctex"
+uid="uid://batbgkiu4te2k"
+path="res://.godot/imported/BARBARACLE.png-3b91b1ab3660b745b980b94291601c05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/barbaracle.png"
-dest_files=["res://.godot/imported/barbaracle.png-4eaf9e4e14d5c581533f326298f5989e.ctex"]
+source_file="res://assets/pc_sprites/shiny/BARBARACLE.png"
+dest_files=["res://.godot/imported/BARBARACLE.png-3b91b1ab3660b745b980b94291601c05.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mquxlaamvy3a"
-path="res://.godot/imported/charcadet.png-d2aacfd992d9d46b2e368077b8ad7d18.ctex"
+uid="uid://bwqkts4i5b72g"
+path="res://.godot/imported/CHARCADET.png-5e1ee6b99c39eba0f14a6f387afa8107.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/charcadet.png"
-dest_files=["res://.godot/imported/charcadet.png-d2aacfd992d9d46b2e368077b8ad7d18.ctex"]
+source_file="res://assets/pc_sprites/CHARCADET.png"
+dest_files=["res://.godot/imported/CHARCADET.png-5e1ee6b99c39eba0f14a6f387afa8107.ctex"]
 
 [params]
 

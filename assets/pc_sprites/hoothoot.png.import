@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dckyhlvos6yth"
-path="res://.godot/imported/hoothoot.png-5f6f931fe78620f8a7a7925826f1c57d.ctex"
+uid="uid://c4pevjvu4kruv"
+path="res://.godot/imported/HOOTHOOT.png-bec7bdd435dfc4212afdf82a5d516b76.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hoothoot.png"
-dest_files=["res://.godot/imported/hoothoot.png-5f6f931fe78620f8a7a7925826f1c57d.ctex"]
+source_file="res://assets/pc_sprites/HOOTHOOT.png"
+dest_files=["res://.godot/imported/HOOTHOOT.png-bec7bdd435dfc4212afdf82a5d516b76.ctex"]
 
 [params]
 

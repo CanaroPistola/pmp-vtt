@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvqckfemhlvfx"
-path="res://.godot/imported/misdreavus.png-051ffed4047264492314b9489a443c6b.ctex"
+uid="uid://coghelprrjet0"
+path="res://.godot/imported/MISDREAVUS.png-fcb312efd5bba51a6e18dfd4c5c3fcd0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/misdreavus.png"
-dest_files=["res://.godot/imported/misdreavus.png-051ffed4047264492314b9489a443c6b.ctex"]
+source_file="res://assets/pc_sprites/MISDREAVUS.png"
+dest_files=["res://.godot/imported/MISDREAVUS.png-fcb312efd5bba51a6e18dfd4c5c3fcd0.ctex"]
 
 [params]
 

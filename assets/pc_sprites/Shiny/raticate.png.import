@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7574nb2pdl7f"
-path="res://.godot/imported/raticate.png-e5e5532367c4a8d8fb54fdb237e8c938.ctex"
+uid="uid://tmq47c4kdyex"
+path="res://.godot/imported/RATICATE.png-17c0fbdadfcf19468148abfb660937c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/raticate.png"
-dest_files=["res://.godot/imported/raticate.png-e5e5532367c4a8d8fb54fdb237e8c938.ctex"]
+source_file="res://assets/pc_sprites/shiny/RATICATE.png"
+dest_files=["res://.godot/imported/RATICATE.png-17c0fbdadfcf19468148abfb660937c0.ctex"]
 
 [params]
 

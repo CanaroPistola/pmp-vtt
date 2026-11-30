@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1g085soug823"
-path="res://.godot/imported/ninjask.png-edf30f5be0ece0ec256ede42dde1a92b.ctex"
+uid="uid://byuf3ke2p3spb"
+path="res://.godot/imported/NINJASK.png-375f4ecb4756b7ff2191191d99b63e7f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ninjask.png"
-dest_files=["res://.godot/imported/ninjask.png-edf30f5be0ece0ec256ede42dde1a92b.ctex"]
+source_file="res://assets/pc_sprites/NINJASK.png"
+dest_files=["res://.godot/imported/NINJASK.png-375f4ecb4756b7ff2191191d99b63e7f.ctex"]
 
 [params]
 

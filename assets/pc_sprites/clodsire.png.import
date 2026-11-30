@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://p7wlptwaoa6y"
-path="res://.godot/imported/clodsire.png-214ba003e1aa0500402feb2668f5c799.ctex"
+uid="uid://0oy2oa7kxgr5"
+path="res://.godot/imported/CLODSIRE.png-a333c831e45ec541b9b1adc279076cf1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/clodsire.png"
-dest_files=["res://.godot/imported/clodsire.png-214ba003e1aa0500402feb2668f5c799.ctex"]
+source_file="res://assets/pc_sprites/CLODSIRE.png"
+dest_files=["res://.godot/imported/CLODSIRE.png-a333c831e45ec541b9b1adc279076cf1.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ka2qaodt1ncj"
-path="res://.godot/imported/blacephalon.png-497997f9f95dc314448b818c7cd46dff.ctex"
+uid="uid://dvo6xcswmnxle"
+path="res://.godot/imported/BLACEPHALON.png-21290062f9f6db4b826824ad6bb1edc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/blacephalon.png"
-dest_files=["res://.godot/imported/blacephalon.png-497997f9f95dc314448b818c7cd46dff.ctex"]
+source_file="res://assets/pc_sprites/shiny/BLACEPHALON.png"
+dest_files=["res://.godot/imported/BLACEPHALON.png-21290062f9f6db4b826824ad6bb1edc5.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d1d0dulo0lyog"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bdewcpnf353ry"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_j14uv"]
 
@@ -9,13 +9,16 @@ display_name = "Yveltal"
 id = "yveltal"
 types = Array[int]([15, 9])
 sr = "15"
+size_category = "enorme"
+size_meters = 5.8
 min_level = 20
 evolution_stage = 1
 armor_class = 17
 hit_points = 505
 hit_dice = "d20"
 movement = {
-0: 9.0
+0: 9.0,
+3: 12.0
 }
 attributes = {
 0: 17,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxwr070gs0ks5"
-path="res://.godot/imported/gengar.png-8af16174c509cac2487ead671bfa643b.ctex"
+uid="uid://b72oqir2sbebo"
+path="res://.godot/imported/GENGAR.png-cb383b0047f45ecd738261b2e3761717.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gengar.png"
-dest_files=["res://.godot/imported/gengar.png-8af16174c509cac2487ead671bfa643b.ctex"]
+source_file="res://assets/pc_sprites/shiny/GENGAR.png"
+dest_files=["res://.godot/imported/GENGAR.png-cb383b0047f45ecd738261b2e3761717.ctex"]
 
 [params]
 

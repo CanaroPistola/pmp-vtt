@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yd6hlbsmlsdc"
-path="res://.godot/imported/bibarel.png-7150b20cb6031a25af6fb60d0c8f8b67.ctex"
+uid="uid://ccsrrfxi2xjt8"
+path="res://.godot/imported/BIBAREL.png-7565761716c4df202797491fe14810e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bibarel.png"
-dest_files=["res://.godot/imported/bibarel.png-7150b20cb6031a25af6fb60d0c8f8b67.ctex"]
+source_file="res://assets/pc_sprites/BIBAREL.png"
+dest_files=["res://.godot/imported/BIBAREL.png-7565761716c4df202797491fe14810e5.ctex"]
 
 [params]
 

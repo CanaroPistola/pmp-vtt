@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bx2coyngvqar4"
-path="res://.godot/imported/rabsca.png-74312989f2ae5627826f019a1f8ef5a6.ctex"
+uid="uid://b62cg4rg5jath"
+path="res://.godot/imported/RABSCA.png-a2985faa377000fb1b0d63b0f645777a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rabsca.png"
-dest_files=["res://.godot/imported/rabsca.png-74312989f2ae5627826f019a1f8ef5a6.ctex"]
+source_file="res://assets/pc_sprites/RABSCA.png"
+dest_files=["res://.godot/imported/RABSCA.png-a2985faa377000fb1b0d63b0f645777a.ctex"]
 
 [params]
 

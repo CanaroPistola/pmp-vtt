@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyhp7evh4l74o"
-path="res://.godot/imported/sneasler.png-4dbad0eb845cb30162d324e8c080f826.ctex"
+uid="uid://b5k4wnc8hfh27"
+path="res://.godot/imported/SNEASLER.png-3ba251cb96162a7e0fb3351dbcd98f84.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sneasler.png"
-dest_files=["res://.godot/imported/sneasler.png-4dbad0eb845cb30162d324e8c080f826.ctex"]
+source_file="res://assets/pc_sprites/SNEASLER.png"
+dest_files=["res://.godot/imported/SNEASLER.png-3ba251cb96162a7e0fb3351dbcd98f84.ctex"]
 
 [params]
 

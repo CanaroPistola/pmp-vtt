@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buqmi5me2xhhv"
-path="res://.godot/imported/suicune.png-f7cd50d2c0bcbf181fade1da9c7cab14.ctex"
+uid="uid://5d667lff6nga"
+path="res://.godot/imported/SUICUNE.png-48b4f32d86799164ecffe3e232382ce9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/suicune.png"
-dest_files=["res://.godot/imported/suicune.png-f7cd50d2c0bcbf181fade1da9c7cab14.ctex"]
+source_file="res://assets/pc_sprites/shiny/SUICUNE.png"
+dest_files=["res://.godot/imported/SUICUNE.png-48b4f32d86799164ecffe3e232382ce9.ctex"]
 
 [params]
 

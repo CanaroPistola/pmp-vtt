@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b18h5n6drnin"
-path="res://.godot/imported/terapagos.png-cb5ed05ad6f723fd17052562d25f67dd.ctex"
+uid="uid://dbpyfgyd7ade1"
+path="res://.godot/imported/TERAPAGOS.png-9d71dc925440d01ac5deac6aa5690bb5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/terapagos.png"
-dest_files=["res://.godot/imported/terapagos.png-cb5ed05ad6f723fd17052562d25f67dd.ctex"]
+source_file="res://assets/pc_sprites/TERAPAGOS.png"
+dest_files=["res://.godot/imported/TERAPAGOS.png-9d71dc925440d01ac5deac6aa5690bb5.ctex"]
 
 [params]
 

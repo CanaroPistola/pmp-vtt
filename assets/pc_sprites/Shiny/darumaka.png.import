@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tljsakf6uu6j"
-path="res://.godot/imported/darumaka.png-a2a5941c950f1b3e0ac6089bc54e15b2.ctex"
+uid="uid://3tror5kmgtv2"
+path="res://.godot/imported/DARUMAKA.png-783658b17f9627ea6cf2e900cc3808dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/darumaka.png"
-dest_files=["res://.godot/imported/darumaka.png-a2a5941c950f1b3e0ac6089bc54e15b2.ctex"]
+source_file="res://assets/pc_sprites/shiny/DARUMAKA.png"
+dest_files=["res://.godot/imported/DARUMAKA.png-783658b17f9627ea6cf2e900cc3808dd.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://xgdw2hqi5knj"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dlt8dsmmykrnh"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wscou"]
 
@@ -9,11 +9,14 @@ display_name = "Pumpkaboo"
 id = "pumpkaboo"
 types = Array[int]([13, 4])
 sr = "2"
+size_category = "miúdo"
+size_meters = 0.4
 evolution_stage = 1
 armor_class = 14
 hit_points = 17
 movement = {
-0: 6.0
+0: 6.0,
+3: 7.5
 }
 attributes = {
 0: 14,
@@ -57,7 +60,8 @@ variant_data = {
 }
 },
 "display_name": "Pumpkaboo Tamanho Grande",
-"is_default": false
+"is_default": false,
+"original_species": "Pumpkaboo Tamanho Grande"
 },
 "Tamanho Médio": {
 "diff": {
@@ -81,12 +85,14 @@ variant_data = {
 }
 },
 "display_name": "Pumpkaboo Tamanho Médio",
-"is_default": false
+"is_default": false,
+"original_species": "Pumpkaboo Tamanho Médio"
 },
 "Tamanho Pequeno": {
 "diff": {},
 "display_name": "Pumpkaboo Tamanho Pequeno",
-"is_default": true
+"is_default": true,
+"original_species": "Pumpkaboo Tamanho Pequeno"
 },
 "Tamanho Super": {
 "diff": {
@@ -96,6 +102,7 @@ variant_data = {
 }
 },
 "display_name": "Pumpkaboo Tamanho Super",
-"is_default": false
+"is_default": false,
+"original_species": "Pumpkaboo Tamanho Super"
 }
 }

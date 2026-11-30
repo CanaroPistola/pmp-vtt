@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pokemon/sheet/pokemon_sheet.gd" id="1_sheet"]
+
+[node name="PokemonSheet" type="Window"]
+oversampling_override = 1.0
+title = "Ficha do Pokémon"
+initial_position = 1
+size = Vector2i(1020, 640)
+visible = false
+unresizable = true
+script = ExtResource("1_sheet")

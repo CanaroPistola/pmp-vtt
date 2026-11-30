@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bthqf4nf8uuma"
-path="res://.godot/imported/delphox.png-d5cf542c58fce9feaaa4c077c1ffb1fe.ctex"
+uid="uid://2gnoo8f00ukm"
+path="res://.godot/imported/DELPHOX.png-2740c8833df7621fc4c0473e00bfe75e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/delphox.png"
-dest_files=["res://.godot/imported/delphox.png-d5cf542c58fce9feaaa4c077c1ffb1fe.ctex"]
+source_file="res://assets/pc_sprites/shiny/DELPHOX.png"
+dest_files=["res://.godot/imported/DELPHOX.png-2740c8833df7621fc4c0473e00bfe75e.ctex"]
 
 [params]
 

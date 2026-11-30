@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yyig8k3knbvh"
-path="res://.godot/imported/barraskewda.png-9c91f9a3d641ea83eb4da08d02fb5ca1.ctex"
+uid="uid://cmtojn6pu85di"
+path="res://.godot/imported/BARRASKEWDA.png-73dcfd4aab4c4bf48ca57545129f6f8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/barraskewda.png"
-dest_files=["res://.godot/imported/barraskewda.png-9c91f9a3d641ea83eb4da08d02fb5ca1.ctex"]
+source_file="res://assets/pc_sprites/shiny/BARRASKEWDA.png"
+dest_files=["res://.godot/imported/BARRASKEWDA.png-73dcfd4aab4c4bf48ca57545129f6f8c.ctex"]
 
 [params]
 

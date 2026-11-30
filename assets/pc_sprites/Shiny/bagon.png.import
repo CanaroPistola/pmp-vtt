@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc1i0irae8xip"
-path="res://.godot/imported/bagon.png-420b186b6b9049e07bdc1011864bbd4f.ctex"
+uid="uid://b3xymgc5whmoj"
+path="res://.godot/imported/BAGON.png-4b6893eb880bec11ee4ec14152de18e4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bagon.png"
-dest_files=["res://.godot/imported/bagon.png-420b186b6b9049e07bdc1011864bbd4f.ctex"]
+source_file="res://assets/pc_sprites/shiny/BAGON.png"
+dest_files=["res://.godot/imported/BAGON.png-4b6893eb880bec11ee4ec14152de18e4.ctex"]
 
 [params]
 

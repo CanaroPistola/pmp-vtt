@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drahbrt8dkp5l"
-path="res://.godot/imported/azelf.png-1850c0242562a821875393f67767f8e2.ctex"
+uid="uid://cw4547g7sspx0"
+path="res://.godot/imported/AZELF.png-e74c87efd7f0ffa2134b5c3911fd1e3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/azelf.png"
-dest_files=["res://.godot/imported/azelf.png-1850c0242562a821875393f67767f8e2.ctex"]
+source_file="res://assets/pc_sprites/shiny/AZELF.png"
+dest_files=["res://.godot/imported/AZELF.png-e74c87efd7f0ffa2134b5c3911fd1e3e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chqlp7a55a7qy"
-path="res://.godot/imported/naganadel.png-7541d378c0963a15b5f4bdea39a84acd.ctex"
+uid="uid://npfojitmnkfh"
+path="res://.godot/imported/NAGANADEL.png-6f63395d960650ece269bdc1cbf8db7b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/naganadel.png"
-dest_files=["res://.godot/imported/naganadel.png-7541d378c0963a15b5f4bdea39a84acd.ctex"]
+source_file="res://assets/pc_sprites/NAGANADEL.png"
+dest_files=["res://.godot/imported/NAGANADEL.png-6f63395d960650ece269bdc1cbf8db7b.ctex"]
 
 [params]
 

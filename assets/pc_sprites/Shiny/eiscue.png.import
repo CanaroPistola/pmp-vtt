@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmymwyfm8hb7c"
-path="res://.godot/imported/eiscue.png-a66365276fb86c41a6bba07881e6cc42.ctex"
+uid="uid://ctaf2vroxlmq2"
+path="res://.godot/imported/EISCUE.png-379400b1ad64807b5fd310ea52d70f37.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/eiscue.png"
-dest_files=["res://.godot/imported/eiscue.png-a66365276fb86c41a6bba07881e6cc42.ctex"]
+source_file="res://assets/pc_sprites/shiny/EISCUE.png"
+dest_files=["res://.godot/imported/EISCUE.png-379400b1ad64807b5fd310ea52d70f37.ctex"]
 
 [params]
 

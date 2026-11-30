@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcc78c8qdvi0m"
-path="res://.godot/imported/cryogonal.png-5e270773dd02173f7b5843f7b87d3b32.ctex"
+uid="uid://c26j4spfm70in"
+path="res://.godot/imported/CRYOGONAL.png-6d782e8ab97e3311e924b436deb18e72.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cryogonal.png"
-dest_files=["res://.godot/imported/cryogonal.png-5e270773dd02173f7b5843f7b87d3b32.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRYOGONAL.png"
+dest_files=["res://.godot/imported/CRYOGONAL.png-6d782e8ab97e3311e924b436deb18e72.ctex"]
 
 [params]
 

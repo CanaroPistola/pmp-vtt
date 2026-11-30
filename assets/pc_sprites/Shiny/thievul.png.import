@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://df41gwcnf7kkp"
-path="res://.godot/imported/thievul.png-a0fc9063b62ccd25cb7b5c6b5cdb875d.ctex"
+uid="uid://7xlgkgrk3vh2"
+path="res://.godot/imported/THIEVUL.png-55262749372edffa6a2c58b76ff34c0d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/thievul.png"
-dest_files=["res://.godot/imported/thievul.png-a0fc9063b62ccd25cb7b5c6b5cdb875d.ctex"]
+source_file="res://assets/pc_sprites/shiny/THIEVUL.png"
+dest_files=["res://.godot/imported/THIEVUL.png-55262749372edffa6a2c58b76ff34c0d.ctex"]
 
 [params]
 

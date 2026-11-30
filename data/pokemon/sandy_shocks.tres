@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cfggkm3au6qjw"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cp0n4p52bbop3"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_5yv5y"]
 
@@ -9,6 +9,8 @@ display_name = "Sandy Shocks"
 id = "sandy_shocks"
 types = Array[int]([3, 8])
 sr = "14"
+size_category = "médio"
+size_meters = 2.3
 min_level = 15
 evolution_stage = 1
 armor_class = 17

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://m15e7lvnx5vm"
-path="res://.godot/imported/lechonk.png-49995690c9bdce3c77c532777848f38c.ctex"
+uid="uid://decl3ojnaftuo"
+path="res://.godot/imported/LECHONK.png-5001c547051220ba46264f1bc53248d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lechonk.png"
-dest_files=["res://.godot/imported/lechonk.png-49995690c9bdce3c77c532777848f38c.ctex"]
+source_file="res://assets/pc_sprites/LECHONK.png"
+dest_files=["res://.godot/imported/LECHONK.png-5001c547051220ba46264f1bc53248d9.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7tj5j0jap3bq"
-path="res://.godot/imported/breloom.png-8d025c403211cc676759ea5eb9230b74.ctex"
+uid="uid://gxms44niy2c7"
+path="res://.godot/imported/BRELOOM.png-1634ee72582554056ede63e33d3a11fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/breloom.png"
-dest_files=["res://.godot/imported/breloom.png-8d025c403211cc676759ea5eb9230b74.ctex"]
+source_file="res://assets/pc_sprites/BRELOOM.png"
+dest_files=["res://.godot/imported/BRELOOM.png-1634ee72582554056ede63e33d3a11fc.ctex"]
 
 [params]
 

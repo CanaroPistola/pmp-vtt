@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1bjojli8dn3c"
-path="res://.godot/imported/mothim.png-a9891f8357931d6500cbb82d538ec2fa.ctex"
+uid="uid://clvr5afh0ohff"
+path="res://.godot/imported/MOTHIM.png-b9f4abe7d6145af4d6c59a3bf721b9c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mothim.png"
-dest_files=["res://.godot/imported/mothim.png-a9891f8357931d6500cbb82d538ec2fa.ctex"]
+source_file="res://assets/pc_sprites/shiny/MOTHIM.png"
+dest_files=["res://.godot/imported/MOTHIM.png-b9f4abe7d6145af4d6c59a3bf721b9c1.ctex"]
 
 [params]
 

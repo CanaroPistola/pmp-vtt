@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bh8ed5q0ks6ik"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://blvahy5awieh1"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_cqxgq"]
 
@@ -9,9 +9,14 @@ display_name = "Duskull"
 id = "duskull"
 types = Array[int]([13])
 sr = "1"
+size_category = "pequeno"
+size_meters = 0.8
 evolution_stage = 1
 armor_class = 13
 hit_points = 18
+movement = {
+3: 7.5
+}
 attributes = {
 0: 11,
 1: 8,

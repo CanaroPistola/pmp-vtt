@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dg6vrmrfglbaa"
-path="res://.godot/imported/starly.png-68878c7c14a763161bba6bee75440865.ctex"
+uid="uid://c2itmhspgu4w6"
+path="res://.godot/imported/STARLY.png-1371f559b4a9d3195ed521b90df31066.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/starly.png"
-dest_files=["res://.godot/imported/starly.png-68878c7c14a763161bba6bee75440865.ctex"]
+source_file="res://assets/pc_sprites/shiny/STARLY.png"
+dest_files=["res://.godot/imported/STARLY.png-1371f559b4a9d3195ed521b90df31066.ctex"]
 
 [params]
 

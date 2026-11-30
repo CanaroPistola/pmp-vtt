@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qybreegqwxef"
-path="res://.godot/imported/bounsweet.png-13e8b19b849a3595aaddc9d1cc893967.ctex"
+uid="uid://cwsh0be1kn8xv"
+path="res://.godot/imported/BOUNSWEET.png-a940397ae583fbc214a095c1c211d3f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bounsweet.png"
-dest_files=["res://.godot/imported/bounsweet.png-13e8b19b849a3595aaddc9d1cc893967.ctex"]
+source_file="res://assets/pc_sprites/shiny/BOUNSWEET.png"
+dest_files=["res://.godot/imported/BOUNSWEET.png-a940397ae583fbc214a095c1c211d3f4.ctex"]
 
 [params]
 

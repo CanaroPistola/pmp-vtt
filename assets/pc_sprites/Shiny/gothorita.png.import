@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bivl70e0o8g3l"
-path="res://.godot/imported/gothorita.png-6b60d007d4d89544f9115e89083a3ae2.ctex"
+uid="uid://bd1x02nn6laok"
+path="res://.godot/imported/GOTHORITA.png-cb39d4cdf014e3d7bdf11b5c7b1d8ccf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gothorita.png"
-dest_files=["res://.godot/imported/gothorita.png-6b60d007d4d89544f9115e89083a3ae2.ctex"]
+source_file="res://assets/pc_sprites/shiny/GOTHORITA.png"
+dest_files=["res://.godot/imported/GOTHORITA.png-cb39d4cdf014e3d7bdf11b5c7b1d8ccf.ctex"]
 
 [params]
 

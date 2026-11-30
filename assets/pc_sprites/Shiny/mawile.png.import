@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3adpbht7cv71"
-path="res://.godot/imported/mawile.png-e7bf70f9476c9e9824e640d8cb2b71a5.ctex"
+uid="uid://b2hr6fggrc1f1"
+path="res://.godot/imported/MAWILE.png-2f2f8d9988a3e52f3d043ecbc7761360.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mawile.png"
-dest_files=["res://.godot/imported/mawile.png-e7bf70f9476c9e9824e640d8cb2b71a5.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAWILE.png"
+dest_files=["res://.godot/imported/MAWILE.png-2f2f8d9988a3e52f3d043ecbc7761360.ctex"]
 
 [params]
 

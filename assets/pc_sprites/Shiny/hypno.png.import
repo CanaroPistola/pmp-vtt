@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh85hxc02kf67"
-path="res://.godot/imported/hypno.png-c238024747e38811ba50ca543a352670.ctex"
+uid="uid://b4duhcbs8vgfr"
+path="res://.godot/imported/HYPNO.png-638f2b2b2b4522c616d2d1ac32dba685.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hypno.png"
-dest_files=["res://.godot/imported/hypno.png-c238024747e38811ba50ca543a352670.ctex"]
+source_file="res://assets/pc_sprites/shiny/HYPNO.png"
+dest_files=["res://.godot/imported/HYPNO.png-638f2b2b2b4522c616d2d1ac32dba685.ctex"]
 
 [params]
 

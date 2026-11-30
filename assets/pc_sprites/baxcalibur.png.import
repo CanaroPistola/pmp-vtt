@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://deax5bmqmqexw"
-path="res://.godot/imported/baxcalibur.png-544e4845a42fdf9db243405ef7b651e3.ctex"
+uid="uid://dcgafedqcth13"
+path="res://.godot/imported/BAXCALIBUR.png-6da7e163ad52e42d41ce9a8463de31ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/baxcalibur.png"
-dest_files=["res://.godot/imported/baxcalibur.png-544e4845a42fdf9db243405ef7b651e3.ctex"]
+source_file="res://assets/pc_sprites/BAXCALIBUR.png"
+dest_files=["res://.godot/imported/BAXCALIBUR.png-6da7e163ad52e42d41ce9a8463de31ec.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d11tj0ht5je1f"
-path="res://.godot/imported/bronzong.png-14c7851525a1e126cced03a178400e56.ctex"
+uid="uid://cr3psp231v8e1"
+path="res://.godot/imported/BRONZONG.png-6cd8ac65a4ebc183e207099dbc84b5a4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bronzong.png"
-dest_files=["res://.godot/imported/bronzong.png-14c7851525a1e126cced03a178400e56.ctex"]
+source_file="res://assets/pc_sprites/BRONZONG.png"
+dest_files=["res://.godot/imported/BRONZONG.png-6cd8ac65a4ebc183e207099dbc84b5a4.ctex"]
 
 [params]
 

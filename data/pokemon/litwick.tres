@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ufusq54t5e27"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://2yapein16mrf"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wyhx8"]
 
@@ -9,6 +9,8 @@ display_name = "Litwick"
 id = "litwick"
 types = Array[int]([13, 1])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 13
 hit_points = 17

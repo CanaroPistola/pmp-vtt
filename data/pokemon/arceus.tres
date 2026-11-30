@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://w36oryf64k1p"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bmu43j5mwcs60"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_t8w3x"]
 
@@ -9,6 +9,8 @@ display_name = "Arceus"
 id = "arceus"
 types = Array[int]([0])
 sr = "15"
+size_category = "grande"
+size_meters = 3.2
 min_level = 20
 evolution_stage = 1
 armor_class = 25
@@ -16,7 +18,8 @@ hit_points = 543
 hit_dice = "d20"
 movement = {
 0: 24.0,
-1: 24.0
+1: 24.0,
+3: 24.0
 }
 attributes = {
 0: 25,
@@ -71,7 +74,8 @@ variant_data = {
 "types": [16]
 },
 "display_name": "Arceus (Aço)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Aço)"
 },
 "Dragão": {
 "diff": {
@@ -93,7 +97,8 @@ variant_data = {
 "types": [14]
 },
 "display_name": "Arceus (Dragão)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Dragão)"
 },
 "Elétrico": {
 "diff": {
@@ -115,7 +120,8 @@ variant_data = {
 "types": [3]
 },
 "display_name": "Arceus (Elétrico)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Elétrico)"
 },
 "Fada": {
 "diff": {
@@ -137,7 +143,8 @@ variant_data = {
 "types": [17]
 },
 "display_name": "Arceus (Fada)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Fada)"
 },
 "Fantasma": {
 "diff": {
@@ -159,7 +166,8 @@ variant_data = {
 "types": [13]
 },
 "display_name": "Arceus (Fantasma)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Fantasma)"
 },
 "Fogo": {
 "diff": {
@@ -181,7 +189,8 @@ variant_data = {
 "types": [1]
 },
 "display_name": "Arceus (Fogo)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Fogo)"
 },
 "Gelo": {
 "diff": {
@@ -203,7 +212,8 @@ variant_data = {
 "types": [5]
 },
 "display_name": "Arceus (Gelo)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Gelo)"
 },
 "Grama": {
 "diff": {
@@ -225,7 +235,8 @@ variant_data = {
 "types": [4]
 },
 "display_name": "Arceus (Grama)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Grama)"
 },
 "Inseto": {
 "diff": {
@@ -247,7 +258,8 @@ variant_data = {
 "types": [11]
 },
 "display_name": "Arceus (Inseto)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Inseto)"
 },
 "Lutador": {
 "diff": {
@@ -269,12 +281,14 @@ variant_data = {
 "types": [6]
 },
 "display_name": "Arceus (Lutador)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Lutador)"
 },
 "Normal": {
 "diff": {},
 "display_name": "Arceus (Normal)",
-"is_default": true
+"is_default": true,
+"original_species": "Arceus (Normal)"
 },
 "Pedra": {
 "diff": {
@@ -296,7 +310,8 @@ variant_data = {
 "types": [12]
 },
 "display_name": "Arceus (Pedra)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Pedra)"
 },
 "Psíquico": {
 "diff": {
@@ -318,7 +333,8 @@ variant_data = {
 "types": [10]
 },
 "display_name": "Arceus (Psíquico)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Psíquico)"
 },
 "Sombrio": {
 "diff": {
@@ -340,7 +356,8 @@ variant_data = {
 "types": [15]
 },
 "display_name": "Arceus (Sombrio)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Sombrio)"
 },
 "Terra": {
 "diff": {
@@ -362,7 +379,8 @@ variant_data = {
 "types": [8]
 },
 "display_name": "Arceus (Terra)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Terra)"
 },
 "Venenoso": {
 "diff": {
@@ -384,7 +402,8 @@ variant_data = {
 "types": [7]
 },
 "display_name": "Arceus (Venenoso)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Venenoso)"
 },
 "Voador": {
 "diff": {
@@ -406,7 +425,8 @@ variant_data = {
 "types": [9]
 },
 "display_name": "Arceus (Voador)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Voador)"
 },
 "Água": {
 "diff": {
@@ -428,6 +448,10 @@ variant_data = {
 "types": [2]
 },
 "display_name": "Arceus (Água)",
-"is_default": false
+"is_default": false,
+"original_species": "Arceus (Água)"
 }
 }
+variant_create_mode = "default"
+variant_permanent = false
+variant_sprite_suffix = "Arceus"

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ctaxiq7fgh1e4"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dforojxc12is8"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_l8cod"]
 
@@ -9,6 +9,8 @@ display_name = "Arcanine"
 id = "arcanine"
 types = Array[int]([1])
 sr = "11"
+size_category = "médio"
+size_meters = 1.9
 min_level = 8
 evolution_stage = 2
 armor_class = 16
@@ -40,7 +42,8 @@ variant_data = {
 "Arcanine": {
 "diff": {},
 "display_name": "Arcanine",
-"is_default": true
+"is_default": true,
+"original_species": "Arcanine"
 },
 "Arcanine de Hisui": {
 "diff": {
@@ -54,9 +57,12 @@ variant_data = {
 "starting_moves": ["Agility", "Bite", "Crunch", "Ember", "Extreme Speed", "Fire Fang", "Flame Wheel", "Flare Blitz", "Helping Hand", "Howl", "Leer", "Retaliate", "Reversal", "Roar", "Rock Slide", "Rock Throw", "Take Down"],
 "tms": ["tm_3", "tm_5", "tm_25", "tm_35", "tm_43", "tm_50", "tm_55", "tm_59", "tm_65", "tm_83", "tm_87", "tm_91", "tm_92", "tm_95", "tm_96", "tm_97", "tm_98", "tm_113", "tm_126", "tm_127", "tm_129", "tm_136", "tm_137", "tm_148", "tm_149", "tm_182", "tm_183", "tm_190", "tm_196", "tm_199", "tm_203", "tm_214", "tm_218", "tm_220", "tm_221", "tm_223", "tm_224", "tm_225", "tm_231", "tm_234", "tm_235", "tm_248", "tm_251", "tm_252", "tm_253", "tm_257", "tm_262", "tm_267", "tm_270", "tm_271", "tm_277", "tm_282", "tm_285", "tm_286", "tm_288", "tm_291", "tm_315", "tm_316"]
 },
+"size_category": "médio",
+"size_meters": 2.0,
 "types": [1, 12]
 },
 "display_name": "Arcanine de Hisui",
-"is_default": false
+"is_default": false,
+"original_species": "Arcanine de Hisui"
 }
 }

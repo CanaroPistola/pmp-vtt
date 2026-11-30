@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dgjn02k8x6al5"
-path="res://.godot/imported/komala.png-ff1e23c316ac6c9c10e13a7927368fe0.ctex"
+uid="uid://b16mondl843jt"
+path="res://.godot/imported/KOMALA.png-70ec354b1b14f93288c68b73b3b6311a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/komala.png"
-dest_files=["res://.godot/imported/komala.png-ff1e23c316ac6c9c10e13a7927368fe0.ctex"]
+source_file="res://assets/pc_sprites/shiny/KOMALA.png"
+dest_files=["res://.godot/imported/KOMALA.png-70ec354b1b14f93288c68b73b3b6311a.ctex"]
 
 [params]
 

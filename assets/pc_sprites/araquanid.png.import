@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyc58skmuujum"
-path="res://.godot/imported/araquanid.png-1d99ee326a789a3d256829279e3a3da5.ctex"
+uid="uid://bvryvu2c4v2qn"
+path="res://.godot/imported/ARAQUANID.png-4fa25886d914e7a14a8db63d54706e1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/araquanid.png"
-dest_files=["res://.godot/imported/araquanid.png-1d99ee326a789a3d256829279e3a3da5.ctex"]
+source_file="res://assets/pc_sprites/ARAQUANID.png"
+dest_files=["res://.godot/imported/ARAQUANID.png-4fa25886d914e7a14a8db63d54706e1b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxvyjjsckjkq7"
-path="res://.godot/imported/kubfu.png-d9d6ac34430730e123e35f6a0ab4a431.ctex"
+uid="uid://b2guf8y4rjaaq"
+path="res://.godot/imported/KUBFU.png-0f87f24bcb49fbee0b79632a11755b2b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kubfu.png"
-dest_files=["res://.godot/imported/kubfu.png-d9d6ac34430730e123e35f6a0ab4a431.ctex"]
+source_file="res://assets/pc_sprites/shiny/KUBFU.png"
+dest_files=["res://.godot/imported/KUBFU.png-0f87f24bcb49fbee0b79632a11755b2b.ctex"]
 
 [params]
 

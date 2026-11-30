@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwx3qye7egomy"
-path="res://.godot/imported/zygarde.png-c8325cb5c6c6d2340947bc25b0acec24.ctex"
+uid="uid://bpydsn8v0qgnb"
+path="res://.godot/imported/ZYGARDE.png-b6f3aae3f20a144291c3e8f898f49601.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zygarde.png"
-dest_files=["res://.godot/imported/zygarde.png-c8325cb5c6c6d2340947bc25b0acec24.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZYGARDE.png"
+dest_files=["res://.godot/imported/ZYGARDE.png-b6f3aae3f20a144291c3e8f898f49601.ctex"]
 
 [params]
 

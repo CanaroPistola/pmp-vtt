@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8ptmngj2ueul"
-path="res://.godot/imported/minccino.png-b5cf1660c4fa00ae4aa72e2ee96c3924.ctex"
+uid="uid://b1h47ei7rq2t5"
+path="res://.godot/imported/MINCCINO.png-1e2ef3a58d0b86d2c8347a9ff96487fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/minccino.png"
-dest_files=["res://.godot/imported/minccino.png-b5cf1660c4fa00ae4aa72e2ee96c3924.ctex"]
+source_file="res://assets/pc_sprites/shiny/MINCCINO.png"
+dest_files=["res://.godot/imported/MINCCINO.png-1e2ef3a58d0b86d2c8347a9ff96487fc.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cp1y5uj0npnos"
-path="res://.godot/imported/metagross.png-8725b20b03536f5c8816435d1badba7c.ctex"
+uid="uid://ucyyvujo85bf"
+path="res://.godot/imported/METAGROSS.png-7b16de2c825ce3bd3b12aac6e8ef8d3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/metagross.png"
-dest_files=["res://.godot/imported/metagross.png-8725b20b03536f5c8816435d1badba7c.ctex"]
+source_file="res://assets/pc_sprites/shiny/METAGROSS.png"
+dest_files=["res://.godot/imported/METAGROSS.png-7b16de2c825ce3bd3b12aac6e8ef8d3e.ctex"]
 
 [params]
 

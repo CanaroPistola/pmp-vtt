@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlwoe63tbokwf"
-path="res://.godot/imported/dwebble.png-491bc177eea45efafac8979db2062de4.ctex"
+uid="uid://bpp5hlln4iflx"
+path="res://.godot/imported/DWEBBLE.png-f0adde4f7b821bd2feee6341ccd97a88.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dwebble.png"
-dest_files=["res://.godot/imported/dwebble.png-491bc177eea45efafac8979db2062de4.ctex"]
+source_file="res://assets/pc_sprites/shiny/DWEBBLE.png"
+dest_files=["res://.godot/imported/DWEBBLE.png-f0adde4f7b821bd2feee6341ccd97a88.ctex"]
 
 [params]
 

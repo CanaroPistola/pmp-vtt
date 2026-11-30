@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dowtm662n8c2k"
-path="res://.godot/imported/butterfree.png-26e0e7d232df9c02265c8a7725b30e4e.ctex"
+uid="uid://bhmb3u15xhk0l"
+path="res://.godot/imported/BUTTERFREE.png-fac7dbbf968ae652d7e7a790534ee703.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/butterfree.png"
-dest_files=["res://.godot/imported/butterfree.png-26e0e7d232df9c02265c8a7725b30e4e.ctex"]
+source_file="res://assets/pc_sprites/shiny/BUTTERFREE.png"
+dest_files=["res://.godot/imported/BUTTERFREE.png-fac7dbbf968ae652d7e7a790534ee703.ctex"]
 
 [params]
 

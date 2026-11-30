@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cymupt5c04ds3"
-path="res://.godot/imported/wurmple.png-c4e61a95608a5e43c6d911a75a36b18c.ctex"
+uid="uid://budg163ysqqrl"
+path="res://.godot/imported/WURMPLE.png-3a2418e2fccf4f54ddaa4a7f45d2cdfb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wurmple.png"
-dest_files=["res://.godot/imported/wurmple.png-c4e61a95608a5e43c6d911a75a36b18c.ctex"]
+source_file="res://assets/pc_sprites/WURMPLE.png"
+dest_files=["res://.godot/imported/WURMPLE.png-3a2418e2fccf4f54ddaa4a7f45d2cdfb.ctex"]
 
 [params]
 

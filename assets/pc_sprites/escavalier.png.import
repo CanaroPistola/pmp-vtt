@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dat02nxkeveg8"
-path="res://.godot/imported/escavalier.png-be9d68c811d5d3f03734d944f7c0bd7a.ctex"
+uid="uid://de744ih1i0av3"
+path="res://.godot/imported/ESCAVALIER.png-d32cecd55a11974e91bd9065370479ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/escavalier.png"
-dest_files=["res://.godot/imported/escavalier.png-be9d68c811d5d3f03734d944f7c0bd7a.ctex"]
+source_file="res://assets/pc_sprites/ESCAVALIER.png"
+dest_files=["res://.godot/imported/ESCAVALIER.png-d32cecd55a11974e91bd9065370479ed.ctex"]
 
 [params]
 

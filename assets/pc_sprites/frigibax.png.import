@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bo2tlbt8of0kx"
-path="res://.godot/imported/frigibax.png-31ca89178061921091226d71bba19389.ctex"
+uid="uid://so0atyqegqie"
+path="res://.godot/imported/FRIGIBAX.png-304f153c3f7144bf1403ec8716b0be05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/frigibax.png"
-dest_files=["res://.godot/imported/frigibax.png-31ca89178061921091226d71bba19389.ctex"]
+source_file="res://assets/pc_sprites/FRIGIBAX.png"
+dest_files=["res://.godot/imported/FRIGIBAX.png-304f153c3f7144bf1403ec8716b0be05.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyko2jkjbcqj7"
-path="res://.godot/imported/simisear.png-a58394bff95f39cd55923e04d8190560.ctex"
+uid="uid://cpfhh0p3k0gc8"
+path="res://.godot/imported/SIMISEAR.png-222e1d2f189a22d6d849111d20ca1543.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/simisear.png"
-dest_files=["res://.godot/imported/simisear.png-a58394bff95f39cd55923e04d8190560.ctex"]
+source_file="res://assets/pc_sprites/shiny/SIMISEAR.png"
+dest_files=["res://.godot/imported/SIMISEAR.png-222e1d2f189a22d6d849111d20ca1543.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b52fk63uvfes5"
-path="res://.godot/imported/skuntank.png-7114d7b76a9e0650ca67131ed11f4169.ctex"
+uid="uid://b6qg5cj30g7wh"
+path="res://.godot/imported/SKUNTANK.png-5e6eb1f991c14bcbb0340d24a0cbd406.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/skuntank.png"
-dest_files=["res://.godot/imported/skuntank.png-7114d7b76a9e0650ca67131ed11f4169.ctex"]
+source_file="res://assets/pc_sprites/SKUNTANK.png"
+dest_files=["res://.godot/imported/SKUNTANK.png-5e6eb1f991c14bcbb0340d24a0cbd406.ctex"]
 
 [params]
 

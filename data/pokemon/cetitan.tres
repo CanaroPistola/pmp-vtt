@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cji5s1vf3vkew"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://t44mamyboehu"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_h3y13"]
 
@@ -9,6 +9,8 @@ display_name = "Cetitan"
 id = "cetitan"
 types = Array[int]([5])
 sr = "10"
+size_category = "grande"
+size_meters = 4.5
 min_level = 8
 evolution_stage = 2
 armor_class = 14

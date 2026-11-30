@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byr7ann4apws4"
-path="res://.godot/imported/whirlipede.png-18c1b34407d456bcf9c65f85a4630766.ctex"
+uid="uid://dsf3p5xakyujw"
+path="res://.godot/imported/WHIRLIPEDE.png-b7c658eb3ae61b3b857895dffe8edca3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/whirlipede.png"
-dest_files=["res://.godot/imported/whirlipede.png-18c1b34407d456bcf9c65f85a4630766.ctex"]
+source_file="res://assets/pc_sprites/WHIRLIPEDE.png"
+dest_files=["res://.godot/imported/WHIRLIPEDE.png-b7c658eb3ae61b3b857895dffe8edca3.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dqyvgwgqu0bab"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dajnl2e165303"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_k5no3"]
 
@@ -9,6 +9,8 @@ display_name = "Sliggoo"
 id = "sliggoo"
 types = Array[int]([14])
 sr = "10"
+size_category = "pequeno"
+size_meters = 0.8
 min_level = 8
 evolution_stage = 2
 armor_class = 15
@@ -50,7 +52,8 @@ variant_data = {
 "Sliggoo": {
 "diff": {},
 "display_name": "Sliggoo",
-"is_default": true
+"is_default": true,
+"original_species": "Sliggoo"
 },
 "Sliggoo de Hisui": {
 "diff": {
@@ -69,9 +72,12 @@ variant_data = {
 "starting_moves": ["Absorb", "Acid Armor", "Dragon Breath", "Shelter", "Tackle", "Water Gun"],
 "tms": ["tm_1", "tm_22", "tm_25", "tm_41", "tm_42", "tm_51", "tm_60", "tm_65", "tm_83", "tm_87", "tm_99", "tm_121", "tm_128", "tm_139", "tm_142", "tm_148", "tm_149", "tm_174", "tm_176", "tm_182", "tm_199", "tm_209", "tm_214", "tm_223", "tm_225", "tm_231", "tm_245", "tm_248", "tm_249", "tm_250", "tm_263", "tm_270", "tm_271", "tm_282", "tm_286", "tm_290", "tm_294", "tm_311"]
 },
+"size_category": "pequeno",
+"size_meters": 0.7,
 "types": [16, 14]
 },
 "display_name": "Sliggoo de Hisui",
-"is_default": false
+"is_default": false,
+"original_species": "Sliggoo de Hisui"
 }
 }

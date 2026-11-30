@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1do8k3u0yt3l"
-path="res://.godot/imported/chespin.png-38dec9c37fe2803af51a97f175ee5a4b.ctex"
+uid="uid://bmqegddu13rsi"
+path="res://.godot/imported/CHESPIN.png-185f5e894901445f674fdee180f8537a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chespin.png"
-dest_files=["res://.godot/imported/chespin.png-38dec9c37fe2803af51a97f175ee5a4b.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHESPIN.png"
+dest_files=["res://.godot/imported/CHESPIN.png-185f5e894901445f674fdee180f8537a.ctex"]
 
 [params]
 

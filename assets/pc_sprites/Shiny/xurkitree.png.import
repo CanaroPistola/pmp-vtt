@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://df0v1l5pnewix"
-path="res://.godot/imported/xurkitree.png-5a3d9bc564a72b3b6f5bbdea18769975.ctex"
+uid="uid://c8i00xbfhh0ir"
+path="res://.godot/imported/XURKITREE.png-f27e57a4ecca7cd91fe8667734dd541e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/xurkitree.png"
-dest_files=["res://.godot/imported/xurkitree.png-5a3d9bc564a72b3b6f5bbdea18769975.ctex"]
+source_file="res://assets/pc_sprites/shiny/XURKITREE.png"
+dest_files=["res://.godot/imported/XURKITREE.png-f27e57a4ecca7cd91fe8667734dd541e.ctex"]
 
 [params]
 

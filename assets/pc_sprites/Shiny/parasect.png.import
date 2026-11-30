@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1m756u1xvdpk"
-path="res://.godot/imported/parasect.png-285ca723ab1633af15534445941c6e4f.ctex"
+uid="uid://b175mfg3gsopa"
+path="res://.godot/imported/PARASECT.png-440020a64c9a4ff56daa198e0bc48cdf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/parasect.png"
-dest_files=["res://.godot/imported/parasect.png-285ca723ab1633af15534445941c6e4f.ctex"]
+source_file="res://assets/pc_sprites/shiny/PARASECT.png"
+dest_files=["res://.godot/imported/PARASECT.png-440020a64c9a4ff56daa198e0bc48cdf.ctex"]
 
 [params]
 

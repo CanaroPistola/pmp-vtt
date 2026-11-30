@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djwcp4fjrx1c8"
-path="res://.godot/imported/vullaby.png-f8341a110622663526ee94dd8a112c2f.ctex"
+uid="uid://u1cx5jkql6r8"
+path="res://.godot/imported/VULLABY.png-4332e8a201895844433cd3dcd303f94c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vullaby.png"
-dest_files=["res://.godot/imported/vullaby.png-f8341a110622663526ee94dd8a112c2f.ctex"]
+source_file="res://assets/pc_sprites/shiny/VULLABY.png"
+dest_files=["res://.godot/imported/VULLABY.png-4332e8a201895844433cd3dcd303f94c.ctex"]
 
 [params]
 

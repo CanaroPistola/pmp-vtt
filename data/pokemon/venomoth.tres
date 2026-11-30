@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dgbqlsfgiy5s7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://n6m2kuoiot"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_vawqt"]
 
@@ -9,13 +9,16 @@ display_name = "Venomoth"
 id = "venomoth"
 types = Array[int]([11, 7])
 sr = "8"
+size_category = "médio"
+size_meters = 1.5
 min_level = 8
 evolution_stage = 2
 armor_class = 15
 hit_points = 64
 hit_dice = "d10"
 movement = {
-0: 3.0
+0: 3.0,
+3: 9.0
 }
 attributes = {
 0: 14,

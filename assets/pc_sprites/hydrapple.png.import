@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0u62epmpjlfi"
-path="res://.godot/imported/hydrapple.png-774be66bf4c333be2ca262948464077b.ctex"
+uid="uid://dgiiuxkaur43f"
+path="res://.godot/imported/HYDRAPPLE.png-6971a434b217a2be0bd9f2b2cc2cf16a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hydrapple.png"
-dest_files=["res://.godot/imported/hydrapple.png-774be66bf4c333be2ca262948464077b.ctex"]
+source_file="res://assets/pc_sprites/HYDRAPPLE.png"
+dest_files=["res://.godot/imported/HYDRAPPLE.png-6971a434b217a2be0bd9f2b2cc2cf16a.ctex"]
 
 [params]
 

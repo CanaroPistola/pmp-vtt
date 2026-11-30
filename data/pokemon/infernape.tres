@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cknd7m644k0rq"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dlf1t4nkogmnd"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_iuf8f"]
 
@@ -9,6 +9,8 @@ display_name = "Infernape"
 id = "infernape"
 types = Array[int]([1, 6])
 sr = "12"
+size_category = "médio"
+size_meters = 1.2
 min_level = 10
 evolution_stage = 3
 armor_class = 15

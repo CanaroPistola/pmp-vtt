@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cp0rf8ts5hg7k"
-path="res://.godot/imported/exeggutor.png-ed54836e51604ce405bce070d6ae5f85.ctex"
+uid="uid://ccvi7vmbibp20"
+path="res://.godot/imported/EXEGGUTOR.png-12de97b1e3d24b25d41acdda760101b4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/exeggutor.png"
-dest_files=["res://.godot/imported/exeggutor.png-ed54836e51604ce405bce070d6ae5f85.ctex"]
+source_file="res://assets/pc_sprites/EXEGGUTOR.png"
+dest_files=["res://.godot/imported/EXEGGUTOR.png-12de97b1e3d24b25d41acdda760101b4.ctex"]
 
 [params]
 

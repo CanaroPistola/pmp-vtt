@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7383lhy63xa5"
-path="res://.godot/imported/kecleon.png-e1007d2f0fcbce02c8468da0f82cdcfe.ctex"
+uid="uid://5rbftavggnux"
+path="res://.godot/imported/KECLEON.png-9ee5cf88b3894d5f1a71ae6adfb7ebcb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kecleon.png"
-dest_files=["res://.godot/imported/kecleon.png-e1007d2f0fcbce02c8468da0f82cdcfe.ctex"]
+source_file="res://assets/pc_sprites/KECLEON.png"
+dest_files=["res://.godot/imported/KECLEON.png-9ee5cf88b3894d5f1a71ae6adfb7ebcb.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnx5qew7hi26p"
-path="res://.godot/imported/glalie.png-e8221cd0f94e4161ba6a20ab6e47ed88.ctex"
+uid="uid://dhvx1c5223mri"
+path="res://.godot/imported/GLALIE.png-1180a813a29cd4d7af7634ffd1fe1273.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/glalie.png"
-dest_files=["res://.godot/imported/glalie.png-e8221cd0f94e4161ba6a20ab6e47ed88.ctex"]
+source_file="res://assets/pc_sprites/GLALIE.png"
+dest_files=["res://.godot/imported/GLALIE.png-1180a813a29cd4d7af7634ffd1fe1273.ctex"]
 
 [params]
 

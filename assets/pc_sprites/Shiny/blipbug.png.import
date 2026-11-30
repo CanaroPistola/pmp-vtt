@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bugktxj2pithj"
-path="res://.godot/imported/blipbug.png-c0379ff5a7f8b23d555b45db19f04cd2.ctex"
+uid="uid://ckh85moghk2bk"
+path="res://.godot/imported/BLIPBUG.png-884f9938feea1533e1e0c1caee9962a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/blipbug.png"
-dest_files=["res://.godot/imported/blipbug.png-c0379ff5a7f8b23d555b45db19f04cd2.ctex"]
+source_file="res://assets/pc_sprites/shiny/BLIPBUG.png"
+dest_files=["res://.godot/imported/BLIPBUG.png-884f9938feea1533e1e0c1caee9962a5.ctex"]
 
 [params]
 

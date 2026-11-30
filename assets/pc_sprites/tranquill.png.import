@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btbigg5i68507"
-path="res://.godot/imported/tranquill.png-add52cb6a58fbaad6ac986ffcd224868.ctex"
+uid="uid://bmqludcdb0gvj"
+path="res://.godot/imported/TRANQUILL.png-15ad8ee6b637df79db7e0c5a4ce4fea4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tranquill.png"
-dest_files=["res://.godot/imported/tranquill.png-add52cb6a58fbaad6ac986ffcd224868.ctex"]
+source_file="res://assets/pc_sprites/TRANQUILL.png"
+dest_files=["res://.godot/imported/TRANQUILL.png-15ad8ee6b637df79db7e0c5a4ce4fea4.ctex"]
 
 [params]
 

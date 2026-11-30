@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ot8se28jh1ty"
-path="res://.godot/imported/unfezant.png-c5dc5409fe6c28a42f003e4f0f938968.ctex"
+uid="uid://5uj50cr3d2l8"
+path="res://.godot/imported/UNFEZANT.png-c779338f507242d5cc5ddc7e731f02a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/unfezant.png"
-dest_files=["res://.godot/imported/unfezant.png-c5dc5409fe6c28a42f003e4f0f938968.ctex"]
+source_file="res://assets/pc_sprites/UNFEZANT.png"
+dest_files=["res://.godot/imported/UNFEZANT.png-c779338f507242d5cc5ddc7e731f02a5.ctex"]
 
 [params]
 

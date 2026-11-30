@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crs8kbm0sq6c1"
-path="res://.godot/imported/palpitoad.png-0215beebb77ee73f99e1a6f2b259a6f7.ctex"
+uid="uid://c83mtlrsclopg"
+path="res://.godot/imported/PALPITOAD.png-96ca4a0f782c39826becac5f22e71539.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/palpitoad.png"
-dest_files=["res://.godot/imported/palpitoad.png-0215beebb77ee73f99e1a6f2b259a6f7.ctex"]
+source_file="res://assets/pc_sprites/shiny/PALPITOAD.png"
+dest_files=["res://.godot/imported/PALPITOAD.png-96ca4a0f782c39826becac5f22e71539.ctex"]
 
 [params]
 

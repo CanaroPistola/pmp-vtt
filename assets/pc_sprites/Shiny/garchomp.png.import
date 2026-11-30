@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bywkg01otmn5n"
-path="res://.godot/imported/garchomp.png-b4f2f97cca1dcf8df0051cd99f7e2176.ctex"
+uid="uid://x5wnswkv3hmh"
+path="res://.godot/imported/GARCHOMP.png-9ee5020cecf9770fa6465eab99de8161.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/garchomp.png"
-dest_files=["res://.godot/imported/garchomp.png-b4f2f97cca1dcf8df0051cd99f7e2176.ctex"]
+source_file="res://assets/pc_sprites/shiny/GARCHOMP.png"
+dest_files=["res://.godot/imported/GARCHOMP.png-9ee5020cecf9770fa6465eab99de8161.ctex"]
 
 [params]
 

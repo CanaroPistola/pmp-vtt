@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://p564o5e52w3l"
-path="res://.godot/imported/hitmonchan.png-75f981ba3033ba9486f086b80e83fa9d.ctex"
+uid="uid://bigi7ulkjdhho"
+path="res://.godot/imported/HITMONCHAN.png-7bb6861d985fa582255fe3f0f7cb8435.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hitmonchan.png"
-dest_files=["res://.godot/imported/hitmonchan.png-75f981ba3033ba9486f086b80e83fa9d.ctex"]
+source_file="res://assets/pc_sprites/shiny/HITMONCHAN.png"
+dest_files=["res://.godot/imported/HITMONCHAN.png-7bb6861d985fa582255fe3f0f7cb8435.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://t8fgfqbgb01r"
-path="res://.godot/imported/masquerain.png-e60618860ef9eedcf65d95168b2e114b.ctex"
+uid="uid://bjd2ee55s2uqq"
+path="res://.godot/imported/MASQUERAIN.png-8641619121d48c8e86616e2a660b29ae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/masquerain.png"
-dest_files=["res://.godot/imported/masquerain.png-e60618860ef9eedcf65d95168b2e114b.ctex"]
+source_file="res://assets/pc_sprites/MASQUERAIN.png"
+dest_files=["res://.godot/imported/MASQUERAIN.png-8641619121d48c8e86616e2a660b29ae.ctex"]
 
 [params]
 

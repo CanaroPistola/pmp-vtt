@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqajs475035db"
-path="res://.godot/imported/meganium.png-ed05b4c2bdc53eb09d40dd6823ac0256.ctex"
+uid="uid://bveplpeak7pst"
+path="res://.godot/imported/MEGANIUM.png-27e709437d5600b80c0e8b826d59520b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/meganium.png"
-dest_files=["res://.godot/imported/meganium.png-ed05b4c2bdc53eb09d40dd6823ac0256.ctex"]
+source_file="res://assets/pc_sprites/MEGANIUM.png"
+dest_files=["res://.godot/imported/MEGANIUM.png-27e709437d5600b80c0e8b826d59520b.ctex"]
 
 [params]
 

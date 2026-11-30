@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://x0c3cg3du04e"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d3845lppc28kp"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_tl3vn"]
 
@@ -9,6 +9,8 @@ display_name = "Dubwool"
 id = "dubwool"
 types = Array[int]([0])
 sr = "8"
+size_category = "médio"
+size_meters = 1.3
 min_level = 5
 evolution_stage = 2
 armor_class = 17

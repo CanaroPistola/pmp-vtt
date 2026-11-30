@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxftsht1g0fje"
-path="res://.godot/imported/celebi.png-b8edab5f8c5c346ec3524f6fcd11105a.ctex"
+uid="uid://dqlisweijbsek"
+path="res://.godot/imported/CELEBI.png-75fc7c69a21e88035907e7f31e2ae8ae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/celebi.png"
-dest_files=["res://.godot/imported/celebi.png-b8edab5f8c5c346ec3524f6fcd11105a.ctex"]
+source_file="res://assets/pc_sprites/shiny/CELEBI.png"
+dest_files=["res://.godot/imported/CELEBI.png-75fc7c69a21e88035907e7f31e2ae8ae.ctex"]
 
 [params]
 

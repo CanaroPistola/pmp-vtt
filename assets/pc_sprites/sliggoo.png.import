@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://t18ow12d4xtg"
-path="res://.godot/imported/sliggoo.png-b00d23efd8b3112599f9d66b2dbedb22.ctex"
+uid="uid://dmmowde18nrdo"
+path="res://.godot/imported/SLIGGOO.png-0f65f441b86eac999858b5a8f6ea4ed6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sliggoo.png"
-dest_files=["res://.godot/imported/sliggoo.png-b00d23efd8b3112599f9d66b2dbedb22.ctex"]
+source_file="res://assets/pc_sprites/SLIGGOO.png"
+dest_files=["res://.godot/imported/SLIGGOO.png-0f65f441b86eac999858b5a8f6ea4ed6.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c37a3vogi61bc"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dq478i36e808w"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_dwgcw"]
 
@@ -9,11 +9,16 @@ display_name = "Haunter"
 id = "haunter"
 types = Array[int]([13, 7])
 sr = "5"
+size_category = "médio"
+size_meters = 1.6
 min_level = 5
 evolution_stage = 2
 armor_class = 14
 hit_points = 45
 hit_dice = "d10"
+movement = {
+3: 9.0
+}
 attributes = {
 0: 12,
 1: 15,

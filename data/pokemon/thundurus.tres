@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dltsrfxkebp8q"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://kcfqxdbqa5il"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_jyiaa"]
 
@@ -9,11 +9,16 @@ display_name = "Thundurus"
 id = "thundurus"
 types = Array[int]([3, 9])
 sr = "14"
+size_category = "médio"
+size_meters = 1.5
 min_level = 15
 evolution_stage = 1
 armor_class = 16
 hit_points = 232
 hit_dice = "d12"
+movement = {
+3: 15.0
+}
 attributes = {
 0: 17,
 1: 20,
@@ -53,13 +58,17 @@ variant_data = {
 "Thundurus Forma Encarnada": {
 "diff": {},
 "display_name": "Thundurus Forma Encarnada",
-"is_default": true
+"is_default": true,
+"original_species": "Thundurus Forma Encarnada"
 },
 "Thundurus Forma Therian": {
 "diff": {
-"abilities": ["Volt Absorb"]
+"abilities": ["Volt Absorb"],
+"size_category": "grande",
+"size_meters": 3.0
 },
 "display_name": "Thundurus Forma Therian",
-"is_default": false
+"is_default": false,
+"original_species": "Thundurus Forma Therian"
 }
 }

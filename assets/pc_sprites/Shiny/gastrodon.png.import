@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mfmeslnmo3kr"
-path="res://.godot/imported/gastrodon.png-6d2b453f5c803b86af15b066a1887bd4.ctex"
+uid="uid://dkstjyafv27ln"
+path="res://.godot/imported/GASTRODON.png-192951cb127296e68f29e439f97dc286.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gastrodon.png"
-dest_files=["res://.godot/imported/gastrodon.png-6d2b453f5c803b86af15b066a1887bd4.ctex"]
+source_file="res://assets/pc_sprites/shiny/GASTRODON.png"
+dest_files=["res://.godot/imported/GASTRODON.png-192951cb127296e68f29e439f97dc286.ctex"]
 
 [params]
 

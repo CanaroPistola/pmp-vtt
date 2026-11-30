@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brqdt6k8t11e8"
-path="res://.godot/imported/dialga.png-6ad90c1b5b7d7ebaac61fa2908183a02.ctex"
+uid="uid://b1b6y70xrjm75"
+path="res://.godot/imported/DIALGA.png-3bc2496c5dc472f88a3c88cc239ef94b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dialga.png"
-dest_files=["res://.godot/imported/dialga.png-6ad90c1b5b7d7ebaac61fa2908183a02.ctex"]
+source_file="res://assets/pc_sprites/shiny/DIALGA.png"
+dest_files=["res://.godot/imported/DIALGA.png-3bc2496c5dc472f88a3c88cc239ef94b.ctex"]
 
 [params]
 

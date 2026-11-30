@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs777u5bedshv"
-path="res://.godot/imported/nymble.png-2982322a1876aec5bba810158ed85ce7.ctex"
+uid="uid://ia4f3c66qcom"
+path="res://.godot/imported/NYMBLE.png-f428563eedf3d82aba0df8a307a80e42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nymble.png"
-dest_files=["res://.godot/imported/nymble.png-2982322a1876aec5bba810158ed85ce7.ctex"]
+source_file="res://assets/pc_sprites/NYMBLE.png"
+dest_files=["res://.godot/imported/NYMBLE.png-f428563eedf3d82aba0df8a307a80e42.ctex"]
 
 [params]
 

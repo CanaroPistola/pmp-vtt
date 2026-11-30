@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqto0b3j0isf7"
-path="res://.godot/imported/ariados.png-c6e999e817716629691fb042fe55f959.ctex"
+uid="uid://e4n4jswo1omr"
+path="res://.godot/imported/ARIADOS.png-3c5d7b0395d77b4815e866eccf95c101.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ariados.png"
-dest_files=["res://.godot/imported/ariados.png-c6e999e817716629691fb042fe55f959.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARIADOS.png"
+dest_files=["res://.godot/imported/ARIADOS.png-3c5d7b0395d77b4815e866eccf95c101.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cor2nxqg55g2j"
-path="res://.godot/imported/espeon.png-bd137a23c09f4cb7450efa0e636612ba.ctex"
+uid="uid://cisvmmuxm0hlo"
+path="res://.godot/imported/ESPEON.png-7182f109e3a44ff1f19293666d322ff7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/espeon.png"
-dest_files=["res://.godot/imported/espeon.png-bd137a23c09f4cb7450efa0e636612ba.ctex"]
+source_file="res://assets/pc_sprites/shiny/ESPEON.png"
+dest_files=["res://.godot/imported/ESPEON.png-7182f109e3a44ff1f19293666d322ff7.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnnwl7q7y5acn"
-path="res://.godot/imported/shieldon.png-dc3d4d52a8f464580869832acb6a6e48.ctex"
+uid="uid://c506ilb384mku"
+path="res://.godot/imported/SHIELDON.png-94f1753d721e50c29d914479aec8a8c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shieldon.png"
-dest_files=["res://.godot/imported/shieldon.png-dc3d4d52a8f464580869832acb6a6e48.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHIELDON.png"
+dest_files=["res://.godot/imported/SHIELDON.png-94f1753d721e50c29d914479aec8a8c2.ctex"]
 
 [params]
 

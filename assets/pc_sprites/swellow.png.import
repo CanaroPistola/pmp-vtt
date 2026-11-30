@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs4ks31k1xvgf"
-path="res://.godot/imported/swellow.png-b183ac262c19df4875fe14723a2c619d.ctex"
+uid="uid://wp2sxr1lhr6n"
+path="res://.godot/imported/SWELLOW.png-c4527229b0627de24949adb0f0c9f8d0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/swellow.png"
-dest_files=["res://.godot/imported/swellow.png-b183ac262c19df4875fe14723a2c619d.ctex"]
+source_file="res://assets/pc_sprites/SWELLOW.png"
+dest_files=["res://.godot/imported/SWELLOW.png-c4527229b0627de24949adb0f0c9f8d0.ctex"]
 
 [params]
 

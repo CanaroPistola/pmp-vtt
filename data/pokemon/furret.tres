@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dbmsity1s5cn3"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dxfn7nk7r6ktv"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pbg7w"]
 
@@ -9,6 +9,8 @@ display_name = "Furret"
 id = "furret"
 types = Array[int]([0])
 sr = "5"
+size_category = "médio"
+size_meters = 1.8
 min_level = 5
 evolution_stage = 2
 armor_class = 14

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ceoyvfdr7q50g"
-path="res://.godot/imported/druddigon.png-ae252c1b8e62783a0f0b95f321cff96b.ctex"
+uid="uid://drvapjymj2yyk"
+path="res://.godot/imported/DRUDDIGON.png-9b0da3bdf5982f534b2faca1be7f94c8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/druddigon.png"
-dest_files=["res://.godot/imported/druddigon.png-ae252c1b8e62783a0f0b95f321cff96b.ctex"]
+source_file="res://assets/pc_sprites/DRUDDIGON.png"
+dest_files=["res://.godot/imported/DRUDDIGON.png-9b0da3bdf5982f534b2faca1be7f94c8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dx8ab7jv6mc0n"
-path="res://.godot/imported/azurill.png-15d97f781b337bed0ae07791bb3b7651.ctex"
+uid="uid://ig6kskvk1gwm"
+path="res://.godot/imported/AZURILL.png-4b6069009d5356856959d10c45ba34c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/azurill.png"
-dest_files=["res://.godot/imported/azurill.png-15d97f781b337bed0ae07791bb3b7651.ctex"]
+source_file="res://assets/pc_sprites/AZURILL.png"
+dest_files=["res://.godot/imported/AZURILL.png-4b6069009d5356856959d10c45ba34c7.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsuiw4a4nrnvo"
-path="res://.godot/imported/froslass.png-dad9719ba116941ba22b1fc6fda380af.ctex"
+uid="uid://h4he2yce47ky"
+path="res://.godot/imported/FROSLASS.png-5183949029b22c3df1d333a2341e9ab7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/froslass.png"
-dest_files=["res://.godot/imported/froslass.png-dad9719ba116941ba22b1fc6fda380af.ctex"]
+source_file="res://assets/pc_sprites/shiny/FROSLASS.png"
+dest_files=["res://.godot/imported/FROSLASS.png-5183949029b22c3df1d333a2341e9ab7.ctex"]
 
 [params]
 

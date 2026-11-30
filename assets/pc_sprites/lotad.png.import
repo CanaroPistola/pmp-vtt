@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjkmqckm8myv6"
-path="res://.godot/imported/lotad.png-4e9496a00f2a0ac7735332c4be86cfe0.ctex"
+uid="uid://dh567mdm0y1sd"
+path="res://.godot/imported/LOTAD.png-dda8f68ae2e1c7a26cc621d748247184.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lotad.png"
-dest_files=["res://.godot/imported/lotad.png-4e9496a00f2a0ac7735332c4be86cfe0.ctex"]
+source_file="res://assets/pc_sprites/LOTAD.png"
+dest_files=["res://.godot/imported/LOTAD.png-dda8f68ae2e1c7a26cc621d748247184.ctex"]
 
 [params]
 

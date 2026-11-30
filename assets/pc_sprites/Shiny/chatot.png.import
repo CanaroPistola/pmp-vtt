@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvwqiq0j1p3tp"
-path="res://.godot/imported/chatot.png-6874ed739ed47d4e3b3f59b84f99ed4f.ctex"
+uid="uid://f3dhdjwr4sh8"
+path="res://.godot/imported/CHATOT.png-5da65d187f119042ac9d13b0958eb1ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chatot.png"
-dest_files=["res://.godot/imported/chatot.png-6874ed739ed47d4e3b3f59b84f99ed4f.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHATOT.png"
+dest_files=["res://.godot/imported/CHATOT.png-5da65d187f119042ac9d13b0958eb1ab.ctex"]
 
 [params]
 

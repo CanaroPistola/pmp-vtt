@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7lsoomytog4q"
-path="res://.godot/imported/keldeo.png-d27317641806a64b1d38d10e291b144a.ctex"
+uid="uid://cbg347asakiw"
+path="res://.godot/imported/KELDEO.png-05f4c9d48d5b0fe9baa44cfcbfd7dd6a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/keldeo.png"
-dest_files=["res://.godot/imported/keldeo.png-d27317641806a64b1d38d10e291b144a.ctex"]
+source_file="res://assets/pc_sprites/shiny/KELDEO.png"
+dest_files=["res://.godot/imported/KELDEO.png-05f4c9d48d5b0fe9baa44cfcbfd7dd6a.ctex"]
 
 [params]
 

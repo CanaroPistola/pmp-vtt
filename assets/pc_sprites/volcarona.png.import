@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dl10tof8lhsye"
-path="res://.godot/imported/volcarona.png-a8dabb0c2e9add117c1d6415ac73cdb6.ctex"
+uid="uid://duo8f4fws7fms"
+path="res://.godot/imported/VOLCARONA.png-43809d533494f9607921dcd8f262085c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/volcarona.png"
-dest_files=["res://.godot/imported/volcarona.png-a8dabb0c2e9add117c1d6415ac73cdb6.ctex"]
+source_file="res://assets/pc_sprites/VOLCARONA.png"
+dest_files=["res://.godot/imported/VOLCARONA.png-43809d533494f9607921dcd8f262085c.ctex"]
 
 [params]
 

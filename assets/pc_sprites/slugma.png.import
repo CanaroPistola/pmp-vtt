@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfigb6s2fjafx"
-path="res://.godot/imported/slugma.png-054404b680182806cf46dae87fa937a2.ctex"
+uid="uid://c8wk4dmwamk4t"
+path="res://.godot/imported/SLUGMA.png-9ea273a3c7677342c8bb5b56bd2a51a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slugma.png"
-dest_files=["res://.godot/imported/slugma.png-054404b680182806cf46dae87fa937a2.ctex"]
+source_file="res://assets/pc_sprites/SLUGMA.png"
+dest_files=["res://.godot/imported/SLUGMA.png-9ea273a3c7677342c8bb5b56bd2a51a2.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4jykenod710l"
-path="res://.godot/imported/snubbull.png-e07662ad8e9d61ad88c01f6ef292bc4a.ctex"
+uid="uid://t4jjj34n1a3t"
+path="res://.godot/imported/SNUBBULL.png-4aa394717f2405d34bfad57655e1f6d8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/snubbull.png"
-dest_files=["res://.godot/imported/snubbull.png-e07662ad8e9d61ad88c01f6ef292bc4a.ctex"]
+source_file="res://assets/pc_sprites/SNUBBULL.png"
+dest_files=["res://.godot/imported/SNUBBULL.png-4aa394717f2405d34bfad57655e1f6d8.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b6gpcxhryr5co"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bf2ow4o7abngr"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_vqfft"]
 
@@ -9,6 +9,8 @@ display_name = "Corsola"
 id = "corsola"
 types = Array[int]([2, 12])
 sr = "3"
+size_category = "miúdo"
+size_meters = 0.6
 evolution_stage = 1
 armor_class = 16
 hit_points = 21
@@ -55,7 +57,8 @@ variant_data = {
 "Corsola": {
 "diff": {},
 "display_name": "Corsola",
-"is_default": true
+"is_default": true,
+"original_species": "Corsola"
 },
 "Corsola de Galar": {
 "diff": {
@@ -81,6 +84,7 @@ variant_data = {
 "types": [13]
 },
 "display_name": "Corsola de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Corsola de Galar"
 }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xx8ln54x32ik"
-path="res://.godot/imported/marowak.png-6fa6cb721924723ecffa67e6edff6178.ctex"
+uid="uid://brvxcmsoxrhpf"
+path="res://.godot/imported/MAROWAK.png-23c3a17ef9ef56a585759c9b4c8dcd33.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/marowak.png"
-dest_files=["res://.godot/imported/marowak.png-6fa6cb721924723ecffa67e6edff6178.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAROWAK.png"
+dest_files=["res://.godot/imported/MAROWAK.png-23c3a17ef9ef56a585759c9b4c8dcd33.ctex"]
 
 [params]
 

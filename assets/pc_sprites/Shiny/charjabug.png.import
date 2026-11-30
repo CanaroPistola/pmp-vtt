@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0gfmac6rmr8w"
-path="res://.godot/imported/charjabug.png-4fe46b7629fc5cfc17fa4b158e59557e.ctex"
+uid="uid://crbk6qfdrax8e"
+path="res://.godot/imported/CHARJABUG.png-1734b9c3af40669126d8f513ec9cab50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/charjabug.png"
-dest_files=["res://.godot/imported/charjabug.png-4fe46b7629fc5cfc17fa4b158e59557e.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHARJABUG.png"
+dest_files=["res://.godot/imported/CHARJABUG.png-1734b9c3af40669126d8f513ec9cab50.ctex"]
 
 [params]
 

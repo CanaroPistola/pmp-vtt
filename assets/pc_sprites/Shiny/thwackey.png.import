@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://weot0gfs83xw"
-path="res://.godot/imported/thwackey.png-a04bc4b6c98b52abdc4e2328c9159024.ctex"
+uid="uid://de64jw5oq6xcn"
+path="res://.godot/imported/THWACKEY.png-c78ad39c44e59295c7ee2b41edcdf62b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/thwackey.png"
-dest_files=["res://.godot/imported/thwackey.png-a04bc4b6c98b52abdc4e2328c9159024.ctex"]
+source_file="res://assets/pc_sprites/shiny/THWACKEY.png"
+dest_files=["res://.godot/imported/THWACKEY.png-c78ad39c44e59295c7ee2b41edcdf62b.ctex"]
 
 [params]
 

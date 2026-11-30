@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://du7bv6pfabvd3"
-path="res://.godot/imported/piplup.png-e18d61832e30362353868c6344cea8bd.ctex"
+uid="uid://bv74hklsfbtcw"
+path="res://.godot/imported/PIPLUP.png-9a06aaa1006acb53aa17f4f56e60c7a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/piplup.png"
-dest_files=["res://.godot/imported/piplup.png-e18d61832e30362353868c6344cea8bd.ctex"]
+source_file="res://assets/pc_sprites/shiny/PIPLUP.png"
+dest_files=["res://.godot/imported/PIPLUP.png-9a06aaa1006acb53aa17f4f56e60c7a0.ctex"]
 
 [params]
 

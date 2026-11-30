@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cg6yvwkv5tpw2"
-path="res://.godot/imported/inteleon.png-e2744db609414c5cd4ae7a132d11d23c.ctex"
+uid="uid://bs7kovcjuflir"
+path="res://.godot/imported/INTELEON.png-b00e09aa863594a8adf2d6c4ceae088a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/inteleon.png"
-dest_files=["res://.godot/imported/inteleon.png-e2744db609414c5cd4ae7a132d11d23c.ctex"]
+source_file="res://assets/pc_sprites/shiny/INTELEON.png"
+dest_files=["res://.godot/imported/INTELEON.png-b00e09aa863594a8adf2d6c4ceae088a.ctex"]
 
 [params]
 

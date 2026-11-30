@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://3pyttf3h163s"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c6kit8q132dj1"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_crjlf"]
 
@@ -9,11 +9,14 @@ display_name = "Cottonee"
 id = "cottonee"
 types = Array[int]([4, 17])
 sr = "1/2"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 13
 hit_points = 17
 movement = {
-0: 1.5
+0: 1.5,
+3: 6.0
 }
 attributes = {
 0: 12,

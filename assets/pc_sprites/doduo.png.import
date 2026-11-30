@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://n441mua4iasm"
-path="res://.godot/imported/doduo.png-28eb790b8a97c8f64f37308f4dd3fea1.ctex"
+uid="uid://cxner7bbpewnd"
+path="res://.godot/imported/DODUO.png-5c399cabb5435a51970bb6822571e854.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/doduo.png"
-dest_files=["res://.godot/imported/doduo.png-28eb790b8a97c8f64f37308f4dd3fea1.ctex"]
+source_file="res://assets/pc_sprites/DODUO.png"
+dest_files=["res://.godot/imported/DODUO.png-5c399cabb5435a51970bb6822571e854.ctex"]
 
 [params]
 

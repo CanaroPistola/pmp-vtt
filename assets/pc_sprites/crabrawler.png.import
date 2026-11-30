@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://i5lfcmykcvdd"
-path="res://.godot/imported/crabrawler.png-725303be9f7b9355e25c881c42ff8920.ctex"
+uid="uid://7vm7bih2483j"
+path="res://.godot/imported/CRABRAWLER.png-e5e87961928fcb78f75c2203950dc416.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/crabrawler.png"
-dest_files=["res://.godot/imported/crabrawler.png-725303be9f7b9355e25c881c42ff8920.ctex"]
+source_file="res://assets/pc_sprites/CRABRAWLER.png"
+dest_files=["res://.godot/imported/CRABRAWLER.png-e5e87961928fcb78f75c2203950dc416.ctex"]
 
 [params]
 

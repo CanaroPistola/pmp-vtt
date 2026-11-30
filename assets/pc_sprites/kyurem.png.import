@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3vu4y6q7ihd"
-path="res://.godot/imported/kyurem.png-e0058de9b25130fa51f516dcd86555d5.ctex"
+uid="uid://bdnl7b43abatt"
+path="res://.godot/imported/KYUREM.png-9af44ec98f3369432452fcb3b18df565.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kyurem.png"
-dest_files=["res://.godot/imported/kyurem.png-e0058de9b25130fa51f516dcd86555d5.ctex"]
+source_file="res://assets/pc_sprites/KYUREM.png"
+dest_files=["res://.godot/imported/KYUREM.png-9af44ec98f3369432452fcb3b18df565.ctex"]
 
 [params]
 

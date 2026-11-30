@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cu083xw6jdsnn"
-path="res://.godot/imported/mareanie.png-1fa107a074fb9c964021e975570f6b39.ctex"
+uid="uid://daoicavv72s73"
+path="res://.godot/imported/MAREANIE.png-0107147f0aba5c7bd503976c0ae75be9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mareanie.png"
-dest_files=["res://.godot/imported/mareanie.png-1fa107a074fb9c964021e975570f6b39.ctex"]
+source_file="res://assets/pc_sprites/MAREANIE.png"
+dest_files=["res://.godot/imported/MAREANIE.png-0107147f0aba5c7bd503976c0ae75be9.ctex"]
 
 [params]
 

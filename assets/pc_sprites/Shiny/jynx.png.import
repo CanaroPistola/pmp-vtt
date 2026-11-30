@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc15lh4w5pdek"
-path="res://.godot/imported/jynx.png-95862bb345fb9fe2899a25d5b066da49.ctex"
+uid="uid://jqvnpqfwn4nd"
+path="res://.godot/imported/JYNX.png-620c826361ee1ba44930d518668af6e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/jynx.png"
-dest_files=["res://.godot/imported/jynx.png-95862bb345fb9fe2899a25d5b066da49.ctex"]
+source_file="res://assets/pc_sprites/shiny/JYNX.png"
+dest_files=["res://.godot/imported/JYNX.png-620c826361ee1ba44930d518668af6e7.ctex"]
 
 [params]
 

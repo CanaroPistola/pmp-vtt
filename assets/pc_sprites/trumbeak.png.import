@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3dev4ycutgeg"
-path="res://.godot/imported/trumbeak.png-492766308f8f9a9d5175f1c0e52f5386.ctex"
+uid="uid://owqomcd55x2c"
+path="res://.godot/imported/TRUMBEAK.png-6b872ee24e2e9a5de0ab92a3a2e43df6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/trumbeak.png"
-dest_files=["res://.godot/imported/trumbeak.png-492766308f8f9a9d5175f1c0e52f5386.ctex"]
+source_file="res://assets/pc_sprites/TRUMBEAK.png"
+dest_files=["res://.godot/imported/TRUMBEAK.png-6b872ee24e2e9a5de0ab92a3a2e43df6.ctex"]
 
 [params]
 

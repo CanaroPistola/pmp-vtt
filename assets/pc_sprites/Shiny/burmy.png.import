@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qfv3uhqfkiji"
-path="res://.godot/imported/burmy.png-fc63dd6b65cb5fbd7f2d91548a98b96e.ctex"
+uid="uid://dshn4khjjl76a"
+path="res://.godot/imported/BURMY.png-aa5177c8c1013b478e449c2c2cf7b48c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/burmy.png"
-dest_files=["res://.godot/imported/burmy.png-fc63dd6b65cb5fbd7f2d91548a98b96e.ctex"]
+source_file="res://assets/pc_sprites/shiny/BURMY.png"
+dest_files=["res://.godot/imported/BURMY.png-aa5177c8c1013b478e449c2c2cf7b48c.ctex"]
 
 [params]
 

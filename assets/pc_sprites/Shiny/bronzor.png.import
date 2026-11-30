@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ca0hr583tdtux"
-path="res://.godot/imported/bronzor.png-6f580ad3e9b8006b0157fb71c22bfbbf.ctex"
+uid="uid://c3wuflvmq4l4v"
+path="res://.godot/imported/BRONZOR.png-bc958346ee6d9c727147d7039d6fdec3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bronzor.png"
-dest_files=["res://.godot/imported/bronzor.png-6f580ad3e9b8006b0157fb71c22bfbbf.ctex"]
+source_file="res://assets/pc_sprites/shiny/BRONZOR.png"
+dest_files=["res://.godot/imported/BRONZOR.png-bc958346ee6d9c727147d7039d6fdec3.ctex"]
 
 [params]
 

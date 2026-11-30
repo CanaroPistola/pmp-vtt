@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw3wqgmobj3va"
-path="res://.godot/imported/dragonair.png-c5dcd69a07a526b7132b9b539a126c47.ctex"
+uid="uid://d02520vag2m4v"
+path="res://.godot/imported/DRAGONAIR.png-7764d180e61a3cc9f9f2c837972a5abb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dragonair.png"
-dest_files=["res://.godot/imported/dragonair.png-c5dcd69a07a526b7132b9b539a126c47.ctex"]
+source_file="res://assets/pc_sprites/DRAGONAIR.png"
+dest_files=["res://.godot/imported/DRAGONAIR.png-7764d180e61a3cc9f9f2c837972a5abb.ctex"]
 
 [params]
 

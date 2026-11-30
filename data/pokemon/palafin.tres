@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cjvdq1aa12ks4"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bychr75naspae"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wsflw"]
 
@@ -9,6 +9,8 @@ display_name = "Palafin"
 id = "palafin"
 types = Array[int]([2])
 sr = "10"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 15
@@ -55,10 +57,13 @@ variant_data = {
 0: 7.5,
 1: 15.0
 },
+"size_category": "médio",
+"size_meters": 1.8,
 "skills": [0, 3, 9, 13, 14]
 },
 "display_name": "Palafin Forma Herói",
-"is_default": false
+"is_default": false,
+"original_species": "Palafin Forma Herói"
 },
 "Palafin Forma Zero": {
 "diff": {
@@ -68,6 +73,7 @@ variant_data = {
 }
 },
 "display_name": "Palafin Forma Zero",
-"is_default": true
+"is_default": true,
+"original_species": "Palafin Forma Zero"
 }
 }

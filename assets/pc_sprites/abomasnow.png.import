@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bji1hljkyqvko"
-path="res://.godot/imported/abomasnow.png-c6388b218369586259fab93062a826e3.ctex"
+uid="uid://tvvw0i5on2vd"
+path="res://.godot/imported/ABOMASNOW.png-1bb5f5d812102e5a47bd9739fb9208a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/abomasnow.png"
-dest_files=["res://.godot/imported/abomasnow.png-c6388b218369586259fab93062a826e3.ctex"]
+source_file="res://assets/pc_sprites/ABOMASNOW.png"
+dest_files=["res://.godot/imported/ABOMASNOW.png-1bb5f5d812102e5a47bd9739fb9208a9.ctex"]
 
 [params]
 

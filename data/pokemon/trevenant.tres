@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://vy2l6qnyydoj"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://gwsg06c5kbca"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_dby8i"]
 
@@ -9,13 +9,16 @@ display_name = "Trevenant"
 id = "trevenant"
 types = Array[int]([13, 4])
 sr = "11"
+size_category = "médio"
+size_meters = 1.5
 min_level = 8
 evolution_stage = 2
 armor_class = 15
 hit_points = 84
 hit_dice = "d12"
 movement = {
-0: 7.5
+0: 7.5,
+3: 9.0
 }
 attributes = {
 0: 14,

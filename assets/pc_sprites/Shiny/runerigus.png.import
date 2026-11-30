@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbod3rmeafwwh"
-path="res://.godot/imported/runerigus.png-bafa28bee1358273661b9c9883a9f1ab.ctex"
+uid="uid://db8pqydvw30dm"
+path="res://.godot/imported/RUNERIGUS.png-ed9f565045bc29e21f59af054dce35ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/runerigus.png"
-dest_files=["res://.godot/imported/runerigus.png-bafa28bee1358273661b9c9883a9f1ab.ctex"]
+source_file="res://assets/pc_sprites/shiny/RUNERIGUS.png"
+dest_files=["res://.godot/imported/RUNERIGUS.png-ed9f565045bc29e21f59af054dce35ab.ctex"]
 
 [params]
 

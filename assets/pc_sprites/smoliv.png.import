@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csto84h70g84r"
-path="res://.godot/imported/smoliv.png-c071288d7b095b1a96f3c85956aee0aa.ctex"
+uid="uid://c6wvy2gereti"
+path="res://.godot/imported/SMOLIV.png-2f47578f501024ad1d51e487988c69e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/smoliv.png"
-dest_files=["res://.godot/imported/smoliv.png-c071288d7b095b1a96f3c85956aee0aa.ctex"]
+source_file="res://assets/pc_sprites/SMOLIV.png"
+dest_files=["res://.godot/imported/SMOLIV.png-2f47578f501024ad1d51e487988c69e0.ctex"]
 
 [params]
 

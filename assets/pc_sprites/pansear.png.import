@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bilrqckhs74xl"
-path="res://.godot/imported/pansear.png-4fdf0d20604d9913d80cd1d526e21f30.ctex"
+uid="uid://dj3qlwq3dusrl"
+path="res://.godot/imported/PANSEAR.png-47032b413f722975182be7044b65028f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pansear.png"
-dest_files=["res://.godot/imported/pansear.png-4fdf0d20604d9913d80cd1d526e21f30.ctex"]
+source_file="res://assets/pc_sprites/PANSEAR.png"
+dest_files=["res://.godot/imported/PANSEAR.png-47032b413f722975182be7044b65028f.ctex"]
 
 [params]
 

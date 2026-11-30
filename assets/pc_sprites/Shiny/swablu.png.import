@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdyawk1gs30um"
-path="res://.godot/imported/swablu.png-a6e4ff6d822af54501de1a3b2d54aeb8.ctex"
+uid="uid://c2mcupnr8b6sj"
+path="res://.godot/imported/SWABLU.png-39c37beea8180e2a395297bbb8135e53.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swablu.png"
-dest_files=["res://.godot/imported/swablu.png-a6e4ff6d822af54501de1a3b2d54aeb8.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWABLU.png"
+dest_files=["res://.godot/imported/SWABLU.png-39c37beea8180e2a395297bbb8135e53.ctex"]
 
 [params]
 

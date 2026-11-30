@@ -7,14 +7,15 @@ extends Window
 ## e _on_add_pressed(). Hooks opcionais: _on_open(), _on_slot_pressed(), _apply_filter(),
 ## _clear_selection() — estenda-os chamando super().
 ##
-## Desempenho: o catálogo é construído UMA vez (na 1ª abertura) e reaproveitado nas
-## seguintes; a janela abre na hora e os slots vão aparecendo em lotes por frame.
-## Em _build_list(), chame `await _pace()` a cada slot criado. Se os dados do catálogo
-## mudarem, chame invalidate() para forçar a reconstrução na próxima abertura.
+## Desempenho: o catálogo é construído UMA vez e reaproveitado. A construção respeita um
+## orçamento de tempo por frame (BUILD_BUDGET_USEC), então nunca congela a tela:
+## em _build_list(), chame `await _pace()` a cada slot criado. Subclasses que devolverem
+## true em _prebuild_on_ready() constroem a lista em segundo plano logo ao entrar na cena,
+## e o 1º clique já encontra tudo pronto. Se os dados mudarem, chame invalidate().
 
 const SLOT_MIN_SIZE := Vector2(100, 110)
 const SELECTED_COLOR := Color(0.75, 0.9, 1.0)  # azul claro = selecionado
-const BUILD_BATCH := 40  # slots criados por frame na 1ª abertura (ver _pace)
+const BUILD_BUDGET_USEC := 8000  # trabalho máximo por frame ao construir (~8 ms)
 
 @onready var list: VBoxContainer = $Panel/Margin/VBox/Scroll/List
 @onready var cancel_button: Button = $Panel/Margin/VBox/Footer/CancelButton
@@ -26,7 +27,7 @@ var _selected_id := ""
 var _entries: Array = []
 var _built := false     # catálogo já construído (reaproveitado entre aberturas)
 var _building := false  # construção em andamento
-var _paced := 0
+var _frame_start := 0
 
 func _search_placeholder() -> String:
 	return ""
@@ -40,6 +41,10 @@ func _on_add_pressed() -> void:
 func _on_open() -> void:
 	pass
 
+## true = constrói a lista em segundo plano assim que a janela entra na cena.
+func _prebuild_on_ready() -> bool:
+	return false
+
 ## Número de colunas do grid principal. Subclasses podem sobrescrever.
 func _grid_columns() -> int:
 	return 5
@@ -49,6 +54,8 @@ func _ready() -> void:
 	cancel_button.pressed.connect(hide)
 	add_button.pressed.connect(_on_add_pressed)
 	_build_search_bar()
+	if _prebuild_on_ready():
+		_ensure_built.call_deferred()
 
 func open() -> void:
 	list.show()
@@ -56,13 +63,20 @@ func open() -> void:
 	_clear_selection()
 	_on_open()
 	popup_centered()
-	if _building:
-		return  # reaberta durante a construção inicial: ela continua sozinha
-	if not _built:
-		_building = true
-		await _build_list()
-		_building = false
-		_built = true
+	if _built:
+		_apply_filter("")
+	else:
+		_ensure_built()  # se já está em andamento, continua sozinha
+
+## Constrói o catálogo se ainda não foi (ou não está sendo) construído.
+func _ensure_built() -> void:
+	if _built or _building:
+		return
+	_building = true
+	_frame_start = Time.get_ticks_usec()
+	await _build_list()
+	_building = false
+	_built = true
 	_apply_filter(_search_edit.text)
 
 ## Descarta o catálogo construído; a próxima abertura o reconstrói.
@@ -75,12 +89,12 @@ func invalidate() -> void:
 	_entries.clear()
 	_built = false
 
-## Devolve o controle ao motor a cada BUILD_BATCH chamadas (use `await _pace()`),
-## para a janela continuar responsiva enquanto os slots são criados.
+## Devolve o controle ao motor quando o frame já gastou BUILD_BUDGET_USEC construindo
+## (use `await _pace()` a cada slot), para a janela e o jogo continuarem responsivos.
 func _pace() -> void:
-	_paced += 1
-	if _paced % BUILD_BATCH == 0:
+	if Time.get_ticks_usec() - _frame_start >= BUILD_BUDGET_USEC:
 		await get_tree().process_frame
+		_frame_start = Time.get_ticks_usec()
 
 # ---------- Construção ----------
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7uinn5tpbipw"
-path="res://.godot/imported/cubone.png-000c6f2fb6f93ddb307fb3c7a0f51743.ctex"
+uid="uid://b8fydqv5ppsh6"
+path="res://.godot/imported/CUBONE.png-ad0c0adefa21d50c7dd93754e0a0f728.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cubone.png"
-dest_files=["res://.godot/imported/cubone.png-000c6f2fb6f93ddb307fb3c7a0f51743.ctex"]
+source_file="res://assets/pc_sprites/shiny/CUBONE.png"
+dest_files=["res://.godot/imported/CUBONE.png-ad0c0adefa21d50c7dd93754e0a0f728.ctex"]
 
 [params]
 

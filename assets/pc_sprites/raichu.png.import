@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o7s4kmbfrw7g"
-path="res://.godot/imported/raichu.png-8bfe1c6f7454fbac91dd000a3cc9e662.ctex"
+uid="uid://bhibp60u8niy3"
+path="res://.godot/imported/RAICHU.png-efe2a27848934576aa45cd8ddf3dfb81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/raichu.png"
-dest_files=["res://.godot/imported/raichu.png-8bfe1c6f7454fbac91dd000a3cc9e662.ctex"]
+source_file="res://assets/pc_sprites/RAICHU.png"
+dest_files=["res://.godot/imported/RAICHU.png-efe2a27848934576aa45cd8ddf3dfb81.ctex"]
 
 [params]
 

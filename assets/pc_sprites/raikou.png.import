@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://baubmp2p87p43"
-path="res://.godot/imported/raikou.png-18fa87d9a8865048ead320ea25bb8f9e.ctex"
+uid="uid://dtbl5c11jk1d8"
+path="res://.godot/imported/RAIKOU.png-d7eb6b706e62a3246dc3fa6667691f9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/raikou.png"
-dest_files=["res://.godot/imported/raikou.png-18fa87d9a8865048ead320ea25bb8f9e.ctex"]
+source_file="res://assets/pc_sprites/RAIKOU.png"
+dest_files=["res://.godot/imported/RAIKOU.png-d7eb6b706e62a3246dc3fa6667691f9c.ctex"]
 
 [params]
 

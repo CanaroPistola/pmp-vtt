@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7ojox8ckck8u"
-path="res://.godot/imported/rhyperior.png-6d40c59c4f06d22bf52195d223937cce.ctex"
+uid="uid://ceiedijgddpvb"
+path="res://.godot/imported/RHYPERIOR.png-7143e1f597eff76f0eee07ab086bc20c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rhyperior.png"
-dest_files=["res://.godot/imported/rhyperior.png-6d40c59c4f06d22bf52195d223937cce.ctex"]
+source_file="res://assets/pc_sprites/shiny/RHYPERIOR.png"
+dest_files=["res://.godot/imported/RHYPERIOR.png-7143e1f597eff76f0eee07ab086bc20c.ctex"]
 
 [params]
 

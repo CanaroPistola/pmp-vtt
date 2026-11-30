@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgsbvtkbh26cn"
-path="res://.godot/imported/vulpix.png-ca82ccbf1f7fa7cbc0879f0694583e45.ctex"
+uid="uid://dar2q21gfi8hy"
+path="res://.godot/imported/VULPIX.png-47ae0f0e9a4f79982ed69da09ed74561.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vulpix.png"
-dest_files=["res://.godot/imported/vulpix.png-ca82ccbf1f7fa7cbc0879f0694583e45.ctex"]
+source_file="res://assets/pc_sprites/shiny/VULPIX.png"
+dest_files=["res://.godot/imported/VULPIX.png-47ae0f0e9a4f79982ed69da09ed74561.ctex"]
 
 [params]
 

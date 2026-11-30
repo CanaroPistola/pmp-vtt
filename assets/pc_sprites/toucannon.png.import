@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qeuslalrb00t"
-path="res://.godot/imported/toucannon.png-e90ae0582d727a2d9f9e8c9a5885d96c.ctex"
+uid="uid://bc55py5q5ho0r"
+path="res://.godot/imported/TOUCANNON.png-79c1acd184d2e4901efe2d4fda762731.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/toucannon.png"
-dest_files=["res://.godot/imported/toucannon.png-e90ae0582d727a2d9f9e8c9a5885d96c.ctex"]
+source_file="res://assets/pc_sprites/TOUCANNON.png"
+dest_files=["res://.godot/imported/TOUCANNON.png-79c1acd184d2e4901efe2d4fda762731.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2iaemn7lihq7"
-path="res://.godot/imported/squawkabilly.png-17123e86d8b746964c271306397714f9.ctex"
+uid="uid://bgciy81vjbv06"
+path="res://.godot/imported/SQUAWKABILLY.png-a445a7629a8f158c580474f7ca694bde.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/squawkabilly.png"
-dest_files=["res://.godot/imported/squawkabilly.png-17123e86d8b746964c271306397714f9.ctex"]
+source_file="res://assets/pc_sprites/SQUAWKABILLY.png"
+dest_files=["res://.godot/imported/SQUAWKABILLY.png-a445a7629a8f158c580474f7ca694bde.ctex"]
 
 [params]
 

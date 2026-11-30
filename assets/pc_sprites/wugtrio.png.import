@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buid7q6ftfnve"
-path="res://.godot/imported/wugtrio.png-90ae7790d08bd4832fac8835a0ced1e5.ctex"
+uid="uid://b7k6plqyho5bu"
+path="res://.godot/imported/WUGTRIO.png-6e5599cc289e674923d85aaf45ca7c0e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wugtrio.png"
-dest_files=["res://.godot/imported/wugtrio.png-90ae7790d08bd4832fac8835a0ced1e5.ctex"]
+source_file="res://assets/pc_sprites/WUGTRIO.png"
+dest_files=["res://.godot/imported/WUGTRIO.png-6e5599cc289e674923d85aaf45ca7c0e.ctex"]
 
 [params]
 

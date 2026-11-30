@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxpvl3tl0khja"
-path="res://.godot/imported/quilava.png-f72d2ac7cc7f1a534e6250c42c0de526.ctex"
+uid="uid://d3tfwowprtjlx"
+path="res://.godot/imported/QUILAVA.png-1eb732bff6fe3d7c07597f0ed2ed7354.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/quilava.png"
-dest_files=["res://.godot/imported/quilava.png-f72d2ac7cc7f1a534e6250c42c0de526.ctex"]
+source_file="res://assets/pc_sprites/QUILAVA.png"
+dest_files=["res://.godot/imported/QUILAVA.png-1eb732bff6fe3d7c07597f0ed2ed7354.ctex"]
 
 [params]
 

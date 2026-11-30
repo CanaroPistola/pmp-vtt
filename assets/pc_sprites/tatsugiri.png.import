@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bss1qskhsbk56"
-path="res://.godot/imported/tatsugiri.png-324a6a5080c5d8651d15cf142ef35874.ctex"
+uid="uid://drandnld28s7l"
+path="res://.godot/imported/TATSUGIRI.png-033b9cd7005a2d806c8dec465aec4361.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tatsugiri.png"
-dest_files=["res://.godot/imported/tatsugiri.png-324a6a5080c5d8651d15cf142ef35874.ctex"]
+source_file="res://assets/pc_sprites/TATSUGIRI.png"
+dest_files=["res://.godot/imported/TATSUGIRI.png-033b9cd7005a2d806c8dec465aec4361.ctex"]
 
 [params]
 

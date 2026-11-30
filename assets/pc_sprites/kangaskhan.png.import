@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7hcehk0m55pk"
-path="res://.godot/imported/kangaskhan.png-1f74e10ee84789e7d67d41c2191b3a3e.ctex"
+uid="uid://cbbb46ndii0pi"
+path="res://.godot/imported/KANGASKHAN.png-93f07f4985021628dbaac16a9eea27b1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kangaskhan.png"
-dest_files=["res://.godot/imported/kangaskhan.png-1f74e10ee84789e7d67d41c2191b3a3e.ctex"]
+source_file="res://assets/pc_sprites/KANGASKHAN.png"
+dest_files=["res://.godot/imported/KANGASKHAN.png-93f07f4985021628dbaac16a9eea27b1.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dindcnywxuxuq"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dyp81iuicsne0"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_81ovy"]
 
@@ -9,6 +9,8 @@ display_name = "Silvally"
 id = "silvally"
 types = Array[int]([0])
 sr = "14"
+size_category = "médio"
+size_meters = 2.3
 min_level = 15
 evolution_stage = 2
 armor_class = 17
@@ -77,7 +79,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Aço)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Aço)"
 },
 "Dragão": {
 "diff": {
@@ -101,7 +104,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Dragão)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Dragão)"
 },
 "Elétrico": {
 "diff": {
@@ -125,7 +129,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Elétrico)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Elétrico)"
 },
 "Fada": {
 "diff": {
@@ -149,7 +154,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Fada)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Fada)"
 },
 "Fantasma": {
 "diff": {
@@ -173,7 +179,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Fantasma)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Fantasma)"
 },
 "Fogo": {
 "diff": {
@@ -197,7 +204,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Fogo)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Fogo)"
 },
 "Gelo": {
 "diff": {
@@ -221,7 +229,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Gelo)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Gelo)"
 },
 "Grama": {
 "diff": {
@@ -245,7 +254,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Grama)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Grama)"
 },
 "Inseto": {
 "diff": {
@@ -269,7 +279,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Inseto)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Inseto)"
 },
 "Lutador": {
 "diff": {
@@ -293,12 +304,14 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Lutador)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Lutador)"
 },
 "Normal": {
 "diff": {},
 "display_name": "Silvally (Normal)",
-"is_default": true
+"is_default": true,
+"original_species": "Silvally (Normal)"
 },
 "Pedra": {
 "diff": {
@@ -322,7 +335,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Pedra)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Pedra)"
 },
 "Psíquico": {
 "diff": {
@@ -346,7 +360,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Psíquico)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Psíquico)"
 },
 "Sombrio": {
 "diff": {
@@ -370,7 +385,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Sombrio)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Sombrio)"
 },
 "Terra": {
 "diff": {
@@ -394,7 +410,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Terra)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Terra)"
 },
 "Venenoso": {
 "diff": {
@@ -418,7 +435,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Venenoso)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Venenoso)"
 },
 "Voador": {
 "diff": {
@@ -442,7 +460,8 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Voador)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Voador)"
 },
 "Água": {
 "diff": {
@@ -466,6 +485,10 @@ variant_data = {
 }
 },
 "display_name": "Silvally (Água)",
-"is_default": false
+"is_default": false,
+"original_species": "Silvally (Água)"
 }
 }
+variant_create_mode = "default"
+variant_permanent = false
+variant_sprite_suffix = "Silvally"

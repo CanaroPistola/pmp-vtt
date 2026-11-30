@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs8seklwk1lt6"
-path="res://.godot/imported/eternatus.png-48278ba2c2c93ae5a8dc96e786c46697.ctex"
+uid="uid://jqx8rl785li6"
+path="res://.godot/imported/ETERNATUS.png-4df27aaef59b1aa1d9b337a69ab8e9b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/eternatus.png"
-dest_files=["res://.godot/imported/eternatus.png-48278ba2c2c93ae5a8dc96e786c46697.ctex"]
+source_file="res://assets/pc_sprites/ETERNATUS.png"
+dest_files=["res://.godot/imported/ETERNATUS.png-4df27aaef59b1aa1d9b337a69ab8e9b0.ctex"]
 
 [params]
 

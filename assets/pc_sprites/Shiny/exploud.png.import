@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cykbwpqd7wi1a"
-path="res://.godot/imported/exploud.png-971c6d3ff3a6de859f28026b1dca637c.ctex"
+uid="uid://dqku5ipmnlqip"
+path="res://.godot/imported/EXPLOUD.png-f627dac2d5562bbdacde75410d596548.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/exploud.png"
-dest_files=["res://.godot/imported/exploud.png-971c6d3ff3a6de859f28026b1dca637c.ctex"]
+source_file="res://assets/pc_sprites/shiny/EXPLOUD.png"
+dest_files=["res://.godot/imported/EXPLOUD.png-f627dac2d5562bbdacde75410d596548.ctex"]
 
 [params]
 

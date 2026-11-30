@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8actx7hheo1y"
-path="res://.godot/imported/alcremie.png-85d38c8c2b3c8a9903a31637440f23f7.ctex"
+uid="uid://q03tfrntw022"
+path="res://.godot/imported/ALCREMIE.png-80e746ff8a64ea8e2495d8e2b16215be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/alcremie.png"
-dest_files=["res://.godot/imported/alcremie.png-85d38c8c2b3c8a9903a31637440f23f7.ctex"]
+source_file="res://assets/pc_sprites/ALCREMIE.png"
+dest_files=["res://.godot/imported/ALCREMIE.png-80e746ff8a64ea8e2495d8e2b16215be.ctex"]
 
 [params]
 

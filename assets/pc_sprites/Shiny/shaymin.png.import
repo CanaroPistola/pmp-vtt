@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqvywgr8yhde7"
-path="res://.godot/imported/shaymin.png-b02f1f45da9a95f61c50b3320a27d510.ctex"
+uid="uid://dem4std5uhaek"
+path="res://.godot/imported/SHAYMIN.png-5795cfc3467bc707d2c7e75e09aee995.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shaymin.png"
-dest_files=["res://.godot/imported/shaymin.png-b02f1f45da9a95f61c50b3320a27d510.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHAYMIN.png"
+dest_files=["res://.godot/imported/SHAYMIN.png-5795cfc3467bc707d2c7e75e09aee995.ctex"]
 
 [params]
 

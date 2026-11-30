@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7yvdj1f5nao7"
-path="res://.godot/imported/luxio.png-68de803a74862ab43f14f520a389d095.ctex"
+uid="uid://b0atw3wgidhpu"
+path="res://.godot/imported/LUXIO.png-f58a0cf564cf05cb54055c26974a5864.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/luxio.png"
-dest_files=["res://.godot/imported/luxio.png-68de803a74862ab43f14f520a389d095.ctex"]
+source_file="res://assets/pc_sprites/LUXIO.png"
+dest_files=["res://.godot/imported/LUXIO.png-f58a0cf564cf05cb54055c26974a5864.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ljn872or6fqx"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://8jmd4ptk60ig"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_00ed3"]
 
@@ -9,11 +9,16 @@ display_name = "Cosmoem"
 id = "cosmoem"
 types = Array[int]([10])
 sr = "13"
+size_category = "miúdo"
+size_meters = 0.1
 min_level = 8
 evolution_stage = 2
 armor_class = 18
 hit_points = 236
 hit_dice = "d12"
+movement = {
+3: 12.0
+}
 attributes = {
 0: 12,
 1: 14,

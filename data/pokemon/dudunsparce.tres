@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dr1ssvs0nndp8"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://df5d8kdqmq5uy"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wxool"]
 
@@ -9,13 +9,17 @@ display_name = "Dudunsparce"
 id = "dudunsparce"
 types = Array[int]([0])
 sr = "11"
+size_category = "grande"
+size_meters = 3.6
 min_level = 8
 evolution_stage = 2
 armor_class = 15
 hit_points = 88
 hit_dice = "d12"
 movement = {
-0: 9.0
+0: 9.0,
+3: 3.0,
+4: 6.0
 }
 attributes = {
 0: 17,
@@ -51,11 +55,16 @@ variant_data = {
 "Dudunsparce Forma de Dois Segmentos": {
 "diff": {},
 "display_name": "Dudunsparce Forma de Dois Segmentos",
-"is_default": true
+"is_default": true,
+"original_species": "Dudunsparce Forma de Dois Segmentos"
 },
 "Dudunsparce Forma de Três Segmentos": {
-"diff": {},
+"diff": {
+"size_category": "grande",
+"size_meters": 4.5
+},
 "display_name": "Dudunsparce Forma de Três Segmentos",
-"is_default": false
+"is_default": false,
+"original_species": "Dudunsparce Forma de Três Segmentos"
 }
 }

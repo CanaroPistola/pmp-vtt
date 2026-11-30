@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6g85qr2ody6l"
-path="res://.godot/imported/corviknight.png-1cf824f8501be107dd321ab74566bcc0.ctex"
+uid="uid://c1ca7h3n585sq"
+path="res://.godot/imported/CORVIKNIGHT.png-cc9dd16eb73b796293795eb9c777eb8b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/corviknight.png"
-dest_files=["res://.godot/imported/corviknight.png-1cf824f8501be107dd321ab74566bcc0.ctex"]
+source_file="res://assets/pc_sprites/CORVIKNIGHT.png"
+dest_files=["res://.godot/imported/CORVIKNIGHT.png-cc9dd16eb73b796293795eb9c777eb8b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bei4eb55i0px4"
-path="res://.godot/imported/virizion.png-6809f6b32f0593193fd074b1fbdc7d44.ctex"
+uid="uid://c4c030diffg42"
+path="res://.godot/imported/VIRIZION.png-3f93cac489bdf38490f0190b090398d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/virizion.png"
-dest_files=["res://.godot/imported/virizion.png-6809f6b32f0593193fd074b1fbdc7d44.ctex"]
+source_file="res://assets/pc_sprites/VIRIZION.png"
+dest_files=["res://.godot/imported/VIRIZION.png-3f93cac489bdf38490f0190b090398d3.ctex"]
 
 [params]
 

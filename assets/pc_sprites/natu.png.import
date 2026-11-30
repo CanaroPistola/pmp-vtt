@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br1g3iqog0omn"
-path="res://.godot/imported/natu.png-b07d632a33e02d302c73542073da3324.ctex"
+uid="uid://ccpbtdmx72rio"
+path="res://.godot/imported/NATU.png-17f48b2c0def7565128c8e4b9c00e54f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/natu.png"
-dest_files=["res://.godot/imported/natu.png-b07d632a33e02d302c73542073da3324.ctex"]
+source_file="res://assets/pc_sprites/NATU.png"
+dest_files=["res://.godot/imported/NATU.png-17f48b2c0def7565128c8e4b9c00e54f.ctex"]
 
 [params]
 

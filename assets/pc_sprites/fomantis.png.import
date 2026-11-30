@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mrajbpo4nn75"
-path="res://.godot/imported/fomantis.png-c3e61fae2585dcc797e1c7554b484840.ctex"
+uid="uid://ci44m54y2cxwh"
+path="res://.godot/imported/FOMANTIS.png-5be571dfd51368d61eb266c4d93fc4cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/fomantis.png"
-dest_files=["res://.godot/imported/fomantis.png-c3e61fae2585dcc797e1c7554b484840.ctex"]
+source_file="res://assets/pc_sprites/FOMANTIS.png"
+dest_files=["res://.godot/imported/FOMANTIS.png-5be571dfd51368d61eb266c4d93fc4cc.ctex"]
 
 [params]
 

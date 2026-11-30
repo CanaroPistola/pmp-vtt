@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx80qa400rxbu"
-path="res://.godot/imported/oinkologne.png-37c72758821cd9a2b64f19ebb410708a.ctex"
+uid="uid://20ujdl7k461s"
+path="res://.godot/imported/OINKOLOGNE.png-fd2a08299d1b10e9df8d968fd9e5a9b4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/oinkologne.png"
-dest_files=["res://.godot/imported/oinkologne.png-37c72758821cd9a2b64f19ebb410708a.ctex"]
+source_file="res://assets/pc_sprites/OINKOLOGNE.png"
+dest_files=["res://.godot/imported/OINKOLOGNE.png-fd2a08299d1b10e9df8d968fd9e5a9b4.ctex"]
 
 [params]
 

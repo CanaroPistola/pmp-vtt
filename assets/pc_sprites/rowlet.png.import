@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0wcmocqcefdu"
-path="res://.godot/imported/rowlet.png-c8d99523a232e62f9ad498876b141983.ctex"
+uid="uid://cp6n4lerq6pwp"
+path="res://.godot/imported/ROWLET.png-83a50c16f2fc02e871cdf701717c4b58.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rowlet.png"
-dest_files=["res://.godot/imported/rowlet.png-c8d99523a232e62f9ad498876b141983.ctex"]
+source_file="res://assets/pc_sprites/ROWLET.png"
+dest_files=["res://.godot/imported/ROWLET.png-83a50c16f2fc02e871cdf701717c4b58.ctex"]
 
 [params]
 

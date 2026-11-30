@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbeud72rse2wp"
-path="res://.godot/imported/conkeldurr.png-3bff600553f8faf907cd1fed5dc04147.ctex"
+uid="uid://31yi3ciavg1m"
+path="res://.godot/imported/CONKELDURR.png-4898f9fe72fad9b156badc22d089aed0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/conkeldurr.png"
-dest_files=["res://.godot/imported/conkeldurr.png-3bff600553f8faf907cd1fed5dc04147.ctex"]
+source_file="res://assets/pc_sprites/CONKELDURR.png"
+dest_files=["res://.godot/imported/CONKELDURR.png-4898f9fe72fad9b156badc22d089aed0.ctex"]
 
 [params]
 

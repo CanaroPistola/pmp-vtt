@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chdeb6gqv6flo"
-path="res://.godot/imported/hoopa.png-8981b856551170a398f91dfe4426894d.ctex"
+uid="uid://begc8rowkyw7t"
+path="res://.godot/imported/HOOPA.png-9e16f3014513e1afa8c47bd3808154af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hoopa.png"
-dest_files=["res://.godot/imported/hoopa.png-8981b856551170a398f91dfe4426894d.ctex"]
+source_file="res://assets/pc_sprites/shiny/HOOPA.png"
+dest_files=["res://.godot/imported/HOOPA.png-9e16f3014513e1afa8c47bd3808154af.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpg7ralt7pe0w"
-path="res://.godot/imported/luvdisc.png-c83c3c9c8c2c074b46ecc2ccb5f0438c.ctex"
+uid="uid://bs4ch2nmnt3hr"
+path="res://.godot/imported/LUVDISC.png-cfca858eb47377954dacede1ec39f1c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/luvdisc.png"
-dest_files=["res://.godot/imported/luvdisc.png-c83c3c9c8c2c074b46ecc2ccb5f0438c.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUVDISC.png"
+dest_files=["res://.godot/imported/LUVDISC.png-cfca858eb47377954dacede1ec39f1c0.ctex"]
 
 [params]
 

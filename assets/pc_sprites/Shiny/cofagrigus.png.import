@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ch5yyecbpybxc"
-path="res://.godot/imported/cofagrigus.png-a078d4ed6d9c379272f616f28da0abc2.ctex"
+uid="uid://b6thv0o04j7cs"
+path="res://.godot/imported/COFAGRIGUS.png-0dcf160fcdc489f23e7989d0b2fabe92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cofagrigus.png"
-dest_files=["res://.godot/imported/cofagrigus.png-a078d4ed6d9c379272f616f28da0abc2.ctex"]
+source_file="res://assets/pc_sprites/shiny/COFAGRIGUS.png"
+dest_files=["res://.godot/imported/COFAGRIGUS.png-0dcf160fcdc489f23e7989d0b2fabe92.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdbkkmhhpclxh"
-path="res://.godot/imported/greavard.png-f10fe6c7a18a0791a363a252cdc9f746.ctex"
+uid="uid://j6ag4lk5hlq6"
+path="res://.godot/imported/GREAVARD.png-a96f6f2d1ed890f5d9296337b45efa90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/greavard.png"
-dest_files=["res://.godot/imported/greavard.png-f10fe6c7a18a0791a363a252cdc9f746.ctex"]
+source_file="res://assets/pc_sprites/GREAVARD.png"
+dest_files=["res://.godot/imported/GREAVARD.png-a96f6f2d1ed890f5d9296337b45efa90.ctex"]
 
 [params]
 

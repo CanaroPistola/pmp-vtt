@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drulmoeju5bf0"
-path="res://.godot/imported/milotic.png-60bae3f05c7f1cd5fa85716713e39cb8.ctex"
+uid="uid://dme5aj46y6itb"
+path="res://.godot/imported/MILOTIC.png-5472eba932870e12bf4c941922f73bd7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/milotic.png"
-dest_files=["res://.godot/imported/milotic.png-60bae3f05c7f1cd5fa85716713e39cb8.ctex"]
+source_file="res://assets/pc_sprites/MILOTIC.png"
+dest_files=["res://.godot/imported/MILOTIC.png-5472eba932870e12bf4c941922f73bd7.ctex"]
 
 [params]
 

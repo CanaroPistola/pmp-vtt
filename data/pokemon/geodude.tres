@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cjedfslvcjei2"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dgafvss0or4n6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_r61u0"]
 
@@ -9,6 +9,8 @@ display_name = "Geodude"
 id = "geodude"
 types = Array[int]([12, 8])
 sr = "1/2"
+size_category = "miúdo"
+size_meters = 0.4
 evolution_stage = 1
 armor_class = 13
 hit_points = 18
@@ -50,7 +52,8 @@ variant_data = {
 "Geodude": {
 "diff": {},
 "display_name": "Geodude",
-"is_default": true
+"is_default": true,
+"original_species": "Geodude"
 },
 "Geodude de Alola": {
 "diff": {
@@ -74,6 +77,7 @@ variant_data = {
 "types": [12, 3]
 },
 "display_name": "Geodude de Alola",
-"is_default": false
+"is_default": false,
+"original_species": "Geodude de Alola"
 }
 }

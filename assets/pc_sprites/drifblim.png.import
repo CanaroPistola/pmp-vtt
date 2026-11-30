@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cori1syeiuvhs"
-path="res://.godot/imported/drifblim.png-d9c7221a5144058c0ef59faa224e9d11.ctex"
+uid="uid://dgsfnjph25c2d"
+path="res://.godot/imported/DRIFBLIM.png-5abd0ebd506a91682fa77d386eff41e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drifblim.png"
-dest_files=["res://.godot/imported/drifblim.png-d9c7221a5144058c0ef59faa224e9d11.ctex"]
+source_file="res://assets/pc_sprites/DRIFBLIM.png"
+dest_files=["res://.godot/imported/DRIFBLIM.png-5abd0ebd506a91682fa77d386eff41e7.ctex"]
 
 [params]
 

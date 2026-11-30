@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmf05emqts4qc"
-path="res://.godot/imported/porygon.png-c6556e3b3323ee9347031a2bdcea9ad7.ctex"
+uid="uid://cbjj8sh46yxpb"
+path="res://.godot/imported/PORYGON.png-ce372e024360ca1ec32be54703cf8c69.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/porygon.png"
-dest_files=["res://.godot/imported/porygon.png-c6556e3b3323ee9347031a2bdcea9ad7.ctex"]
+source_file="res://assets/pc_sprites/shiny/PORYGON.png"
+dest_files=["res://.godot/imported/PORYGON.png-ce372e024360ca1ec32be54703cf8c69.ctex"]
 
 [params]
 

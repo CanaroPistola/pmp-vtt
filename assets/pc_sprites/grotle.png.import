@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0aapkcebtcwr"
-path="res://.godot/imported/grotle.png-cb0b3ce202c6a94145130290d6e659e8.ctex"
+uid="uid://drlmscrr06buj"
+path="res://.godot/imported/GROTLE.png-030b658452053d2ad9f31fd08e4a773a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grotle.png"
-dest_files=["res://.godot/imported/grotle.png-cb0b3ce202c6a94145130290d6e659e8.ctex"]
+source_file="res://assets/pc_sprites/GROTLE.png"
+dest_files=["res://.godot/imported/GROTLE.png-030b658452053d2ad9f31fd08e4a773a.ctex"]
 
 [params]
 

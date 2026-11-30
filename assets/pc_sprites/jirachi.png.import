@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gboa2ukn3lhs"
-path="res://.godot/imported/jirachi.png-7130e8d7d6dd1896c32096df03a8e1ff.ctex"
+uid="uid://dxuwaxk1br4kc"
+path="res://.godot/imported/JIRACHI.png-1a8b125a62a0ff24152655e6f313a970.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/jirachi.png"
-dest_files=["res://.godot/imported/jirachi.png-7130e8d7d6dd1896c32096df03a8e1ff.ctex"]
+source_file="res://assets/pc_sprites/JIRACHI.png"
+dest_files=["res://.godot/imported/JIRACHI.png-1a8b125a62a0ff24152655e6f313a970.ctex"]
 
 [params]
 

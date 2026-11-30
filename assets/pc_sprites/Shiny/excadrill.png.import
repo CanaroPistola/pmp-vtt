@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cycqdydg1djeo"
-path="res://.godot/imported/excadrill.png-ee7582d44c55a024d5930e4f91b4e1a7.ctex"
+uid="uid://0k8y6pxccdf3"
+path="res://.godot/imported/EXCADRILL.png-0142bb4bafc692d45b23d256344d4afa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/excadrill.png"
-dest_files=["res://.godot/imported/excadrill.png-ee7582d44c55a024d5930e4f91b4e1a7.ctex"]
+source_file="res://assets/pc_sprites/shiny/EXCADRILL.png"
+dest_files=["res://.godot/imported/EXCADRILL.png-0142bb4bafc692d45b23d256344d4afa.ctex"]
 
 [params]
 

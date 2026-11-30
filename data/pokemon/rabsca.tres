@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b7xehfjqrtsys"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cjn3cfnm5jbiq"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_xg1y3"]
 
@@ -9,11 +9,16 @@ display_name = "Rabsca"
 id = "rabsca"
 types = Array[int]([11, 10])
 sr = "7"
+size_category = "miúdo"
+size_meters = 0.3
 min_level = 5
 evolution_stage = 2
 armor_class = 16
 hit_points = 50
 hit_dice = "d10"
+movement = {
+3: 9.0
+}
 attributes = {
 0: 17,
 1: 12,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5qx3cxwtje3o"
-path="res://.godot/imported/chimecho.png-f9688e0ac7f85ecefa1736bd82a9a0ba.ctex"
+uid="uid://b5asc1cea48pp"
+path="res://.godot/imported/CHIMECHO.png-41b80a02925178ca423e0e8b404cd0c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chimecho.png"
-dest_files=["res://.godot/imported/chimecho.png-f9688e0ac7f85ecefa1736bd82a9a0ba.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHIMECHO.png"
+dest_files=["res://.godot/imported/CHIMECHO.png-41b80a02925178ca423e0e8b404cd0c2.ctex"]
 
 [params]
 

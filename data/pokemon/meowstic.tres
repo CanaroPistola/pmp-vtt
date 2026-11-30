@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cu1qgxv7n1in"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ck4h5alabxi43"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_hmdac"]
 
@@ -9,6 +9,8 @@ display_name = "Meowstic"
 id = "meowstic"
 types = Array[int]([10])
 sr = "9"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 5
 evolution_stage = 2
 armor_class = 15
@@ -16,7 +18,8 @@ hit_points = 58
 hit_dice = "d10"
 movement = {
 0: 9.0,
-2: 6.0
+2: 6.0,
+3: 7.5
 }
 attributes = {
 0: 12,
@@ -77,11 +80,13 @@ variant_data = {
 }
 },
 "display_name": "Meowstic Fêmea",
-"is_default": false
+"is_default": false,
+"original_species": "Meowstic Fêmea"
 },
 "Meowstic Macho": {
 "diff": {},
 "display_name": "Meowstic Macho",
-"is_default": true
+"is_default": true,
+"original_species": "Meowstic Macho"
 }
 }

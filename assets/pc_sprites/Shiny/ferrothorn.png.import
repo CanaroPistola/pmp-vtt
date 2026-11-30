@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4g1q7av5avqo"
-path="res://.godot/imported/ferrothorn.png-f917d07514ff545e7e336fa3eda3bf04.ctex"
+uid="uid://bnim16l78qn5i"
+path="res://.godot/imported/FERROTHORN.png-ab0dab0cbee9a821a8ba9bee1a7fcc37.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ferrothorn.png"
-dest_files=["res://.godot/imported/ferrothorn.png-f917d07514ff545e7e336fa3eda3bf04.ctex"]
+source_file="res://assets/pc_sprites/shiny/FERROTHORN.png"
+dest_files=["res://.godot/imported/FERROTHORN.png-ab0dab0cbee9a821a8ba9bee1a7fcc37.ctex"]
 
 [params]
 

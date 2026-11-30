@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byx0x7ujk678x"
-path="res://.godot/imported/dewpider.png-6de926af4b2e32447085d04d7e8ff30e.ctex"
+uid="uid://cgrjm2q6a6eh3"
+path="res://.godot/imported/DEWPIDER.png-e2722119524c1772fd1ec58c869fe6ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dewpider.png"
-dest_files=["res://.godot/imported/dewpider.png-6de926af4b2e32447085d04d7e8ff30e.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEWPIDER.png"
+dest_files=["res://.godot/imported/DEWPIDER.png-e2722119524c1772fd1ec58c869fe6ee.ctex"]
 
 [params]
 

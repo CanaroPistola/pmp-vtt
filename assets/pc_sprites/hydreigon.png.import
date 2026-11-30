@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7h76eypks1td"
-path="res://.godot/imported/hydreigon.png-ded4edfe4441f3c8a93ba9b7807ff557.ctex"
+uid="uid://bptm851cgirgr"
+path="res://.godot/imported/HYDREIGON.png-5b9b6ebb8dc7541e50cd9e60c273e177.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hydreigon.png"
-dest_files=["res://.godot/imported/hydreigon.png-ded4edfe4441f3c8a93ba9b7807ff557.ctex"]
+source_file="res://assets/pc_sprites/HYDREIGON.png"
+dest_files=["res://.godot/imported/HYDREIGON.png-5b9b6ebb8dc7541e50cd9e60c273e177.ctex"]
 
 [params]
 

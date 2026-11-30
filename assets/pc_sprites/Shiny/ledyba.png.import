@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c64bchposp581"
-path="res://.godot/imported/ledyba.png-813170b2dce2ba2753e5fec3b6b081be.ctex"
+uid="uid://chhmvwvwijdhd"
+path="res://.godot/imported/LEDYBA.png-831f7af9dd6c1f27e4227abadb91612b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ledyba.png"
-dest_files=["res://.godot/imported/ledyba.png-813170b2dce2ba2753e5fec3b6b081be.ctex"]
+source_file="res://assets/pc_sprites/shiny/LEDYBA.png"
+dest_files=["res://.godot/imported/LEDYBA.png-831f7af9dd6c1f27e4227abadb91612b.ctex"]
 
 [params]
 

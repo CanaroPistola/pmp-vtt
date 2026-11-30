@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o6oqc3adl74h"
-path="res://.godot/imported/bombirdier.png-68fdf61c027d115e0cf6809648659d29.ctex"
+uid="uid://iheuudcp5fkr"
+path="res://.godot/imported/BOMBIRDIER.png-24f9af07d94aca5acf8ab3d0096109d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bombirdier.png"
-dest_files=["res://.godot/imported/bombirdier.png-68fdf61c027d115e0cf6809648659d29.ctex"]
+source_file="res://assets/pc_sprites/BOMBIRDIER.png"
+dest_files=["res://.godot/imported/BOMBIRDIER.png-24f9af07d94aca5acf8ab3d0096109d7.ctex"]
 
 [params]
 

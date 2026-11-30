@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpabcgb3yxu2l"
-path="res://.godot/imported/venusaur.png-4534925f258a6db214b8c0017c738e83.ctex"
+uid="uid://dv343lsggw3qi"
+path="res://.godot/imported/VENUSAUR.png-4a999d97d627760bdad01806deb24fb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/venusaur.png"
-dest_files=["res://.godot/imported/venusaur.png-4534925f258a6db214b8c0017c738e83.ctex"]
+source_file="res://assets/pc_sprites/shiny/VENUSAUR.png"
+dest_files=["res://.godot/imported/VENUSAUR.png-4a999d97d627760bdad01806deb24fb6.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtjduffdxldt0"
-path="res://.godot/imported/dusclops.png-2db698176c8c92f9433dd3c1e4216b8d.ctex"
+uid="uid://bjdmb8aun0uk"
+path="res://.godot/imported/DUSCLOPS.png-f854cb3e16abba0c2ebf520d8a8e2cf7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dusclops.png"
-dest_files=["res://.godot/imported/dusclops.png-2db698176c8c92f9433dd3c1e4216b8d.ctex"]
+source_file="res://assets/pc_sprites/DUSCLOPS.png"
+dest_files=["res://.godot/imported/DUSCLOPS.png-f854cb3e16abba0c2ebf520d8a8e2cf7.ctex"]
 
 [params]
 

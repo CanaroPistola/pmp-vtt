@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwy4sb88c2t8"
-path="res://.godot/imported/scorbunny.png-5251835360091ffbc5e67b8a1222fb56.ctex"
+uid="uid://b0lovej4hknxp"
+path="res://.godot/imported/SCORBUNNY.png-a75b0ffca5f9ab76e09f2d17a7da7cf3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/scorbunny.png"
-dest_files=["res://.godot/imported/scorbunny.png-5251835360091ffbc5e67b8a1222fb56.ctex"]
+source_file="res://assets/pc_sprites/SCORBUNNY.png"
+dest_files=["res://.godot/imported/SCORBUNNY.png-a75b0ffca5f9ab76e09f2d17a7da7cf3.ctex"]
 
 [params]
 

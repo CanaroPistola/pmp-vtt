@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcg21jd2phdb1"
-path="res://.godot/imported/sharpedo.png-cd5ba6cfd8eefd7f757ee460b3692ab0.ctex"
+uid="uid://crq7veeequ1vr"
+path="res://.godot/imported/SHARPEDO.png-83d79ece93ef6ccfb269dbed493936d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sharpedo.png"
-dest_files=["res://.godot/imported/sharpedo.png-cd5ba6cfd8eefd7f757ee460b3692ab0.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHARPEDO.png"
+dest_files=["res://.godot/imported/SHARPEDO.png-83d79ece93ef6ccfb269dbed493936d9.ctex"]
 
 [params]
 

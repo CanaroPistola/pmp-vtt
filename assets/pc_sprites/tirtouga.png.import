@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://f0tk0t26hnbn"
-path="res://.godot/imported/tirtouga.png-7adf1fedfabfdaa0cb32205212329f19.ctex"
+uid="uid://cuyfvmmtisdpw"
+path="res://.godot/imported/TIRTOUGA.png-cbd67a4e7595fea72ddc40e1bb5aa79a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tirtouga.png"
-dest_files=["res://.godot/imported/tirtouga.png-7adf1fedfabfdaa0cb32205212329f19.ctex"]
+source_file="res://assets/pc_sprites/TIRTOUGA.png"
+dest_files=["res://.godot/imported/TIRTOUGA.png-cbd67a4e7595fea72ddc40e1bb5aa79a.ctex"]
 
 [params]
 

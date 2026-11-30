@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxf81an1icksk"
-path="res://.godot/imported/urshifu.png-26600419dabba85c25971eefdf3b351a.ctex"
+uid="uid://cqufq1w5d80an"
+path="res://.godot/imported/URSHIFU.png-9a62904cba18f1ca8241c244b7bd5ae5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/urshifu.png"
-dest_files=["res://.godot/imported/urshifu.png-26600419dabba85c25971eefdf3b351a.ctex"]
+source_file="res://assets/pc_sprites/URSHIFU.png"
+dest_files=["res://.godot/imported/URSHIFU.png-9a62904cba18f1ca8241c244b7bd5ae5.ctex"]
 
 [params]
 

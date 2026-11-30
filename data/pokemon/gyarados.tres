@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bbdggfl67tqmg"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cl3wwoehgi8cp"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pjebq"]
 
@@ -9,6 +9,8 @@ display_name = "Gyarados"
 id = "gyarados"
 types = Array[int]([2, 9])
 sr = "10"
+size_category = "enorme"
+size_meters = 6.5
 min_level = 8
 evolution_stage = 2
 armor_class = 16
@@ -16,7 +18,8 @@ hit_points = 80
 hit_dice = "d12"
 movement = {
 0: 9.0,
-1: 12.0
+1: 12.0,
+3: 9.0
 }
 attributes = {
 0: 18,

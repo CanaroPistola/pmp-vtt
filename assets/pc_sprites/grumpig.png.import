@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://clm2f8nutsodd"
-path="res://.godot/imported/grumpig.png-b4fe0bb321906d1c6c90d66596d7d41b.ctex"
+uid="uid://uly4w5584uch"
+path="res://.godot/imported/GRUMPIG.png-1223049f433170f3913f971d87c33e8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grumpig.png"
-dest_files=["res://.godot/imported/grumpig.png-b4fe0bb321906d1c6c90d66596d7d41b.ctex"]
+source_file="res://assets/pc_sprites/GRUMPIG.png"
+dest_files=["res://.godot/imported/GRUMPIG.png-1223049f433170f3913f971d87c33e8a.ctex"]
 
 [params]
 

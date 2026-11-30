@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://coagt0cc65j4j"
-path="res://.godot/imported/poliwhirl.png-9739361c96373e3b1bd297d350fdf00e.ctex"
+uid="uid://cr0n30x5c4mb1"
+path="res://.godot/imported/POLIWHIRL.png-9c553fa2b43faa2c5c1f507bf31ed4b1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/poliwhirl.png"
-dest_files=["res://.godot/imported/poliwhirl.png-9739361c96373e3b1bd297d350fdf00e.ctex"]
+source_file="res://assets/pc_sprites/POLIWHIRL.png"
+dest_files=["res://.godot/imported/POLIWHIRL.png-9c553fa2b43faa2c5c1f507bf31ed4b1.ctex"]
 
 [params]
 

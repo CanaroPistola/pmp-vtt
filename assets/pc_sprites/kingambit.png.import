@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5ojyl3jqinmv"
-path="res://.godot/imported/kingambit.png-e33024fe19ff4b253e12d1991e1bc015.ctex"
+uid="uid://uf32prxbjt2j"
+path="res://.godot/imported/KINGAMBIT.png-199701e917831540945c7f513c6186d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kingambit.png"
-dest_files=["res://.godot/imported/kingambit.png-e33024fe19ff4b253e12d1991e1bc015.ctex"]
+source_file="res://assets/pc_sprites/KINGAMBIT.png"
+dest_files=["res://.godot/imported/KINGAMBIT.png-199701e917831540945c7f513c6186d7.ctex"]
 
 [params]
 

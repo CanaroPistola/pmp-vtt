@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://4hk6v5one6dt"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b628l065kuuf7"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_sufvy"]
 
@@ -9,6 +9,8 @@ display_name = "Persian"
 id = "persian"
 types = Array[int]([0])
 sr = "7"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 5
 evolution_stage = 2
 armor_class = 15
@@ -58,7 +60,8 @@ variant_data = {
 }
 },
 "display_name": "Persian",
-"is_default": true
+"is_default": true,
+"original_species": "Persian"
 },
 "Persian de Alola": {
 "diff": {
@@ -90,9 +93,12 @@ variant_data = {
 "starting_moves": ["Growl", "Play Rough", "Quash", "Scratch", "Swift", "Switcheroo"],
 "tms": ["tm_3", "tm_5", "tm_10", "tm_12", "tm_13", "tm_19", "tm_25", "tm_37", "tm_41", "tm_42", "tm_45", "tm_46", "tm_48", "tm_51", "tm_52", "tm_55", "tm_58", "tm_59", "tm_69", "tm_75", "tm_80", "tm_82", "tm_83", "tm_87", "tm_88", "tm_106", "tm_109", "tm_113", "tm_120", "tm_129", "tm_131", "tm_136", "tm_137", "tm_144", "tm_149", "tm_150", "tm_152", "tm_153", "tm_168", "tm_178", "tm_185", "tm_186", "tm_190", "tm_196", "tm_199", "tm_201", "tm_208", "tm_209", "tm_214", "tm_215", "tm_216", "tm_220", "tm_228", "tm_236", "tm_238", "tm_240", "tm_241", "tm_242", "tm_245", "tm_248", "tm_251", "tm_253", "tm_254", "tm_255", "tm_261", "tm_270", "tm_271", "tm_276", "tm_277", "tm_282", "tm_283", "tm_286", "tm_288", "tm_289", "tm_290", "tm_293", "tm_294", "tm_295", "tm_296", "tm_298", "tm_303", "tm_305", "tm_311", "tm_318"]
 },
+"size_category": "pequeno",
+"size_meters": 1.1,
 "types": [15]
 },
 "display_name": "Persian de Alola",
-"is_default": false
+"is_default": false,
+"original_species": "Persian de Alola"
 }
 }

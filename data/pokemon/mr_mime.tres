@@ -1,14 +1,16 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dg284s15ew8n6"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c2t31ujeu2e17"]
 
-[ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_geuuj"]
+[ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_1pmdq"]
 
 [resource]
-script = ExtResource("1_geuuj")
+script = ExtResource("1_1pmdq")
 dex_number = 122
 display_name = "Mr. Mime"
 id = "mr_mime"
 types = Array[int]([10, 17])
 sr = "9"
+size_category = "médio"
+size_meters = 1.3
 min_level = 5
 evolution_stage = 2
 armor_class = 17
@@ -32,7 +34,7 @@ senses = Array[Dictionary]([{
 }])
 abilities = Array[String](["Soundproof", "Filter"])
 hidden_ability = "Technician"
-evolves_to = Array[String](["mr._rime"])
+evolves_to = Array[String](["mr_rime"])
 evolution_level = 14
 evolution_points = 1
 level_moves = {
@@ -60,7 +62,8 @@ variant_data = {
 "Mr. Mime": {
 "diff": {},
 "display_name": "Mr. Mime",
-"is_default": true
+"is_default": true,
+"original_species": "Mr. Mime"
 },
 "Mr. Mime de Galar": {
 "diff": {
@@ -84,9 +87,12 @@ variant_data = {
 "starting_moves": ["Baton Pass", "Copycat", "Dazzling Gleam", "Encore", "Ice Shard", "Light Screen", "Mimic", "Misty Terrain", "Pound", "Protect", "Rapid Spin", "Recycle", "Reflect", "Role Play", "Safeguard"],
 "tms": ["tm_13", "tm_16", "tm_29", "tm_41", "tm_67", "tm_85", "tm_87", "tm_100", "tm_113", "tm_119", "tm_122", "tm_129", "tm_136", "tm_141", "tm_143", "tm_144", "tm_156", "tm_162", "tm_165", "tm_166", "tm_173", "tm_186", "tm_198", "tm_199", "tm_205", "tm_209", "tm_212", "tm_214", "tm_228", "tm_229", "tm_236", "tm_255", "tm_257", "tm_266", "tm_271", "tm_288", "tm_293", "tm_301", "tm_302", "tm_317"]
 },
+"size_category": "médio",
+"size_meters": 1.4,
 "types": [5, 10]
 },
 "display_name": "Mr. Mime de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Mr. Mime de Galar"
 }
 }

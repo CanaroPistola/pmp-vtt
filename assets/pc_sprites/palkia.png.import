@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyg7ocx2iuviv"
-path="res://.godot/imported/palkia.png-60f84bb4fc6525f964085bbada123f39.ctex"
+uid="uid://cyqeahfr851re"
+path="res://.godot/imported/PALKIA.png-23465cdfb190f1fdd80c3e1d9b75a6be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/palkia.png"
-dest_files=["res://.godot/imported/palkia.png-60f84bb4fc6525f964085bbada123f39.ctex"]
+source_file="res://assets/pc_sprites/PALKIA.png"
+dest_files=["res://.godot/imported/PALKIA.png-23465cdfb190f1fdd80c3e1d9b75a6be.ctex"]
 
 [params]
 

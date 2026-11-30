@@ -1,13 +1,14 @@
 extends Control
-## Aba "Trainer Card": nome, nível, controle de S/R, CA, proficiência, PV, espec. e time.
 
 const SPECIALIZATION_SELECTOR := preload("res://scenes/trainer_sheet/specialization_selector.tscn")
 const SPECIALIZATION_POPUP := preload("res://scenes/trainer_sheet/specialization_popup.tscn")
 const POKEMON_PICKER := preload("res://scenes/pokemon/pokemon_picker_popup.tscn")
+const POKEMON_SHEET := preload("res://scenes/pokemon/pokemon_sheet.tscn")  # FICHA
 
 var _spec_selector: Window
 var _spec_popup: Window
 var _pokemon_picker: Window
+var _pokemon_sheet: PokemonSheet  # FICHA
 
 @onready var name_edit: LineEdit = $NomeContainer/NomeEdit
 @onready var level_edit: LineEdit = $NivelExpContainer/NivelContainer/NivelEdit
@@ -30,7 +31,6 @@ var _pokemon_picker: Window
 var data: TrainerData
 
 func _ready() -> void:
-	# Campos calculados: só exibição
 	for le in [sr_edit, ac_edit, prof_edit]:
 		le.editable = false
 
@@ -57,9 +57,13 @@ func _ready() -> void:
 	_pokemon_picker.hide()
 	_pokemon_picker.pokemon_chosen.connect(_on_pokemon_chosen)
 
+	_pokemon_sheet = POKEMON_SHEET.instantiate()  # FICHA
+	add_child(_pokemon_sheet)
+
 func setup(trainer: TrainerData) -> void:
 	data = trainer
 	data.changed.connect(_refresh)
+	_pokemon_sheet.changed.connect(data.emit_changed)  # FICHA: salva e atualiza os slots
 	hp_panel.setup(data)
 	region_button.region_chosen.connect(data.set_region)
 	journey_button.journey_chosen.connect(data.set_journey)
@@ -79,8 +83,6 @@ func setup(trainer: TrainerData) -> void:
 		btn.custom_minimum_size.y = 44 
 
 	_refresh()
-
-# ---------- UI -> dados ----------
 
 func _on_name_submitted(text: String) -> void:
 	data.set_aname(text.strip_edges())
@@ -105,8 +107,6 @@ func _on_digits_only(new_text: String, line_edit: LineEdit) -> void:
 		var caret_pos := line_edit.caret_column
 		line_edit.text = filtered
 		line_edit.caret_column = caret_pos - (new_text.length() - filtered.length())
-
-# ---------- dados -> UI ----------
 
 func _refresh() -> void:
 	if name_edit.text != data.aname:
@@ -160,9 +160,11 @@ func _refresh_team() -> void:
 		
 		if not btn: continue
 		
-		# Desconecta para não duplicar
-		if btn.pressed.is_connected(_on_slot_pressed):
-			btn.pressed.disconnect(_on_slot_pressed)
+		# FICHA: is_connected(_on_slot_pressed) nunca achava a conexão feita com .bind(i), então cada
+		# _refresh_team() somava OUTRA conexão e um clique abria a janela várias vezes.
+		for conn in btn.pressed.get_connections():
+			if conn["callable"].get_method() == &"_on_slot_pressed":
+				btn.pressed.disconnect(conn["callable"])
 		btn.pressed.connect(_on_slot_pressed.bind(i))
 		
 		var unlocked_count: int = data.POKESLOTS[data.level]
@@ -170,13 +172,11 @@ func _refresh_team() -> void:
 		
 		btn.disabled = not unlocked
 		
-		# Limpa estilos anteriores
 		btn.remove_theme_stylebox_override("normal")
 		btn.remove_theme_stylebox_override("hover")
 		btn.remove_theme_stylebox_override("disabled")
 		
 		if not unlocked:
-			# Bloqueado
 			var sb = StyleBoxFlat.new()
 			sb.bg_color = Color(0.1, 0.1, 0.1, 1)
 			btn.add_theme_stylebox_override("disabled", sb)
@@ -185,49 +185,55 @@ func _refresh_team() -> void:
 			
 		elif i < data.pokemons.size():
 			var pkmn: PokemonInstance = data.pokemons[i]
-			var tex_sprite := PokemonDB.get_sprite(pkmn.species_id)
+			var tex_sprite := pkmn.get_sprite()  # considera a forma
 			if tex:
-				tex.texture = tex_sprite
+				PokemonDB.show_sprite(tex, tex_sprite)  # anima o spritesheet
 			btn.tooltip_text = "%s\nNv. %d" % [pkmn.get_display_name(), pkmn.level]
 			btn.text = ""
 			
 		else:
-			# Vazio
 			if tex: tex.texture = null
 			btn.text = "+"
 			btn.tooltip_text = "Clique para adicionar um Pokémon"
 
 func _on_slot_pressed(slot_index: int) -> void:
 	if slot_index >= data.pokemons.size():
-		# Abre o picker
 		_pokemon_picker.open()
 	else:
-		# O slot já tem Pokémon. Por enquanto, apenas printa no console.
-		var pkmn = data.pokemons[slot_index]
-		print("Clicou no Pokémon: ", pkmn.get_display_name())
+		_pokemon_sheet.open(data.pokemons[slot_index])  # FICHA
 
 func _on_pokemon_chosen(species_id: String, form: String, level: int,
 		nature: int, ability: String, known_moves: Array[String],
-		evs: Dictionary = {}, capture_level: int = 1) -> void:
+		evs: Dictionary = {}, capture_level: int = 1, talents: Array[String] = [],
+		held_item: String = "", bonus_points: Dictionary = {}, talent_choices: Dictionary = {}) -> void:
+	
 	var pkmn = PokemonInstance.new()
 	pkmn.setup(species_id, form, level, nature, ability)
 	pkmn.capture_level = capture_level
+	pkmn.held_item = held_item
+	
 	for attr in evs:
 		pkmn.evs[attr] = int(evs[attr])
+		
+	for attr in bonus_points:
+		pkmn.bonus_points[attr] = int(bonus_points[attr])
+		
+	for k in talent_choices:
+		pkmn.talent_choices[k] = talent_choices[k]
 	
-	# Define os moves escolhidos no seletor
 	if not known_moves.is_empty():
 		pkmn.known_moves = known_moves.duplicate()
+		
+	pkmn.talents.clear()
+	for t in talents:
+		pkmn.talents.append(t)
 	
 	pkmn.recalculate()
 	pkmn.refresh_learnable_moves()
 	pkmn.recalculate()
-	# EVs em CON mudam o PV máximo: um Pokémon novo começa com PV cheio.
 	pkmn.current_hp = pkmn.max_hp
 	
 	data.add_pokemon(pkmn)
-
-# ---------- Especializações ----------
 
 var _active_slot: int = -1
 

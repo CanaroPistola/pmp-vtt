@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://e0so1xupphsq"
-path="res://.godot/imported/lapras.png-3ec76c5aebc97ac0bc3bfc0bd7d4a0f5.ctex"
+uid="uid://vb5bw6qleq7j"
+path="res://.godot/imported/LAPRAS.png-f293cb07dda10ab310d18a287ce905bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lapras.png"
-dest_files=["res://.godot/imported/lapras.png-3ec76c5aebc97ac0bc3bfc0bd7d4a0f5.ctex"]
+source_file="res://assets/pc_sprites/shiny/LAPRAS.png"
+dest_files=["res://.godot/imported/LAPRAS.png-f293cb07dda10ab310d18a287ce905bf.ctex"]
 
 [params]
 

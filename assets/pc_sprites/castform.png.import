@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dorwh4aovy37b"
-path="res://.godot/imported/castform.png-004d69de5bb65755d79e88185f9f8dab.ctex"
+uid="uid://yeovtxfgm2v4"
+path="res://.godot/imported/CASTFORM.png-29d86fffe3df7a39bb4226cf977683ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/castform.png"
-dest_files=["res://.godot/imported/castform.png-004d69de5bb65755d79e88185f9f8dab.ctex"]
+source_file="res://assets/pc_sprites/CASTFORM.png"
+dest_files=["res://.godot/imported/CASTFORM.png-29d86fffe3df7a39bb4226cf977683ce.ctex"]
 
 [params]
 

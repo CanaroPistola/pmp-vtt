@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbdkqxlmkiht2"
-path="res://.godot/imported/moltres.png-53a4fcd6f09322f6dcf912ee06e4ad4b.ctex"
+uid="uid://bedp264uma4es"
+path="res://.godot/imported/MOLTRES.png-6f6104d6c34bf680f2b191d1a54725d5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/moltres.png"
-dest_files=["res://.godot/imported/moltres.png-53a4fcd6f09322f6dcf912ee06e4ad4b.ctex"]
+source_file="res://assets/pc_sprites/MOLTRES.png"
+dest_files=["res://.godot/imported/MOLTRES.png-6f6104d6c34bf680f2b191d1a54725d5.ctex"]
 
 [params]
 

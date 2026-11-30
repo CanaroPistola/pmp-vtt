@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://er4d3vglbbb0"
-path="res://.godot/imported/muk.png-6a8635c043338b901c4817d7350e9c99.ctex"
+uid="uid://bdmd88to3uyo2"
+path="res://.godot/imported/MUK.png-94c6a6c4e769a14698465cad00884aa6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/muk.png"
-dest_files=["res://.godot/imported/muk.png-6a8635c043338b901c4817d7350e9c99.ctex"]
+source_file="res://assets/pc_sprites/shiny/MUK.png"
+dest_files=["res://.godot/imported/MUK.png-94c6a6c4e769a14698465cad00884aa6.ctex"]
 
 [params]
 

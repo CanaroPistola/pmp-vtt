@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdnheb8mbsqdg"
-path="res://.godot/imported/duskull.png-c62b630addaee0b06dc71622a2fe7c4e.ctex"
+uid="uid://bceaw7j1s7ab0"
+path="res://.godot/imported/DUSKULL.png-4cb70cf985c5dd007868232d0a1364fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/duskull.png"
-dest_files=["res://.godot/imported/duskull.png-c62b630addaee0b06dc71622a2fe7c4e.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUSKULL.png"
+dest_files=["res://.godot/imported/DUSKULL.png-4cb70cf985c5dd007868232d0a1364fb.ctex"]
 
 [params]
 

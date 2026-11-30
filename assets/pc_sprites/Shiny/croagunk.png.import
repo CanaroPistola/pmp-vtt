@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj4e0ehe06h37"
-path="res://.godot/imported/croagunk.png-8b51531503baa495072a57a99a377ea3.ctex"
+uid="uid://denvv752o3f8k"
+path="res://.godot/imported/CROAGUNK.png-37e1c3cb61a3148bd8e200e9d22ba462.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/croagunk.png"
-dest_files=["res://.godot/imported/croagunk.png-8b51531503baa495072a57a99a377ea3.ctex"]
+source_file="res://assets/pc_sprites/shiny/CROAGUNK.png"
+dest_files=["res://.godot/imported/CROAGUNK.png-37e1c3cb61a3148bd8e200e9d22ba462.ctex"]
 
 [params]
 

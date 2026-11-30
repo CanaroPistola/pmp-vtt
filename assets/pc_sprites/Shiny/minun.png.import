@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6usessaux0ft"
-path="res://.godot/imported/minun.png-9f57744caca394a825e31be3d3a8fcc4.ctex"
+uid="uid://jelquphfjpj6"
+path="res://.godot/imported/MINUN.png-df71bd6e7c1e453b3c523580df7b2e27.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/minun.png"
-dest_files=["res://.godot/imported/minun.png-9f57744caca394a825e31be3d3a8fcc4.ctex"]
+source_file="res://assets/pc_sprites/shiny/MINUN.png"
+dest_files=["res://.godot/imported/MINUN.png-df71bd6e7c1e453b3c523580df7b2e27.ctex"]
 
 [params]
 

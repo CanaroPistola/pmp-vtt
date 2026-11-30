@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0mame7xdww15"
-path="res://.godot/imported/gyarados.png-fe374fc7471e12bda7009d9ce3360188.ctex"
+uid="uid://c58ugpt8escb7"
+path="res://.godot/imported/GYARADOS.png-4746530f863c48195f4a85bc3c67c00f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gyarados.png"
-dest_files=["res://.godot/imported/gyarados.png-fe374fc7471e12bda7009d9ce3360188.ctex"]
+source_file="res://assets/pc_sprites/GYARADOS.png"
+dest_files=["res://.godot/imported/GYARADOS.png-4746530f863c48195f4a85bc3c67c00f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://icmb1rr3ndj"
-path="res://.godot/imported/skitty.png-d88b742fb1728223a0c4827c98652aca.ctex"
+uid="uid://dmbsh6kw8yj5"
+path="res://.godot/imported/SKITTY.png-24477f96c2769965ba4984a51e04663e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/skitty.png"
-dest_files=["res://.godot/imported/skitty.png-d88b742fb1728223a0c4827c98652aca.ctex"]
+source_file="res://assets/pc_sprites/shiny/SKITTY.png"
+dest_files=["res://.godot/imported/SKITTY.png-24477f96c2769965ba4984a51e04663e.ctex"]
 
 [params]
 

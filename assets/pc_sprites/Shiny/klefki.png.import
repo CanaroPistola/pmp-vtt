@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djcuoyxipyu7d"
-path="res://.godot/imported/klefki.png-018a73443f721946efdd486823831897.ctex"
+uid="uid://cixulxafbq4l7"
+path="res://.godot/imported/KLEFKI.png-86ac938a80aa5f420b1fba2bfe095727.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/klefki.png"
-dest_files=["res://.godot/imported/klefki.png-018a73443f721946efdd486823831897.ctex"]
+source_file="res://assets/pc_sprites/shiny/KLEFKI.png"
+dest_files=["res://.godot/imported/KLEFKI.png-86ac938a80aa5f420b1fba2bfe095727.ctex"]
 
 [params]
 

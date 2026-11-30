@@ -6,8 +6,6 @@ const JOURNEY_SELECTOR := preload("res://scenes/trainer_sheet/journey_selector.t
 const CLASS_SELECTOR := preload("res://scenes/trainer_sheet/class_selector.tscn")
 const TALENT_SELECTOR := preload("res://scenes/trainer_sheet/talent_selector.tscn")
 
-const TALENT_SLOTS := 5
-
 
 var _talent_selector: Window
 
@@ -49,6 +47,7 @@ func setup(trainer: TrainerData) -> void:
 	add_child(_talent_selector)
 	_talent_selector.hide()
 	_talent_selector.talent_chosen.connect(_on_talent_chosen)
+	_talent_selector.attribute_points_chosen.connect(_on_talent_attribute_points)
 	
 	#data.changed.connect(_refresh)
 	_refresh()
@@ -120,25 +119,26 @@ func _build_talents_slot() -> void:
 	grid.add_theme_constant_override("v_separation", 8)
 	vbox.add_child(grid)
 
-	for i in TALENT_SLOTS:
-		var t_data := {}
-		if i < data.talents.size():
-			t_data = data.talents[i]
-			
+	for i in TrainerData.TALENT_SLOT_LEVELS.size():
+		var raw = data.talents[i] if i < data.talents.size() else {}
+		var t_data: Dictionary = raw if raw is Dictionary else {}
+
 		var btn := Button.new()
 		btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		btn.custom_minimum_size = Vector2(0, 60)
 		btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		btn.clip_text = true
 		btn.add_theme_font_size_override("font_size", 11)
-		
-		if t_data.is_empty():
-			btn.text = "+"
-			btn.pressed.connect(_open_talent_selector.bind(i))
-		else:
+
+		if t_data.get("kind", "") == "attribute":
+			var points_text := _points_text(t_data.get("points", {}))
+			btn.text = "Aumento de atributo\n%s" % points_text
+			btn.pressed.connect(_open_slot_popup.bind("Aumento de atributo",
+					"%s\n\nRemover devolve os pontos aos atributos." % points_text, i))
+		elif not t_data.is_empty():
 			var t_id: String = t_data.get("id", "")
 			var display_name: String = TrainersTalents.get_display_name(t_id)
-			
+
 			# Adiciona o tipo entre parênteses se for o Mestre do Tipo
 			if t_id == "mestre_do_tipo":
 				var choices: Dictionary = t_data.get("choices", {})
@@ -146,15 +146,33 @@ func _build_talents_slot() -> void:
 				if type_id != -1:
 					var type_name = Constants.PokemonType.keys()[type_id].capitalize()
 					display_name += " (%s)" % type_name
-					
+
 			btn.text = display_name
 			btn.pressed.connect(_open_talent_popup.bind(t_id, i))
-			
+		elif not data.is_talent_slot_unlocked(i):
+			btn.text = "Nível %d" % TrainerData.TALENT_SLOT_LEVELS[i]
+			btn.disabled = true
+			btn.tooltip_text = "Slot liberado no nível %d." % TrainerData.TALENT_SLOT_LEVELS[i]
+		else:
+			btn.text = "+"
+			btn.pressed.connect(_open_talent_selector.bind(i))
+
 		grid.add_child(btn)
+
+## "+1 FOR, +1 DES" a partir de {Attribute: int}
+func _points_text(points: Dictionary) -> String:
+	var parts: Array[String] = []
+	for attr in points:
+		parts.append("+%d %s" % [points[attr], Regions.ATTR_LABELS[attr]])
+	return ", ".join(parts)
 
 var _active_talent_slot := -1
 
 func _open_talent_selector(slot_index: int) -> void:
+	if not data.is_talent_slot_unlocked(slot_index):
+		popup_feature("Talentos", "Talentos", "",
+				"Este slot é liberado no nível %d." % TrainerData.TALENT_SLOT_LEVELS[slot_index])
+		return
 	_active_talent_slot = slot_index
 	
 	# Coleta os tipos permitidos baseado nas especializações atuais
@@ -167,16 +185,27 @@ func _open_talent_selector(slot_index: int) -> void:
 				allowed_types.append(type_id)
 				
 	_talent_selector.set_allowed_types(allowed_types)
-	_talent_selector.popup_centered()
+	_talent_selector.set_base_values(data.attributes)
+	_talent_selector.open_for_slot()
 
 func _on_talent_chosen(id: String, choices: Dictionary) -> void:
 	if _active_talent_slot < 0: return
 	data.set_talent(_active_talent_slot, id, choices)
 	_active_talent_slot = -1
 
+func _on_talent_attribute_points(points: Dictionary) -> void:
+	if _active_talent_slot < 0: return
+	data.set_talent_attribute_points(_active_talent_slot, points)
+	_active_talent_slot = -1
+
 func _open_talent_popup(id: String, slot_index: int) -> void:
+	_open_slot_popup(TrainersTalents.get_display_name(id), TrainersTalents.get_description(id),
+			slot_index)
+
+## Popup de um slot preenchido (talento ou aumento de atributo), com botão Remover.
+func _open_slot_popup(popup_title: String, text: String, slot_index: int) -> void:
 	var popup := Window.new()
-	popup.title = TrainersTalents.get_display_name(id)
+	popup.title = popup_title
 	popup.size = Vector2i(450, 300)
 	popup.max_size = Vector2i(450, 300)
 	popup.unresizable = true
@@ -203,7 +232,7 @@ func _open_talent_popup(id: String, slot_index: int) -> void:
 	vbox.add_child(scroll)
 	
 	var label := Label.new()
-	label.text = TrainersTalents.get_description(id)
+	label.text = text
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(label)
@@ -338,6 +367,7 @@ func popup_feature(title: String, subtitle: String, _unused: String, text: Strin
 	_popup.show_feature(title, text, subtitle)
 
 func _open_region_selector() -> void:
+	_region_selector.set_base_values(data.attributes)
 	_region_selector.popup_centered()
 
 func _open_journey_selector() -> void:

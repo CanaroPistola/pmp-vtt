@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://caeocb417g4xp"
-path="res://.godot/imported/koraidon.png-db61a49291b2f05194d02c64d8b0ecf8.ctex"
+uid="uid://bebkd1dmb7ws8"
+path="res://.godot/imported/KORAIDON.png-54a154440aba898e494d6e2977a959d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/koraidon.png"
-dest_files=["res://.godot/imported/koraidon.png-db61a49291b2f05194d02c64d8b0ecf8.ctex"]
+source_file="res://assets/pc_sprites/KORAIDON.png"
+dest_files=["res://.godot/imported/KORAIDON.png-54a154440aba898e494d6e2977a959d4.ctex"]
 
 [params]
 

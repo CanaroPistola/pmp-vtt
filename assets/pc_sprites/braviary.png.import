@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bv7tm0ge3sxu6"
-path="res://.godot/imported/braviary.png-902e8c5a6237c243b8e4c3b3c2ee669a.ctex"
+uid="uid://dd83icuk105vy"
+path="res://.godot/imported/BRAVIARY.png-22fad066462fea6af92df2f62c781390.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/braviary.png"
-dest_files=["res://.godot/imported/braviary.png-902e8c5a6237c243b8e4c3b3c2ee669a.ctex"]
+source_file="res://assets/pc_sprites/BRAVIARY.png"
+dest_files=["res://.godot/imported/BRAVIARY.png-22fad066462fea6af92df2f62c781390.ctex"]
 
 [params]
 

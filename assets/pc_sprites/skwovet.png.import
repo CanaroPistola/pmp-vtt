@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2gi8m6cwu03y"
-path="res://.godot/imported/skwovet.png-771c06a86e71d95594820f1bdb536746.ctex"
+uid="uid://bd1dwfe5oiwrl"
+path="res://.godot/imported/SKWOVET.png-62a21ba03615c0a5aed10774f1e941b1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/skwovet.png"
-dest_files=["res://.godot/imported/skwovet.png-771c06a86e71d95594820f1bdb536746.ctex"]
+source_file="res://assets/pc_sprites/SKWOVET.png"
+dest_files=["res://.godot/imported/SKWOVET.png-62a21ba03615c0a5aed10774f1e941b1.ctex"]
 
 [params]
 

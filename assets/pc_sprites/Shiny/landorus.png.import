@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bekw6goq4umpy"
-path="res://.godot/imported/landorus.png-5895d1e5a1055d39e0a3d4463240de95.ctex"
+uid="uid://c54ytukil3dfc"
+path="res://.godot/imported/LANDORUS.png-7a684763f1719299d83a737d422f3c56.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/landorus.png"
-dest_files=["res://.godot/imported/landorus.png-5895d1e5a1055d39e0a3d4463240de95.ctex"]
+source_file="res://assets/pc_sprites/shiny/LANDORUS.png"
+dest_files=["res://.godot/imported/LANDORUS.png-7a684763f1719299d83a737d422f3c56.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuc2xj6n3tvxj"
-path="res://.godot/imported/nidoking.png-fffa67e55e506fdca636a1599c73b926.ctex"
+uid="uid://db22yws5albmw"
+path="res://.godot/imported/NIDOKING.png-ca8e1e9a21423b9d87f83b438598fb47.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nidoking.png"
-dest_files=["res://.godot/imported/nidoking.png-fffa67e55e506fdca636a1599c73b926.ctex"]
+source_file="res://assets/pc_sprites/NIDOKING.png"
+dest_files=["res://.godot/imported/NIDOKING.png-ca8e1e9a21423b9d87f83b438598fb47.ctex"]
 
 [params]
 

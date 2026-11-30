@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0vqerih7o1r7"
-path="res://.godot/imported/hawlucha.png-662d23f61ccffc3434011253cbd760f0.ctex"
+uid="uid://ba0grh3nxkdyb"
+path="res://.godot/imported/HAWLUCHA.png-974d24a00d312df738e06f960126c431.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hawlucha.png"
-dest_files=["res://.godot/imported/hawlucha.png-662d23f61ccffc3434011253cbd760f0.ctex"]
+source_file="res://assets/pc_sprites/shiny/HAWLUCHA.png"
+dest_files=["res://.godot/imported/HAWLUCHA.png-974d24a00d312df738e06f960126c431.ctex"]
 
 [params]
 

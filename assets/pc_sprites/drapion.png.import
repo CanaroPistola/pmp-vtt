@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv6ryt2l7spso"
-path="res://.godot/imported/drapion.png-bf7260dec0ab0dc1a581b04873e7eba9.ctex"
+uid="uid://000imewiv4wi"
+path="res://.godot/imported/DRAPION.png-4bdd9e61fdf8a9932f7bdb914c5fe9f3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drapion.png"
-dest_files=["res://.godot/imported/drapion.png-bf7260dec0ab0dc1a581b04873e7eba9.ctex"]
+source_file="res://assets/pc_sprites/DRAPION.png"
+dest_files=["res://.godot/imported/DRAPION.png-4bdd9e61fdf8a9932f7bdb914c5fe9f3.ctex"]
 
 [params]
 

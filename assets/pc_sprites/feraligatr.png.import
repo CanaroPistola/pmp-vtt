@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j1hm0aewv1th"
-path="res://.godot/imported/feraligatr.png-d7fb6bf6e65dc5ad78096ef6dcd55fa2.ctex"
+uid="uid://btonw8dvns8yr"
+path="res://.godot/imported/FERALIGATR.png-926ec01cc30a5d5d9392630804b11614.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/feraligatr.png"
-dest_files=["res://.godot/imported/feraligatr.png-d7fb6bf6e65dc5ad78096ef6dcd55fa2.ctex"]
+source_file="res://assets/pc_sprites/FERALIGATR.png"
+dest_files=["res://.godot/imported/FERALIGATR.png-926ec01cc30a5d5d9392630804b11614.ctex"]
 
 [params]
 

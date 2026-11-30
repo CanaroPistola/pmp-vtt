@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cex8qatdu8xxx"
-path="res://.godot/imported/piloswine.png-b248b77ce4ad45473d6cbf57e2fc0ad6.ctex"
+uid="uid://pybgtecsb5bg"
+path="res://.godot/imported/PILOSWINE.png-5b0654945f3559b29c57aaa5d6effe8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/piloswine.png"
-dest_files=["res://.godot/imported/piloswine.png-b248b77ce4ad45473d6cbf57e2fc0ad6.ctex"]
+source_file="res://assets/pc_sprites/PILOSWINE.png"
+dest_files=["res://.godot/imported/PILOSWINE.png-5b0654945f3559b29c57aaa5d6effe8d.ctex"]
 
 [params]
 

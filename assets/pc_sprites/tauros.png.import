@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgr6odnm3r7xe"
-path="res://.godot/imported/tauros.png-80cb9abfe6f695d5027047f8664d9908.ctex"
+uid="uid://bcs3puv00xar3"
+path="res://.godot/imported/TAUROS.png-567f2b9566f7c6a1c5bceabfd018bff8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tauros.png"
-dest_files=["res://.godot/imported/tauros.png-80cb9abfe6f695d5027047f8664d9908.ctex"]
+source_file="res://assets/pc_sprites/TAUROS.png"
+dest_files=["res://.godot/imported/TAUROS.png-567f2b9566f7c6a1c5bceabfd018bff8.ctex"]
 
 [params]
 

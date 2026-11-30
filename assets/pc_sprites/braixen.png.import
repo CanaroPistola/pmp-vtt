@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crnxbfmx6nk0k"
-path="res://.godot/imported/braixen.png-ce220047483ddd6ff497e93cfda0c267.ctex"
+uid="uid://h7g78uo0cmhe"
+path="res://.godot/imported/BRAIXEN.png-7b79f8a5f24a2c0b33fe65e1d7a52c02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/braixen.png"
-dest_files=["res://.godot/imported/braixen.png-ce220047483ddd6ff497e93cfda0c267.ctex"]
+source_file="res://assets/pc_sprites/BRAIXEN.png"
+dest_files=["res://.godot/imported/BRAIXEN.png-7b79f8a5f24a2c0b33fe65e1d7a52c02.ctex"]
 
 [params]
 

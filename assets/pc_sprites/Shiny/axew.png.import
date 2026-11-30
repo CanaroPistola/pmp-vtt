@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgm7uj51dax4l"
-path="res://.godot/imported/axew.png-8e801a9fdd3510e357bba2aed3e9b32c.ctex"
+uid="uid://dqugkv8n5vxq1"
+path="res://.godot/imported/AXEW.png-8778211b4c112642fb0e89c5921b9198.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/axew.png"
-dest_files=["res://.godot/imported/axew.png-8e801a9fdd3510e357bba2aed3e9b32c.ctex"]
+source_file="res://assets/pc_sprites/shiny/AXEW.png"
+dest_files=["res://.godot/imported/AXEW.png-8778211b4c112642fb0e89c5921b9198.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://blngc0nw57l1b"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c1q7ikri1qgil"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_2wrk8"]
 
@@ -9,6 +9,8 @@ display_name = "Larvesta"
 id = "larvesta"
 types = Array[int]([11, 1])
 sr = "4"
+size_category = "pequeno"
+size_meters = 1.1
 evolution_stage = 1
 armor_class = 13
 hit_points = 42

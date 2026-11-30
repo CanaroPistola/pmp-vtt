@@ -34,8 +34,8 @@ static func get_move_id(num: int) -> String:
 	_ensure_loaded()
 	var move_name = _data.get(num, {}).get("name", "")
 	if move_name == "": return ""
-	# Normalização exata que usamos no PokemonDB (minúsculo, sem espaços, sem apóstrofo/hífen)
-	return move_name.to_lower().replace(" ", "_").replace("'", "").replace("-", "_").replace(".", "")
+	# Mesma normalização do PokemonDB e dos importers (ver IdUtil)
+	return IdUtil.make_id(move_name)
 
 static func get_display_name(num: int) -> String:
 	_ensure_loaded()

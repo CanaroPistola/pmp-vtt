@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fs5a3ay61di8"
-path="res://.godot/imported/torterra.png-4badef355bb70147c09b485be9152dda.ctex"
+uid="uid://djkpty7khn6s"
+path="res://.godot/imported/TORTERRA.png-8dd8f0e73305dee56b13d0e48096c87b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/torterra.png"
-dest_files=["res://.godot/imported/torterra.png-4badef355bb70147c09b485be9152dda.ctex"]
+source_file="res://assets/pc_sprites/TORTERRA.png"
+dest_files=["res://.godot/imported/TORTERRA.png-8dd8f0e73305dee56b13d0e48096c87b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bojdy3u01voqa"
-path="res://.godot/imported/pikipek.png-77ee7995fa0150c202c4c36898cd0025.ctex"
+uid="uid://q2nn0gwe7t5j"
+path="res://.godot/imported/PIKIPEK.png-521cf2a94b8f26e5c798398798b20858.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pikipek.png"
-dest_files=["res://.godot/imported/pikipek.png-77ee7995fa0150c202c4c36898cd0025.ctex"]
+source_file="res://assets/pc_sprites/shiny/PIKIPEK.png"
+dest_files=["res://.godot/imported/PIKIPEK.png-521cf2a94b8f26e5c798398798b20858.ctex"]
 
 [params]
 

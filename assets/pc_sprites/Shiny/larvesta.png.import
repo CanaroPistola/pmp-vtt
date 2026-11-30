@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgpriwfao85se"
-path="res://.godot/imported/larvesta.png-3580897e62a1a806c8186d9c0d1b62de.ctex"
+uid="uid://cvmu5smoa8siv"
+path="res://.godot/imported/LARVESTA.png-a38d13fd728708cfa00d1cffd79bd38d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/larvesta.png"
-dest_files=["res://.godot/imported/larvesta.png-3580897e62a1a806c8186d9c0d1b62de.ctex"]
+source_file="res://assets/pc_sprites/shiny/LARVESTA.png"
+dest_files=["res://.godot/imported/LARVESTA.png-a38d13fd728708cfa00d1cffd79bd38d.ctex"]
 
 [params]
 

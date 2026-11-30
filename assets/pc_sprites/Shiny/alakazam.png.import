@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6s6xv5slxeh1"
-path="res://.godot/imported/alakazam.png-451bc72b93feaf0d4c8a8149741514be.ctex"
+uid="uid://ddonahchtsmjw"
+path="res://.godot/imported/ALAKAZAM.png-db8e4e448b4bbe597df0795abeec13dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/alakazam.png"
-dest_files=["res://.godot/imported/alakazam.png-451bc72b93feaf0d4c8a8149741514be.ctex"]
+source_file="res://assets/pc_sprites/shiny/ALAKAZAM.png"
+dest_files=["res://.godot/imported/ALAKAZAM.png-db8e4e448b4bbe597df0795abeec13dd.ctex"]
 
 [params]
 

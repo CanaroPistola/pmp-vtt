@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmp7k78kuhy7f"
-path="res://.godot/imported/gible.png-cf8b6713d88b3da5dfe78e3018eacf8a.ctex"
+uid="uid://mcwjxobcppce"
+path="res://.godot/imported/GIBLE.png-6d53198703dc321786e24260d5f86127.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gible.png"
-dest_files=["res://.godot/imported/gible.png-cf8b6713d88b3da5dfe78e3018eacf8a.ctex"]
+source_file="res://assets/pc_sprites/GIBLE.png"
+dest_files=["res://.godot/imported/GIBLE.png-6d53198703dc321786e24260d5f86127.ctex"]
 
 [params]
 

@@ -1,0 +1,153 @@
+RESUMO: 1025 espécies com imagem | 75 formas seguras | 52 formas pela ordem do JSON (CONFIRA) | 100 espécies só com aparências | 12 a revisar
+
+== ORDEM NÃO GARANTIDA: 2+ formas mapeadas pela ordem do JSON (o índice _N segue a ordem do JOGO; confira cada uma e corrija em sprite_overrides.json) (52) ==
+  basculin: 'Basculin de Linha Azul' -> BASCULIN_1.png
+  basculin: 'Basculin de Linha Branca' -> BASCULIN_2.png
+  calyrex: 'Calyrex Cavaleiro Espectral' -> CALYREX_1.png
+  calyrex: 'Calyrex Cavaleiro Glacial' -> CALYREX_2.png
+  castform: 'Castform Forma Chuva' -> CASTFORM_1.png
+  castform: 'Castform Forma Neve' -> CASTFORM_2.png
+  castform: 'Castform Forma Sol' -> CASTFORM_3.png
+  darmanitan: 'Darmanitan Modo Zen' -> DARMANITAN_1.png
+  darmanitan: 'Darmanitan de Galar' -> DARMANITAN_2.png
+  darmanitan: 'Darmanitan de Galar Modo Zen' -> DARMANITAN_3.png
+  deoxys: 'Deoxys Forma de Ataque' -> DEOXYS_1.png
+  deoxys: 'Deoxys Forma de Defesa' -> DEOXYS_2.png
+  deoxys: 'Deoxys Forma de Velocidade' -> DEOXYS_3.png
+  lycanroc: 'Lycanroc Forma Crepúsculo' -> LYCANROC_1.png
+  lycanroc: 'Lycanroc Forma Noturna' -> LYCANROC_2.png
+  meowth: 'Meowth de Alola' -> MEOWTH_1.png
+  meowth: 'Meowth de Galar' -> MEOWTH_2.png
+  oricorio: 'Oricorio Estilo Pa'u' -> ORICORIO_1.png
+  oricorio: 'Oricorio Estilo Pom-Pom' -> ORICORIO_2.png
+  oricorio: 'Oricorio Estilo Sensu' -> ORICORIO_3.png
+  rotom: 'Rotom Calor' -> ROTOM_1.png
+  rotom: 'Rotom Corte' -> ROTOM_2.png
+  rotom: 'Rotom Frio' -> ROTOM_3.png
+  rotom: 'Rotom Lavagem' -> ROTOM_4.png
+  rotom: 'Rotom Ventilador' -> ROTOM_5.png
+  silvally: 'Aço' -> SILVALLY_1.png
+  silvally: 'Dragão' -> SILVALLY_2.png
+  silvally: 'Elétrico' -> SILVALLY_3.png
+  silvally: 'Fada' -> SILVALLY_4.png
+  silvally: 'Fantasma' -> SILVALLY_5.png
+  silvally: 'Fogo' -> SILVALLY_6.png
+  silvally: 'Gelo' -> SILVALLY_7.png
+  silvally: 'Grama' -> SILVALLY_8.png
+  silvally: 'Inseto' -> SILVALLY_10.png
+  silvally: 'Lutador' -> SILVALLY_11.png
+  silvally: 'Pedra' -> SILVALLY_12.png
+  silvally: 'Psíquico' -> SILVALLY_13.png
+  silvally: 'Sombrio' -> SILVALLY_14.png
+  silvally: 'Terra' -> SILVALLY_15.png
+  silvally: 'Venenoso' -> SILVALLY_16.png
+  silvally: 'Voador' -> SILVALLY_17.png
+  silvally: 'Água' -> SILVALLY_18.png
+  squawkabilly: 'Squawkabilly Plumagem Amarela' -> SQUAWKABILLY_1.png
+  squawkabilly: 'Squawkabilly Plumagem Azul' -> SQUAWKABILLY_2.png
+  squawkabilly: 'Squawkabilly Plumagem Branca' -> SQUAWKABILLY_3.png
+  tauros: 'Tauros Raça Aquática' -> TAUROS_1.png
+  tauros: 'Tauros Raça Incandescente' -> TAUROS_2.png
+  tauros: 'Tauros Raça de Combate' -> TAUROS_3.png
+  terapagos: 'Terapagos Forma Estelar' -> TERAPAGOS_1.png
+  terapagos: 'Terapagos Forma Terastal' -> TERAPAGOS_2.png
+  wormadam: 'Wormadam Manto de Areia' -> WORMADAM_1.png
+  wormadam: 'Wormadam Manto de Lixo' -> WORMADAM_2.png
+
+== FORMAS SEGURAS (1 forma, 1 imagem) (75) ==
+  aegislash: 'Aegislash Forma Espada' -> AEGISLASH_1.png
+  arcanine: 'Arcanine de Hisui' -> ARCANINE_1.png
+  articuno: 'Articuno de Galar' -> ARTICUNO_1.png
+  avalugg: 'Avalugg de Hisui' -> AVALUGG_1.png
+  braviary: 'Braviary de Hisui' -> BRAVIARY_1.png
+  cherrim: 'Cherrim Forma Ensolarada' -> CHERRIM_1.png
+  corsola: 'Corsola de Galar' -> CORSOLA_1.png
+  darumaka: 'Darumaka de Galar' -> DARUMAKA_2.png
+  decidueye: 'Decidueye de Hisui' -> DECIDUEYE_1.png
+  dialga: 'Dialga Forma Origem' -> DIALGA_1.png
+  diglett: 'Diglett de Alola' -> DIGLETT_1.png
+  dudunsparce: 'Dudunsparce Forma de Três Segmentos' -> DUDUNSPARCE_1.png
+  dugtrio: 'Dugtrio de Alola' -> DUGTRIO_1.png
+  eiscue: 'Eiscue Cara Derretida' -> EISCUE_1.png
+  electrode: 'Electrode de Hisui' -> ELECTRODE_1.png
+  enamorus: 'Enamorus Forma Therian' -> ENAMORUS_1.png
+  exeggutor: 'Exeggutor de Alola' -> EXEGGUTOR_1.png
+  farfetchd: 'Farfetch'd de Galar' -> FARFETCHD_1.png
+  geodude: 'Geodude de Alola' -> GEODUDE_1.png
+  gimmighoul: 'Gimmighoul Forma Andarilha' -> GIMMIGHOUL_1.png
+  giratina: 'Giratina Forma Origem' -> GIRATINA_1.png
+  golem: 'Golem de Alola' -> GOLEM_1.png
+  goodra: 'Goodra de Hisui' -> GOODRA_1.png
+  graveler: 'Graveler de Alola' -> GRAVELER_1.png
+  grimer: 'Grimer de Alola' -> GRIMER_1.png
+  growlithe: 'Growlithe de Hisui' -> GROWLITHE_1.png
+  hoopa: 'Hoopa Liberto' -> HOOPA_1.png
+  indeedee: 'Indeedee Fêmea' -> INDEEDEE_1.png
+  keldeo: 'Forma Resoluta' -> KELDEO_1.png
+  landorus: 'Landorus Forma Therian' -> LANDORUS_1.png
+  lilligant: 'Lilligant de Hisui' -> LILLIGANT_1.png
+  linoone: 'Linoone de Galar' -> LINOONE_1.png
+  marowak: 'Marowak de Alola' -> MAROWAK_1.png
+  maushold: 'Maushold Família de Três' -> MAUSHOLD_1.png
+  meloetta: 'Meloetta Forma Pirueta' -> MELOETTA_1.png
+  moltres: 'Moltres de Galar' -> MOLTRES_1.png
+  mr_mime: 'Mr. Mime de Galar' -> MRMIME_1.png
+  muk: 'Muk de Alola' -> MUK_1.png
+  ninetales: 'Ninetales de Alola' -> NINETALES_1.png
+  oinkologne: 'Oinkologne Fêmea' -> OINKOLOGNE_1.png
+  palafin: 'Palafin Forma Herói' -> PALAFIN_1.png
+  palkia: 'Palkia Forma Origem' -> PALKIA_1.png
+  persian: 'Persian de Alola' -> PERSIAN_1.png
+  ponyta: 'Ponyta de Galar' -> PONYTA_1.png
+  qwilfish: 'Qwilfish de Hisui' -> QWILFISH_1.png
+  rapidash: 'Rapidash de Galar' -> RAPIDASH_1.png
+  raticate: 'Raticate de Alola' -> RATICATE_1.png
+  rattata: 'Rattata de Alola' -> RATTATA_1.png
+  samurott: 'Samurott de Hisui' -> SAMUROTT_1.png
+  sandshrew: 'Sandshrew de Alola' -> SANDSHREW_1.png
+  sandslash: 'Sandslash de Alola' -> SANDSLASH_1.png
+  shaymin: 'Shaymin Forma Celeste' -> SHAYMIN_1.png
+  sliggoo: 'Sliggoo de Hisui' -> SLIGGOO_1.png
+  slowking: 'Slowking de Galar' -> SLOWKING_1.png
+  slowpoke: 'Slowpoke de Galar' -> SLOWPOKE_1.png
+  sneasel: 'Sneasel de Hisui' -> SNEASEL_1.png
+  stunfisk: 'Stunfisk de Galar' -> STUNFISK_1.png
+  thundurus: 'Thundurus Forma Therian' -> THUNDURUS_1.png
+  tornadus: 'Tornadus Forma Therian' -> TORNADUS_1.png
+  toxtricity: 'Toxtricity Forma Suave' -> TOXTRICITY_1.png
+  typhlosion: 'Typhlosion de Hisui' -> TYPHLOSION_1.png
+  ursaluna: 'Ursaluna Lua Sangrenta' -> URSALUNA_1.png
+  urshifu: 'Urshifu Estilo Golpe Rápido' -> URSHIFU_1.png
+  voltorb: 'Voltorb de Hisui' -> VOLTORB_1.png
+  vulpix: 'Vulpix de Alola' -> VULPIX_1.png
+  weezing: 'Weezing de Galar' -> WEEZING_1.png
+  wishiwashi: 'Wishiwashi Forma Cardume' -> WISHIWASHI_1.png
+  wooper: 'Wooper de Paldea' -> WOOPER_1.png
+  yamask: 'Yamask de Galar' -> YAMASK_1.png
+  zacian: 'Zacian Espada Coroada' -> ZACIAN_1.png
+  zamazenta: 'Zamazenta Escudo Coroado' -> ZAMAZENTA_1.png
+  zapdos: 'Zapdos de Galar' -> ZAPDOS_1.png
+  zigzagoon: 'Zigzagoon de Galar' -> ZIGZAGOON_1.png
+  zoroark: 'Zoroark de Hisui' -> ZOROARK_1.png
+  zorua: 'Zorua de Hisui' -> ZORUA_1.png
+
+== A REVISAR (quantidade de imagens x formas não bate; ficaram como aparências) (12) ==
+  arceus: 18 imagens numeradas [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] x 17 formas ["Aço", "Dragão", "Elétrico", "Fada", "Fantasma", "Fogo", "Gelo", "Grama", "Inseto", "Lutador", "Pedra", "Psíquico", "Sombrio", "Terra", "Venenoso", "Voador", "Água"]
+  floette: 5 imagens numeradas [1, 2, 3, 4, 6] x 1 formas ["Flor Eterna"]
+  greninja: 2 imagens numeradas [2, 3] x 1 formas ["Greninja do Ash"]
+  kyurem: 4 imagens numeradas [1, 2, 3, 4] x 2 formas ["Kyurem Branco", "Kyurem Preto"]
+  meowstic: 3 imagens numeradas [1, 2, 3] x 1 formas ["Meowstic Fêmea"]
+  minior: 7 imagens numeradas [7, 8, 9, 10, 11, 12, 13] x 1 formas ["Minior Forma Núcleo"]
+  necrozma: 4 imagens numeradas [1, 2, 3, 4] x 3 formas ["Necrozma Asas da Alvorada", "Necrozma Juba Crepúsculo", "Ultra Necrozma"]
+  ogerpon: 11 imagens numeradas [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] x 3 formas ["Ogerpon Máscara Alicerce", "Ogerpon Máscara Fornalha", "Ogerpon Máscara Nascente"]
+  raichu: 3 imagens numeradas [1, 2, 3] x 1 formas ["Raichu de Alola"]
+  slowbro: 2 imagens numeradas [1, 2] x 1 formas ["Slowbro de Galar"]
+  tatsugiri: 5 imagens numeradas [1, 2, 3, 4, 5] x 2 formas ["Tatsugiri Forma Caída", "Tatsugiri Forma Esticada"]
+  zygarde: 5 imagens numeradas [1, 2, 3, 4, 5] x 2 formas ["Zygarde Forma 50", "Zygarde Forma Completa"]
+
+== FORMAS NO JSON SEM IMAGEM NUMERADA (usam o sprite base) (5) ==
+  basculegion: formas ["Basculegion Fêmea"] sem imagem numerada
+  eternatus: formas ["Eternatus Eternamax"] sem imagem numerada
+  gourgeist: formas ["Tamanho Grande", "Tamanho Médio", "Tamanho Super"] sem imagem numerada
+  pumpkaboo: formas ["Tamanho Grande", "Tamanho Médio", "Tamanho Super"] sem imagem numerada
+  revavroom: formas ["Starmobile Caph", "Starmobile Navi", "Starmobile Ruchbah", "Starmobile Schedar", "Starmobile Segin"] sem imagem numerada

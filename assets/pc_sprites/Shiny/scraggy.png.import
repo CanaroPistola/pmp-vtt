@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://i0o8v0nmwrf8"
-path="res://.godot/imported/scraggy.png-62e5ada281e8ebe26efdf6759a521e94.ctex"
+uid="uid://81tvljrdqaw7"
+path="res://.godot/imported/SCRAGGY.png-21e794f1c3ebca2f5df673a5766a641e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/scraggy.png"
-dest_files=["res://.godot/imported/scraggy.png-62e5ada281e8ebe26efdf6759a521e94.ctex"]
+source_file="res://assets/pc_sprites/shiny/SCRAGGY.png"
+dest_files=["res://.godot/imported/SCRAGGY.png-21e794f1c3ebca2f5df673a5766a641e.ctex"]
 
 [params]
 

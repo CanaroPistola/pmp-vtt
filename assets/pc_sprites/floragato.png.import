@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cib5qmn56swrl"
-path="res://.godot/imported/floragato.png-bc9a768c718df573bb5b3bc778db5729.ctex"
+uid="uid://bibmji13vpacg"
+path="res://.godot/imported/FLORAGATO.png-57c3d4861ffd522326d8352a9d42c8c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/floragato.png"
-dest_files=["res://.godot/imported/floragato.png-bc9a768c718df573bb5b3bc778db5729.ctex"]
+source_file="res://assets/pc_sprites/FLORAGATO.png"
+dest_files=["res://.godot/imported/FLORAGATO.png-57c3d4861ffd522326d8352a9d42c8c3.ctex"]
 
 [params]
 

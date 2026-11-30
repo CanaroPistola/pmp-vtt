@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcch46mmg7ty0"
-path="res://.godot/imported/bisharp.png-4798e5a862bcda4d6eb6e2214493f049.ctex"
+uid="uid://dpyh8oltebync"
+path="res://.godot/imported/BISHARP.png-f9491708ce866df8fd771c989de809a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bisharp.png"
-dest_files=["res://.godot/imported/bisharp.png-4798e5a862bcda4d6eb6e2214493f049.ctex"]
+source_file="res://assets/pc_sprites/shiny/BISHARP.png"
+dest_files=["res://.godot/imported/BISHARP.png-f9491708ce866df8fd771c989de809a0.ctex"]
 
 [params]
 

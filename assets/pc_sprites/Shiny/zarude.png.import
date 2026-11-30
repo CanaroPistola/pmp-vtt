@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmvwqwviytm3p"
-path="res://.godot/imported/zarude.png-8a27fca6148ac28e47eb7eae093f5e6e.ctex"
+uid="uid://c0xh0n2y8ght0"
+path="res://.godot/imported/ZARUDE.png-0514eaf5808b79bfdb354a1bcdc19c3b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zarude.png"
-dest_files=["res://.godot/imported/zarude.png-8a27fca6148ac28e47eb7eae093f5e6e.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZARUDE.png"
+dest_files=["res://.godot/imported/ZARUDE.png-0514eaf5808b79bfdb354a1bcdc19c3b.ctex"]
 
 [params]
 

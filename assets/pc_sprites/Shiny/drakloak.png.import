@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fx2dxaxbxivt"
-path="res://.godot/imported/drakloak.png-bc4c95bbfcba37d0212c03d2e477a7e5.ctex"
+uid="uid://cs4k5s7h8fub"
+path="res://.godot/imported/DRAKLOAK.png-d88fbe0c266d78fc4f3eabd39434ee55.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/drakloak.png"
-dest_files=["res://.godot/imported/drakloak.png-bc4c95bbfcba37d0212c03d2e477a7e5.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRAKLOAK.png"
+dest_files=["res://.godot/imported/DRAKLOAK.png-d88fbe0c266d78fc4f3eabd39434ee55.ctex"]
 
 [params]
 

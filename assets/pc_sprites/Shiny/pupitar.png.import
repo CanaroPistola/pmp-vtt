@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4ci23u7r0qqr"
-path="res://.godot/imported/pupitar.png-678910f4821dd70f29013ab0f3d4bbaf.ctex"
+uid="uid://co3b1b0ssnqrq"
+path="res://.godot/imported/PUPITAR.png-0a0a86640afea5ab56d6305e58f16aff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pupitar.png"
-dest_files=["res://.godot/imported/pupitar.png-678910f4821dd70f29013ab0f3d4bbaf.ctex"]
+source_file="res://assets/pc_sprites/shiny/PUPITAR.png"
+dest_files=["res://.godot/imported/PUPITAR.png-0a0a86640afea5ab56d6305e58f16aff.ctex"]
 
 [params]
 

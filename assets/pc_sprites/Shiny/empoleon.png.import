@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cj122q4en3xnm"
-path="res://.godot/imported/empoleon.png-c70e4d2838723cda8929fe6786feebe4.ctex"
+uid="uid://do58n1ihhel70"
+path="res://.godot/imported/EMPOLEON.png-853192ddd4f19bca0ac8ab0564077918.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/empoleon.png"
-dest_files=["res://.godot/imported/empoleon.png-c70e4d2838723cda8929fe6786feebe4.ctex"]
+source_file="res://assets/pc_sprites/shiny/EMPOLEON.png"
+dest_files=["res://.godot/imported/EMPOLEON.png-853192ddd4f19bca0ac8ab0564077918.ctex"]
 
 [params]
 

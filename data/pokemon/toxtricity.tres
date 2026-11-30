@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bxdx70e3i0sa7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b8w1ako0sqq0o"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_burhe"]
 
@@ -9,6 +9,8 @@ display_name = "Toxtricity"
 id = "toxtricity"
 types = Array[int]([3, 7])
 sr = "11"
+size_category = "médio"
+size_meters = 1.6
 min_level = 8
 evolution_stage = 2
 armor_class = 15
@@ -50,7 +52,8 @@ variant_data = {
 "Toxtricity Forma Estridente": {
 "diff": {},
 "display_name": "Toxtricity Forma Estridente",
-"is_default": true
+"is_default": true,
+"original_species": "Toxtricity Forma Estridente"
 },
 "Toxtricity Forma Suave": {
 "diff": {
@@ -74,6 +77,7 @@ variant_data = {
 }
 },
 "display_name": "Toxtricity Forma Suave",
-"is_default": false
+"is_default": false,
+"original_species": "Toxtricity Forma Suave"
 }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ca30p3kjv1gom"
-path="res://.godot/imported/huntail.png-3600050e740f7225b452b8ed56987423.ctex"
+uid="uid://b0yaec8uvy4uc"
+path="res://.godot/imported/HUNTAIL.png-5f472b6553d58470ba48ac52a70c6bee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/huntail.png"
-dest_files=["res://.godot/imported/huntail.png-3600050e740f7225b452b8ed56987423.ctex"]
+source_file="res://assets/pc_sprites/HUNTAIL.png"
+dest_files=["res://.godot/imported/HUNTAIL.png-5f472b6553d58470ba48ac52a70c6bee.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d02t0rk76doll"
-path="res://.godot/imported/dewott.png-c48e11e223e8f706c53123b899748f82.ctex"
+uid="uid://d3ypm2oajo2em"
+path="res://.godot/imported/DEWOTT.png-77cf0fb672e6a2b685952b397fbd360b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dewott.png"
-dest_files=["res://.godot/imported/dewott.png-c48e11e223e8f706c53123b899748f82.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEWOTT.png"
+dest_files=["res://.godot/imported/DEWOTT.png-77cf0fb672e6a2b685952b397fbd360b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqei7gk5lkark"
-path="res://.godot/imported/nosepass.png-80ae4aa0b55c368173932d260bc3ab62.ctex"
+uid="uid://clsy8ny4y4gpn"
+path="res://.godot/imported/NOSEPASS.png-c27df1e4b882ac88a0dd020b0918e552.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/nosepass.png"
-dest_files=["res://.godot/imported/nosepass.png-80ae4aa0b55c368173932d260bc3ab62.ctex"]
+source_file="res://assets/pc_sprites/shiny/NOSEPASS.png"
+dest_files=["res://.godot/imported/NOSEPASS.png-c27df1e4b882ac88a0dd020b0918e552.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o6ojukgcku7t"
-path="res://.godot/imported/basculin.png-4dd9b02b9f6eb0285a90d95ef789bedd.ctex"
+uid="uid://dmt2aqpocjod6"
+path="res://.godot/imported/BASCULIN.png-aa7511f39a483f300725df8f3494d23b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/basculin.png"
-dest_files=["res://.godot/imported/basculin.png-4dd9b02b9f6eb0285a90d95ef789bedd.ctex"]
+source_file="res://assets/pc_sprites/shiny/BASCULIN.png"
+dest_files=["res://.godot/imported/BASCULIN.png-aa7511f39a483f300725df8f3494d23b.ctex"]
 
 [params]
 

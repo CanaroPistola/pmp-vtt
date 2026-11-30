@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hm20cniwtniu"
-path="res://.godot/imported/vaporeon.png-128fa9a93ccea2f7032408afe0394172.ctex"
+uid="uid://c0b7ey3nf2xnq"
+path="res://.godot/imported/VAPOREON.png-67118603628851debfee960841d3a317.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vaporeon.png"
-dest_files=["res://.godot/imported/vaporeon.png-128fa9a93ccea2f7032408afe0394172.ctex"]
+source_file="res://assets/pc_sprites/shiny/VAPOREON.png"
+dest_files=["res://.godot/imported/VAPOREON.png-67118603628851debfee960841d3a317.ctex"]
 
 [params]
 

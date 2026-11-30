@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfqtlxqvg881g"
-path="res://.godot/imported/charmeleon.png-762e8a965465d9816126c12d4b099f1a.ctex"
+uid="uid://bb1rf4u52gbur"
+path="res://.godot/imported/CHARMELEON.png-41ab3c2d5d6ff930f6814ab17c0d00a4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/charmeleon.png"
-dest_files=["res://.godot/imported/charmeleon.png-762e8a965465d9816126c12d4b099f1a.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHARMELEON.png"
+dest_files=["res://.godot/imported/CHARMELEON.png-41ab3c2d5d6ff930f6814ab17c0d00a4.ctex"]
 
 [params]
 

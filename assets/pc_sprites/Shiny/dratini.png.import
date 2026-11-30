@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cslhibmuo6jk"
-path="res://.godot/imported/dratini.png-c287b778b2815e3de113b626e29bb3e2.ctex"
+uid="uid://b0shc100smc65"
+path="res://.godot/imported/DRATINI.png-f054a14fbc5b4f8123a8e4b6f5731442.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dratini.png"
-dest_files=["res://.godot/imported/dratini.png-c287b778b2815e3de113b626e29bb3e2.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRATINI.png"
+dest_files=["res://.godot/imported/DRATINI.png-f054a14fbc5b4f8123a8e4b6f5731442.ctex"]
 
 [params]
 

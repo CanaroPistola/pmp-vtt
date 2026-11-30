@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://vkcxan7s0njo"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c1867u2721ttf"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_tauuv"]
 
@@ -9,6 +9,8 @@ display_name = "Maushold"
 id = "maushold"
 types = Array[int]([0])
 sr = "10"
+size_category = "miúdo"
+size_meters = 0.3
 min_level = 8
 evolution_stage = 2
 armor_class = 16
@@ -50,11 +52,13 @@ variant_data = {
 "Maushold Família de Quatro": {
 "diff": {},
 "display_name": "Maushold Família de Quatro",
-"is_default": true
+"is_default": true,
+"original_species": "Maushold Família de Quatro"
 },
 "Maushold Família de Três": {
 "diff": {},
 "display_name": "Maushold Família de Três",
-"is_default": false
+"is_default": false,
+"original_species": "Maushold Família de Três"
 }
 }

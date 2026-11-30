@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bd7lct2uo4amn"
-path="res://.godot/imported/zeraora.png-4d3d36a380b2053d44e12b1fe5ad9dff.ctex"
+uid="uid://bcrlcgnhukllb"
+path="res://.godot/imported/ZERAORA.png-3c18b7bd4d00b31fb9c3063323d756ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zeraora.png"
-dest_files=["res://.godot/imported/zeraora.png-4d3d36a380b2053d44e12b1fe5ad9dff.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZERAORA.png"
+dest_files=["res://.godot/imported/ZERAORA.png-3c18b7bd4d00b31fb9c3063323d756ec.ctex"]
 
 [params]
 

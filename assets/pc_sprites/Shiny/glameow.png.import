@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chjhg1abgvj6f"
-path="res://.godot/imported/glameow.png-260ad4cc9fed721a656935389280e680.ctex"
+uid="uid://cueplti3otoay"
+path="res://.godot/imported/GLAMEOW.png-cc1ac427fc0be5192f7971c4f114bdaa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/glameow.png"
-dest_files=["res://.godot/imported/glameow.png-260ad4cc9fed721a656935389280e680.ctex"]
+source_file="res://assets/pc_sprites/shiny/GLAMEOW.png"
+dest_files=["res://.godot/imported/GLAMEOW.png-cc1ac427fc0be5192f7971c4f114bdaa.ctex"]
 
 [params]
 

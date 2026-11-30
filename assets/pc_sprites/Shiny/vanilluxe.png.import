@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cft0nkwvp0fmc"
-path="res://.godot/imported/vanilluxe.png-f50c54ab15f0eabc34aca4ae02fb7527.ctex"
+uid="uid://c4tl0ogu2p6a1"
+path="res://.godot/imported/VANILLUXE.png-07c9c93c9f6d3fab3ddad4f20b363aba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/vanilluxe.png"
-dest_files=["res://.godot/imported/vanilluxe.png-f50c54ab15f0eabc34aca4ae02fb7527.ctex"]
+source_file="res://assets/pc_sprites/shiny/VANILLUXE.png"
+dest_files=["res://.godot/imported/VANILLUXE.png-07c9c93c9f6d3fab3ddad4f20b363aba.ctex"]
 
 [params]
 

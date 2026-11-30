@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bwam4m2ldhhuu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cmtjn65fueajf"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_ieg7v"]
 
@@ -9,6 +9,8 @@ display_name = "Ogerpon"
 id = "ogerpon"
 types = Array[int]([4])
 sr = "14"
+size_category = "médio"
+size_meters = 1.2
 min_level = 15
 evolution_stage = 1
 armor_class = 17
@@ -51,7 +53,8 @@ variant_data = {
 "types": [4, 12]
 },
 "display_name": "Ogerpon Máscara Alicerce",
-"is_default": false
+"is_default": false,
+"original_species": "Ogerpon Máscara Alicerce"
 },
 "Ogerpon Máscara Fornalha": {
 "diff": {
@@ -59,7 +62,8 @@ variant_data = {
 "types": [4, 1]
 },
 "display_name": "Ogerpon Máscara Fornalha",
-"is_default": false
+"is_default": false,
+"original_species": "Ogerpon Máscara Fornalha"
 },
 "Ogerpon Máscara Nascente": {
 "diff": {
@@ -67,11 +71,13 @@ variant_data = {
 "types": [4, 2]
 },
 "display_name": "Ogerpon Máscara Nascente",
-"is_default": false
+"is_default": false,
+"original_species": "Ogerpon Máscara Nascente"
 },
 "Ogerpon Máscara Turquesa": {
 "diff": {},
 "display_name": "Ogerpon Máscara Turquesa",
-"is_default": true
+"is_default": true,
+"original_species": "Ogerpon Máscara Turquesa"
 }
 }

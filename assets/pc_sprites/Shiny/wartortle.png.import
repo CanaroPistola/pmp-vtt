@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvn3j1nqgpq8r"
-path="res://.godot/imported/wartortle.png-b9ecb5acd88164bc234755ab2b4dffc3.ctex"
+uid="uid://bwr21u11t6e1l"
+path="res://.godot/imported/WARTORTLE.png-fec24b6f37392c897a87f2f21f227ecb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wartortle.png"
-dest_files=["res://.godot/imported/wartortle.png-b9ecb5acd88164bc234755ab2b4dffc3.ctex"]
+source_file="res://assets/pc_sprites/shiny/WARTORTLE.png"
+dest_files=["res://.godot/imported/WARTORTLE.png-fec24b6f37392c897a87f2f21f227ecb.ctex"]
 
 [params]
 

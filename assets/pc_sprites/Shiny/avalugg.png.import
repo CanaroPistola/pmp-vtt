@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvteb0xsaorlk"
-path="res://.godot/imported/avalugg.png-2be3648b76784096d87f949f093269f6.ctex"
+uid="uid://beog7puw4u4o6"
+path="res://.godot/imported/AVALUGG.png-efa389046ba1ada63dc5caa9b57f236c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/avalugg.png"
-dest_files=["res://.godot/imported/avalugg.png-2be3648b76784096d87f949f093269f6.ctex"]
+source_file="res://assets/pc_sprites/shiny/AVALUGG.png"
+dest_files=["res://.godot/imported/AVALUGG.png-efa389046ba1ada63dc5caa9b57f236c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwujfbd8a6ptp"
-path="res://.godot/imported/grovyle.png-c734e0795e558bc1ecbecf5bb7417a62.ctex"
+uid="uid://bido3vyfy75mi"
+path="res://.godot/imported/GROVYLE.png-89a8eb04b8c2a3ee54aaebd81cad0bb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grovyle.png"
-dest_files=["res://.godot/imported/grovyle.png-c734e0795e558bc1ecbecf5bb7417a62.ctex"]
+source_file="res://assets/pc_sprites/GROVYLE.png"
+dest_files=["res://.godot/imported/GROVYLE.png-89a8eb04b8c2a3ee54aaebd81cad0bb6.ctex"]
 
 [params]
 

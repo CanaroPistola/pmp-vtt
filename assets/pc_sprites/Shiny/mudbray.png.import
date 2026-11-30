@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvmmc5ucwbn8y"
-path="res://.godot/imported/mudbray.png-618155975ce884f3f4acc1ffaf1a214d.ctex"
+uid="uid://bbs6o4037p1de"
+path="res://.godot/imported/MUDBRAY.png-fbfa4f1d38023255e2cbb8f5ceef8f38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mudbray.png"
-dest_files=["res://.godot/imported/mudbray.png-618155975ce884f3f4acc1ffaf1a214d.ctex"]
+source_file="res://assets/pc_sprites/shiny/MUDBRAY.png"
+dest_files=["res://.godot/imported/MUDBRAY.png-fbfa4f1d38023255e2cbb8f5ceef8f38.ctex"]
 
 [params]
 

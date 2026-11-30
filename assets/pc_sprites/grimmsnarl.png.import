@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3pme7twm1tc7"
-path="res://.godot/imported/grimmsnarl.png-02f8623590054a011c373bd8769b40fe.ctex"
+uid="uid://sffu52dkbxj0"
+path="res://.godot/imported/GRIMMSNARL.png-544565dfe24a2c4329f541f65411ffcd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grimmsnarl.png"
-dest_files=["res://.godot/imported/grimmsnarl.png-02f8623590054a011c373bd8769b40fe.ctex"]
+source_file="res://assets/pc_sprites/GRIMMSNARL.png"
+dest_files=["res://.godot/imported/GRIMMSNARL.png-544565dfe24a2c4329f541f65411ffcd.ctex"]
 
 [params]
 

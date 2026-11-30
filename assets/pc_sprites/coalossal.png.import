@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1tem5ota8bjl"
-path="res://.godot/imported/coalossal.png-d3809c2c93a2a1ce76664ffdbc506eda.ctex"
+uid="uid://s5b3bn1k3wx4"
+path="res://.godot/imported/COALOSSAL.png-501be9fd397c91073d5dc76fc45530a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/coalossal.png"
-dest_files=["res://.godot/imported/coalossal.png-d3809c2c93a2a1ce76664ffdbc506eda.ctex"]
+source_file="res://assets/pc_sprites/COALOSSAL.png"
+dest_files=["res://.godot/imported/COALOSSAL.png-501be9fd397c91073d5dc76fc45530a6.ctex"]
 
 [params]
 

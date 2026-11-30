@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbq4jvk86g3vi"
-path="res://.godot/imported/grimer.png-00d7f8ed3056b9a7fa3e192dbf96e2c4.ctex"
+uid="uid://y6lipqk3f3ul"
+path="res://.godot/imported/GRIMER.png-a0e60fa191125e7669c5032586cabefd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/grimer.png"
-dest_files=["res://.godot/imported/grimer.png-00d7f8ed3056b9a7fa3e192dbf96e2c4.ctex"]
+source_file="res://assets/pc_sprites/shiny/GRIMER.png"
+dest_files=["res://.godot/imported/GRIMER.png-a0e60fa191125e7669c5032586cabefd.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bibtxj4a66wyu"
-path="res://.godot/imported/torracat.png-49178e12ba66aed85afff4ae11c11c06.ctex"
+uid="uid://cy58brulns5q3"
+path="res://.godot/imported/TORRACAT.png-584776cf3a413491dda16ad783f96e2e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/torracat.png"
-dest_files=["res://.godot/imported/torracat.png-49178e12ba66aed85afff4ae11c11c06.ctex"]
+source_file="res://assets/pc_sprites/TORRACAT.png"
+dest_files=["res://.godot/imported/TORRACAT.png-584776cf3a413491dda16ad783f96e2e.ctex"]
 
 [params]
 

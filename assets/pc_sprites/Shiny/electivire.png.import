@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dojhgy4sxcari"
-path="res://.godot/imported/electivire.png-cc568646bbde4979fe9ed2a2406ca147.ctex"
+uid="uid://mbigx0wjt4u3"
+path="res://.godot/imported/ELECTIVIRE.png-6dbe6dd96bcb08e3b65431ba2128a77e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/electivire.png"
-dest_files=["res://.godot/imported/electivire.png-cc568646bbde4979fe9ed2a2406ca147.ctex"]
+source_file="res://assets/pc_sprites/shiny/ELECTIVIRE.png"
+dest_files=["res://.godot/imported/ELECTIVIRE.png-6dbe6dd96bcb08e3b65431ba2128a77e.ctex"]
 
 [params]
 

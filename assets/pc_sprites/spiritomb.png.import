@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2pbhl4pfw06g"
-path="res://.godot/imported/spiritomb.png-425f5ac7d51610128a480cf913ea748e.ctex"
+uid="uid://qfca3te33rna"
+path="res://.godot/imported/SPIRITOMB.png-c895250a08041254fed754677577aba1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/spiritomb.png"
-dest_files=["res://.godot/imported/spiritomb.png-425f5ac7d51610128a480cf913ea748e.ctex"]
+source_file="res://assets/pc_sprites/SPIRITOMB.png"
+dest_files=["res://.godot/imported/SPIRITOMB.png-c895250a08041254fed754677577aba1.ctex"]
 
 [params]
 

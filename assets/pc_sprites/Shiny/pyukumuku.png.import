@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkmxpoj30wtsi"
-path="res://.godot/imported/pyukumuku.png-73d37d10817d56a3bdaae3adb9043e75.ctex"
+uid="uid://3csgf5wkig5i"
+path="res://.godot/imported/PYUKUMUKU.png-698d997f74fc8f2e8e70104e5cb1c61d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pyukumuku.png"
-dest_files=["res://.godot/imported/pyukumuku.png-73d37d10817d56a3bdaae3adb9043e75.ctex"]
+source_file="res://assets/pc_sprites/shiny/PYUKUMUKU.png"
+dest_files=["res://.godot/imported/PYUKUMUKU.png-698d997f74fc8f2e8e70104e5cb1c61d.ctex"]
 
 [params]
 

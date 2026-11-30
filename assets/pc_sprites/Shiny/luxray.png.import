@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ch6tmooedghks"
-path="res://.godot/imported/luxray.png-d67feb341a3d6dc19391da610a6ca438.ctex"
+uid="uid://ch8yaoan2r4nf"
+path="res://.godot/imported/LUXRAY.png-c88bc732837caebffccbdef7d91fab26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/luxray.png"
-dest_files=["res://.godot/imported/luxray.png-d67feb341a3d6dc19391da610a6ca438.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUXRAY.png"
+dest_files=["res://.godot/imported/LUXRAY.png-c88bc732837caebffccbdef7d91fab26.ctex"]
 
 [params]
 

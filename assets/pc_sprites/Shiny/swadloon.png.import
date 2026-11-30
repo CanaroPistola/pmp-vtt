@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cydeymsl8tcbt"
-path="res://.godot/imported/swadloon.png-374745339999afa5d22bc7a1c29e5ec8.ctex"
+uid="uid://cej2e7m67dl2v"
+path="res://.godot/imported/SWADLOON.png-6eacc9ab3577393268ae072e47e863a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swadloon.png"
-dest_files=["res://.godot/imported/swadloon.png-374745339999afa5d22bc7a1c29e5ec8.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWADLOON.png"
+dest_files=["res://.godot/imported/SWADLOON.png-6eacc9ab3577393268ae072e47e863a9.ctex"]
 
 [params]
 

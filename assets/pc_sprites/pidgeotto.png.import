@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn0w3vpe8tggn"
-path="res://.godot/imported/pidgeotto.png-094738abbb61b35c79d7a4c0ab400d25.ctex"
+uid="uid://dyrwssst34uuk"
+path="res://.godot/imported/PIDGEOTTO.png-d147e9f4aa4fb67644fd91366706027c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pidgeotto.png"
-dest_files=["res://.godot/imported/pidgeotto.png-094738abbb61b35c79d7a4c0ab400d25.ctex"]
+source_file="res://assets/pc_sprites/PIDGEOTTO.png"
+dest_files=["res://.godot/imported/PIDGEOTTO.png-d147e9f4aa4fb67644fd91366706027c.ctex"]
 
 [params]
 

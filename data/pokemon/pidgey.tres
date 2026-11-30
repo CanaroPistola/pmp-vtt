@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ceiq77kae6ij5"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bpyl1yl38gu1a"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pi1to"]
 
@@ -9,11 +9,14 @@ display_name = "Pidgey"
 id = "pidgey"
 types = Array[int]([0, 9])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 12
 hit_points = 16
 movement = {
-0: 6.0
+0: 6.0,
+3: 7.5
 }
 attributes = {
 0: 10,

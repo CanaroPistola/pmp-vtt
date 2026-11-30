@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://e6jemh4qhknj"
-path="res://.godot/imported/liepard.png-8360c7c26600eeafa0fb70fddabed04e.ctex"
+uid="uid://40qgyo4au7pw"
+path="res://.godot/imported/LIEPARD.png-4e967070553dc1e8edcab0869cc92eea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/liepard.png"
-dest_files=["res://.godot/imported/liepard.png-8360c7c26600eeafa0fb70fddabed04e.ctex"]
+source_file="res://assets/pc_sprites/shiny/LIEPARD.png"
+dest_files=["res://.godot/imported/LIEPARD.png-4e967070553dc1e8edcab0869cc92eea.ctex"]
 
 [params]
 

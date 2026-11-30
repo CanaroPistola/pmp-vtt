@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br11nb8l8e868"
-path="res://.godot/imported/mudsdale.png-3c6671eff5e40a05b51d6971bd14b559.ctex"
+uid="uid://bnx12gtk83cia"
+path="res://.godot/imported/MUDSDALE.png-3a5de09a901fd597e1971c5477eb9f87.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mudsdale.png"
-dest_files=["res://.godot/imported/mudsdale.png-3c6671eff5e40a05b51d6971bd14b559.ctex"]
+source_file="res://assets/pc_sprites/shiny/MUDSDALE.png"
+dest_files=["res://.godot/imported/MUDSDALE.png-3a5de09a901fd597e1971c5477eb9f87.ctex"]
 
 [params]
 

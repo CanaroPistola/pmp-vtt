@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdnhb6xene5r0"
-path="res://.godot/imported/yamper.png-607ed9393fff1ad346c33d73e5c2580b.ctex"
+uid="uid://ce0fi7l1c51d6"
+path="res://.godot/imported/YAMPER.png-a49261a1dae4510cd0dce45bb55e2481.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/yamper.png"
-dest_files=["res://.godot/imported/yamper.png-607ed9393fff1ad346c33d73e5c2580b.ctex"]
+source_file="res://assets/pc_sprites/shiny/YAMPER.png"
+dest_files=["res://.godot/imported/YAMPER.png-a49261a1dae4510cd0dce45bb55e2481.ctex"]
 
 [params]
 

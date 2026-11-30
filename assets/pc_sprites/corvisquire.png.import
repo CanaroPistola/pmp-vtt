@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kt3k4xxxwkkd"
-path="res://.godot/imported/corvisquire.png-d61eb3163739ecefeda2bff215aa9af4.ctex"
+uid="uid://bvm5xudy8j4uh"
+path="res://.godot/imported/CORVISQUIRE.png-935b5559074429a0cb8ecb8c54021be8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/corvisquire.png"
-dest_files=["res://.godot/imported/corvisquire.png-d61eb3163739ecefeda2bff215aa9af4.ctex"]
+source_file="res://assets/pc_sprites/CORVISQUIRE.png"
+dest_files=["res://.godot/imported/CORVISQUIRE.png-935b5559074429a0cb8ecb8c54021be8.ctex"]
 
 [params]
 

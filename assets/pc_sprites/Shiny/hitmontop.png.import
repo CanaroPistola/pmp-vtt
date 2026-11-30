@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b23vvx0g6kciw"
-path="res://.godot/imported/hitmontop.png-93d4677596cb133f52079ec7b0642ec8.ctex"
+uid="uid://cky7nq8fs8pwc"
+path="res://.godot/imported/HITMONTOP.png-41e7baea1ea907c4a4ed7d3b9cbbb346.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hitmontop.png"
-dest_files=["res://.godot/imported/hitmontop.png-93d4677596cb133f52079ec7b0642ec8.ctex"]
+source_file="res://assets/pc_sprites/shiny/HITMONTOP.png"
+dest_files=["res://.godot/imported/HITMONTOP.png-41e7baea1ea907c4a4ed7d3b9cbbb346.ctex"]
 
 [params]
 

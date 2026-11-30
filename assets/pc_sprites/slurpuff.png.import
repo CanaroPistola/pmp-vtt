@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj1vhhnk4qvfx"
-path="res://.godot/imported/slurpuff.png-c1934cf0234f0db5313d86f8d2532c0e.ctex"
+uid="uid://mch1lddhs5n7"
+path="res://.godot/imported/SLURPUFF.png-4d61f07f030197e376e810997d331e90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slurpuff.png"
-dest_files=["res://.godot/imported/slurpuff.png-c1934cf0234f0db5313d86f8d2532c0e.ctex"]
+source_file="res://assets/pc_sprites/SLURPUFF.png"
+dest_files=["res://.godot/imported/SLURPUFF.png-4d61f07f030197e376e810997d331e90.ctex"]
 
 [params]
 

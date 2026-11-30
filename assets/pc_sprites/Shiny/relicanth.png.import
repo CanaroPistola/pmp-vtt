@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7ofpfqijgeag"
-path="res://.godot/imported/relicanth.png-68bd3cf9b32a2822a8f8cd49d573fdbd.ctex"
+uid="uid://by3n6vn0d0141"
+path="res://.godot/imported/RELICANTH.png-5243bd654707dabe12131e910fe6841d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/relicanth.png"
-dest_files=["res://.godot/imported/relicanth.png-68bd3cf9b32a2822a8f8cd49d573fdbd.ctex"]
+source_file="res://assets/pc_sprites/shiny/RELICANTH.png"
+dest_files=["res://.godot/imported/RELICANTH.png-5243bd654707dabe12131e910fe6841d.ctex"]
 
 [params]
 

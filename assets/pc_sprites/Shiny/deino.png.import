@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6w2mvgo13gqn"
-path="res://.godot/imported/deino.png-2173dc953aac46a055c85527b7299ada.ctex"
+uid="uid://b8i4ghhqyo56f"
+path="res://.godot/imported/DEINO.png-0a01d4cf104d7205dda1779772950194.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/deino.png"
-dest_files=["res://.godot/imported/deino.png-2173dc953aac46a055c85527b7299ada.ctex"]
+source_file="res://assets/pc_sprites/shiny/DEINO.png"
+dest_files=["res://.godot/imported/DEINO.png-0a01d4cf104d7205dda1779772950194.ctex"]
 
 [params]
 

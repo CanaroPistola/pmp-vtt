@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bu7jkbmevf0a7"
-path="res://.godot/imported/solrock.png-7ef9c375825c81ca09fa6b11c21b3241.ctex"
+uid="uid://decoeapdsio07"
+path="res://.godot/imported/SOLROCK.png-fa25ced125980b3b7efefa479803af92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/solrock.png"
-dest_files=["res://.godot/imported/solrock.png-7ef9c375825c81ca09fa6b11c21b3241.ctex"]
+source_file="res://assets/pc_sprites/SOLROCK.png"
+dest_files=["res://.godot/imported/SOLROCK.png-fa25ced125980b3b7efefa479803af92.ctex"]
 
 [params]
 

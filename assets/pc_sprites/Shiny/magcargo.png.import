@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://438ck6uley12"
-path="res://.godot/imported/magcargo.png-b20cc38770b4f715c777f87574738a58.ctex"
+uid="uid://cs8gbx5y2g306"
+path="res://.godot/imported/MAGCARGO.png-20992df29c9bab6e7edcee02a2950d7a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magcargo.png"
-dest_files=["res://.godot/imported/magcargo.png-b20cc38770b4f715c777f87574738a58.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGCARGO.png"
+dest_files=["res://.godot/imported/MAGCARGO.png-20992df29c9bab6e7edcee02a2950d7a.ctex"]
 
 [params]
 

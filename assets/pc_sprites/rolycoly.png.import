@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpvje2qsr1ljn"
-path="res://.godot/imported/rolycoly.png-ea1ce8b244ea8595718bd637b478090c.ctex"
+uid="uid://deauk4jhimc3x"
+path="res://.godot/imported/ROLYCOLY.png-19d783fba3cfd48533d86df4837b26b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rolycoly.png"
-dest_files=["res://.godot/imported/rolycoly.png-ea1ce8b244ea8595718bd637b478090c.ctex"]
+source_file="res://assets/pc_sprites/ROLYCOLY.png"
+dest_files=["res://.godot/imported/ROLYCOLY.png-19d783fba3cfd48533d86df4837b26b7.ctex"]
 
 [params]
 

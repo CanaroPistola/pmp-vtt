@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://eksnkt2r0t3o"
-path="res://.godot/imported/flabebe.png-f4c88116a4d414d32c8c6131dc3e5363.ctex"
+uid="uid://bj12gnnytjv7h"
+path="res://.godot/imported/FLABEBE.png-0fbadf993812c32cc3194af9cf65a048.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/flabebe.png"
-dest_files=["res://.godot/imported/flabebe.png-f4c88116a4d414d32c8c6131dc3e5363.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLABEBE.png"
+dest_files=["res://.godot/imported/FLABEBE.png-0fbadf993812c32cc3194af9cf65a048.ctex"]
 
 [params]
 

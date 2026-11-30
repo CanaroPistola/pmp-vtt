@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://com3wy030ab07"
-path="res://.godot/imported/shiftry.png-eaf369e9b757cc19b1f45ee2b71e518b.ctex"
+uid="uid://cn2qpf3g1hqc1"
+path="res://.godot/imported/SHIFTRY.png-ac7a7ffb52681a99d3c8ae8e3423534d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shiftry.png"
-dest_files=["res://.godot/imported/shiftry.png-eaf369e9b757cc19b1f45ee2b71e518b.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHIFTRY.png"
+dest_files=["res://.godot/imported/SHIFTRY.png-ac7a7ffb52681a99d3c8ae8e3423534d.ctex"]
 
 [params]
 

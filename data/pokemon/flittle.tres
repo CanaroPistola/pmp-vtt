@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cw3y1unuwanlx"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cfkqogsw5sl1a"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_rymuj"]
 
@@ -9,6 +9,8 @@ display_name = "Flittle"
 id = "flittle"
 types = Array[int]([10])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.2
 evolution_stage = 1
 armor_class = 12
 hit_points = 15

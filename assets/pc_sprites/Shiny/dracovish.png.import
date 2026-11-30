@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbtmyvs1bhgwy"
-path="res://.godot/imported/dracovish.png-269cfa293e94b8601354a1dde25e25b5.ctex"
+uid="uid://djlox00hn1gba"
+path="res://.godot/imported/DRACOVISH.png-518bd15d0c0f1ebb04dd4d053b4fc517.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dracovish.png"
-dest_files=["res://.godot/imported/dracovish.png-269cfa293e94b8601354a1dde25e25b5.ctex"]
+source_file="res://assets/pc_sprites/shiny/DRACOVISH.png"
+dest_files=["res://.godot/imported/DRACOVISH.png-518bd15d0c0f1ebb04dd4d053b4fc517.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://donf1m1ee5snn"
-path="res://.godot/imported/scrafty.png-bbfaf0dd2bf0101fceec125918ef9b7a.ctex"
+uid="uid://t14npakit6u4"
+path="res://.godot/imported/SCRAFTY.png-a6957fd3ea55eeed135d99befddc8178.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/scrafty.png"
-dest_files=["res://.godot/imported/scrafty.png-bbfaf0dd2bf0101fceec125918ef9b7a.ctex"]
+source_file="res://assets/pc_sprites/SCRAFTY.png"
+dest_files=["res://.godot/imported/SCRAFTY.png-a6957fd3ea55eeed135d99befddc8178.ctex"]
 
 [params]
 

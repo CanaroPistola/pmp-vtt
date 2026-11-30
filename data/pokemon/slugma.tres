@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bxs12cukcgg5m"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://da8wplrj6q1rx"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_as0ys"]
 
@@ -9,6 +9,8 @@ display_name = "Slugma"
 id = "slugma"
 types = Array[int]([1])
 sr = "1/8"
+size_category = "pequeno"
+size_meters = 0.7
 evolution_stage = 1
 armor_class = 11
 hit_points = 18

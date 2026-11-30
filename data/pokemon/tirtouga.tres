@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://t6op7s4g3typ"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bgijygt6vssw"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_4qdu8"]
 
@@ -9,6 +9,8 @@ display_name = "Tirtouga"
 id = "tirtouga"
 types = Array[int]([2, 12])
 sr = "2"
+size_category = "pequeno"
+size_meters = 0.7
 evolution_stage = 1
 armor_class = 15
 hit_points = 17

@@ -139,10 +139,12 @@ func _spec_attr_bonus_for(attr: Constants.Attribute) -> int:
 		
 		vistas[id] = true
 
-		if Specializations.get_attribute_fixed(id) == attr:
+		var fixed_attr = int(Specializations.get_attribute_fixed(id))
+		if fixed_attr != -1 and fixed_attr == int(attr):
 			total += 1
 		
-		if slot.get("attribute", -1) == attr:
+		var chosen_attr = int(slot.get("attribute", -1))
+		if chosen_attr != -1 and chosen_attr == int(attr):
 			total += 1
 			
 	return total
@@ -266,7 +268,6 @@ func recalculate() -> void:
 	for t in _talent_entries():
 		match t["id"]:
 			"aumento_ca": ca_bonus += 1
-			"alerta": init_bonus += 5
 			"robusto": hp_bonus += 2 * level
 	armor_class = 10 + dex_mod + Regions.get_ac_bonus(region) + ca_bonus
 	initiative = dex_mod + init_bonus
@@ -400,10 +401,15 @@ func is_skill_from_specialization(skill: Constants.Skill) -> bool:
 		var id: String = slot.get("id", "")
 		if id.is_empty():
 			continue
-		if Specializations.get_skill_fixed(id) == skill:
+		
+		var fixed = int(Specializations.get_skill_fixed(id))
+		if fixed != -1 and fixed == int(skill):
 			return true
-		if slot.get("skill", -1) == skill:
+
+		var chosen = int(slot.get("skill", -1))
+		if chosen != -1 and chosen == int(skill):
 			return true
+			
 	return false
 
 ## Inventário. Array de {"id": String, "quantity": int}
@@ -476,24 +482,60 @@ func get_item_quantity(id: String) -> int:
 func has_item(id: String, quantity: int = 1) -> bool:
 	return get_item_quantity(id) >= quantity
 
-## Talentos escolhidos. Array de IDs de talentos.
+## Talentos escolhidos. Um dicionário por slot:
+##   {}                                           -> slot vazio
+##   {"id": String, "choices": Dictionary}        -> talento
+##   {"kind": "attribute", "points": {attr: int}} -> aumento de atributo (já somado em `attributes`)
 @export var talents: Array = []
 
+## Nível em que cada slot de talento é liberado (na ordem dos slots).
+const TALENT_SLOT_LEVELS := [4, 8, 12, 16, 19]
+## Pontos de atributo dados quando o slot é usado como aumento de atributo.
+const TALENT_ATTRIBUTE_POINTS := 2
+
+func is_talent_slot_unlocked(slot_index: int) -> bool:
+	if slot_index < 0 or slot_index >= TALENT_SLOT_LEVELS.size():
+		return false
+	return level >= TALENT_SLOT_LEVELS[slot_index]
+
 func set_talent(slot_index: int, id: String, choices: Dictionary = {}) -> void:
-	if not TrainersTalents.has_data(id):
+	if not TrainersTalents.has_data(id) or not is_talent_slot_unlocked(slot_index):
 		return
-		
-	while talents.size() <= slot_index:
-		talents.append({})
-		
+	_clear_talent_slot(slot_index)
 	talents[slot_index] = {"id": id, "choices": choices}
-	
+	_refresh_attributes()
+
+## Usa o slot como aumento de atributo: soma os pontos no valor BASE (o do LineEdit).
+## Guarda o que foi realmente aplicado (após o limite de 30) para poder desfazer.
+func set_talent_attribute_points(slot_index: int, points: Dictionary) -> void:
+	if not is_talent_slot_unlocked(slot_index):
+		return
+	_clear_talent_slot(slot_index)
+	var applied := {}
+	for attr in points:
+		var before: int = attributes.get(attr, 8)
+		var after := clampi(before + int(points[attr]), 0, 30)
+		attributes[attr] = after
+		if after != before:
+			applied[attr] = after - before
+	talents[slot_index] = {"kind": "attribute", "points": applied}
 	_refresh_attributes()
 
 func remove_talent(slot_index: int) -> void:
 	if slot_index >= 0 and slot_index < talents.size():
-		talents[slot_index] = {}
+		_clear_talent_slot(slot_index)
 		_refresh_attributes()
+
+## Esvazia o slot e devolve aos atributos os pontos que ele tinha dado.
+func _clear_talent_slot(slot_index: int) -> void:
+	while talents.size() <= slot_index:
+		talents.append({})
+	var old = talents[slot_index]
+	if old is Dictionary and old.get("kind", "") == "attribute":
+		var pts: Dictionary = old.get("points", {})
+		for attr in pts:
+			attributes[attr] = clampi(attributes.get(attr, 8) - int(pts[attr]), 0, 30)
+	talents[slot_index] = {}
 
 ## Retorna o tipo de Pokémon escolhido no talento "Mestre do Tipo",
 ## ou -1 se não tiver escolhido ou não tiver o talento.

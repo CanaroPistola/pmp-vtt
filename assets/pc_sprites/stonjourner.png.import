@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cib0at7aqmesx"
-path="res://.godot/imported/stonjourner.png-7d747b93cfd64dd5a27b06c1337d7b66.ctex"
+uid="uid://dw1yfl06hly1t"
+path="res://.godot/imported/STONJOURNER.png-591614c9aa6f2c35aa8fcc4d0d4ec39b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/stonjourner.png"
-dest_files=["res://.godot/imported/stonjourner.png-7d747b93cfd64dd5a27b06c1337d7b66.ctex"]
+source_file="res://assets/pc_sprites/STONJOURNER.png"
+dest_files=["res://.godot/imported/STONJOURNER.png-591614c9aa6f2c35aa8fcc4d0d4ec39b.ctex"]
 
 [params]
 

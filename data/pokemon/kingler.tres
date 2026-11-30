@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d2jjcnwlag2fu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bgw4c6w77q6h6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pg0bj"]
 
@@ -9,6 +9,7 @@ display_name = "Kingler"
 id = "kingler"
 types = Array[int]([2])
 sr = "8"
+size_category = "médio"
 min_level = 5
 evolution_stage = 2
 armor_class = 16

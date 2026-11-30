@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5q0576dpll3e"
-path="res://.godot/imported/primarina.png-f1ca233907c15b5d7c7baefb5651d26c.ctex"
+uid="uid://cd5pp8d5g6cd3"
+path="res://.godot/imported/PRIMARINA.png-f4a510231902835a7e5554f70f6b0d9a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/primarina.png"
-dest_files=["res://.godot/imported/primarina.png-f1ca233907c15b5d7c7baefb5651d26c.ctex"]
+source_file="res://assets/pc_sprites/PRIMARINA.png"
+dest_files=["res://.godot/imported/PRIMARINA.png-f4a510231902835a7e5554f70f6b0d9a.ctex"]
 
 [params]
 

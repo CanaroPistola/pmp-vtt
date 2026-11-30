@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvyk806d50paw"
-path="res://.godot/imported/aerodactyl.png-e2a6135a61219dd0baf97c7d0d095e04.ctex"
+uid="uid://bkmjwkfn1dmmb"
+path="res://.godot/imported/AERODACTYL.png-a4e41f408335961cc29399e1ecca28a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/aerodactyl.png"
-dest_files=["res://.godot/imported/aerodactyl.png-e2a6135a61219dd0baf97c7d0d095e04.ctex"]
+source_file="res://assets/pc_sprites/shiny/AERODACTYL.png"
+dest_files=["res://.godot/imported/AERODACTYL.png-a4e41f408335961cc29399e1ecca28a2.ctex"]
 
 [params]
 

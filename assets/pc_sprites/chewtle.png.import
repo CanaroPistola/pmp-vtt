@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs05cabh33mw7"
-path="res://.godot/imported/chewtle.png-e0933a6e4eda5316a6fc32bc7d6248b5.ctex"
+uid="uid://bkv01rhafgmgu"
+path="res://.godot/imported/CHEWTLE.png-ad37efb177c73b9508334b96efe9d99d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/chewtle.png"
-dest_files=["res://.godot/imported/chewtle.png-e0933a6e4eda5316a6fc32bc7d6248b5.ctex"]
+source_file="res://assets/pc_sprites/CHEWTLE.png"
+dest_files=["res://.godot/imported/CHEWTLE.png-ad37efb177c73b9508334b96efe9d99d.ctex"]
 
 [params]
 

@@ -1778,9 +1778,14 @@ static func get_ids_by_category(category_id: String) -> Array:
 			tm_ids.append("tm_" + str(num))
 		return tm_ids
 
-	# Senão, busca no DATA normal
+	# Se for "todos", junta o dicionário DATA com as TMs
 	if category_id == "todos":
-		return DATA.keys()
+		var all_ids = DATA.keys()
+		for num in TmData.get_all_numbers():
+			all_ids.append("tm_" + str(num))
+		return all_ids
+
+	# Senão, busca no DATA normal
 	var result := []
 	for id in DATA:
 		if DATA[id].get("category", "") == category_id:

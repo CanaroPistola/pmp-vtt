@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ciq4y3od48jiq"
-path="res://.godot/imported/mareep.png-428c9a7ed3977deac51941c88e5311c1.ctex"
+uid="uid://byruwislclum"
+path="res://.godot/imported/MAREEP.png-456bc7c4836eb3eae4c11583ff62bc41.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mareep.png"
-dest_files=["res://.godot/imported/mareep.png-428c9a7ed3977deac51941c88e5311c1.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAREEP.png"
+dest_files=["res://.godot/imported/MAREEP.png-456bc7c4836eb3eae4c11583ff62bc41.ctex"]
 
 [params]
 

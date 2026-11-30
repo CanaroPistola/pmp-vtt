@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://3xfhdwpfwqbr"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bgnykkl0wavyn"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_d8ff3"]
 
@@ -9,6 +9,8 @@ display_name = "Avalugg"
 id = "avalugg"
 types = Array[int]([5])
 sr = "13"
+size_category = "médio"
+size_meters = 2.0
 min_level = 8
 evolution_stage = 2
 armor_class = 20
@@ -54,7 +56,8 @@ variant_data = {
 }
 },
 "display_name": "Avalugg",
-"is_default": true
+"is_default": true,
+"original_species": "Avalugg"
 },
 "Avalugg de Hisui": {
 "diff": {
@@ -80,9 +83,12 @@ variant_data = {
 "starting_moves": ["Harden", "Powder Snow", "Rapid Spin", "Rock Slide", "Tackle", "Wide Guard"],
 "tms": ["tm_16", "tm_22", "tm_24", "tm_25", "tm_35", "tm_42", "tm_50", "tm_51", "tm_55", "tm_59", "tm_73", "tm_74", "tm_83", "tm_87", "tm_99", "tm_113", "tm_121", "tm_123", "tm_128", "tm_132", "tm_136", "tm_138", "tm_139", "tm_140", "tm_142", "tm_143", "tm_144", "tm_147", "tm_148", "tm_170", "tm_197", "tm_199", "tm_209", "tm_214", "tm_221", "tm_223", "tm_224", "tm_225", "tm_231", "tm_234", "tm_248", "tm_256", "tm_262", "tm_266", "tm_267", "tm_270", "tm_282", "tm_286", "tm_311"]
 },
+"size_category": "médio",
+"size_meters": 1.4,
 "types": [5, 12]
 },
 "display_name": "Avalugg de Hisui",
-"is_default": false
+"is_default": false,
+"original_species": "Avalugg de Hisui"
 }
 }

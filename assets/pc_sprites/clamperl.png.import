@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8frvl8ytjkrg"
-path="res://.godot/imported/clamperl.png-004ab72c34bc04709850485be45da961.ctex"
+uid="uid://bklsbf2u0trp7"
+path="res://.godot/imported/CLAMPERL.png-a62cdd770fc57c9723a1ae47a11bee74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/clamperl.png"
-dest_files=["res://.godot/imported/clamperl.png-004ab72c34bc04709850485be45da961.ctex"]
+source_file="res://assets/pc_sprites/CLAMPERL.png"
+dest_files=["res://.godot/imported/CLAMPERL.png-a62cdd770fc57c9723a1ae47a11bee74.ctex"]
 
 [params]
 

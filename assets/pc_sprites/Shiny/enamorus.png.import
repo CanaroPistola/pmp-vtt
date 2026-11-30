@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uc3xcpjpkej3"
-path="res://.godot/imported/enamorus.png-02a1c86df3c0475f30fd2ecb835173b2.ctex"
+uid="uid://cejp0ffcuvfge"
+path="res://.godot/imported/ENAMORUS.png-84166a00ab1e10154cb4c44ffdf05a1a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/enamorus.png"
-dest_files=["res://.godot/imported/enamorus.png-02a1c86df3c0475f30fd2ecb835173b2.ctex"]
+source_file="res://assets/pc_sprites/shiny/ENAMORUS.png"
+dest_files=["res://.godot/imported/ENAMORUS.png-84166a00ab1e10154cb4c44ffdf05a1a.ctex"]
 
 [params]
 

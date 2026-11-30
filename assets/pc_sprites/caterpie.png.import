@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://twrcct3nqu"
-path="res://.godot/imported/caterpie.png-d821f8d54709fdea45911d6891012cf0.ctex"
+uid="uid://f0ipoyj504km"
+path="res://.godot/imported/CATERPIE.png-a071267204be79a4086a6ac022a2a7dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/caterpie.png"
-dest_files=["res://.godot/imported/caterpie.png-d821f8d54709fdea45911d6891012cf0.ctex"]
+source_file="res://assets/pc_sprites/CATERPIE.png"
+dest_files=["res://.godot/imported/CATERPIE.png-a071267204be79a4086a6ac022a2a7dc.ctex"]
 
 [params]
 

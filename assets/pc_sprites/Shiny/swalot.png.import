@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhevp3qfa530y"
-path="res://.godot/imported/swalot.png-babd83c1c625d3d2765845f01835ad26.ctex"
+uid="uid://chkksr7c3kcu2"
+path="res://.godot/imported/SWALOT.png-de3d68c6fccc5f278f930c350b070597.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swalot.png"
-dest_files=["res://.godot/imported/swalot.png-babd83c1c625d3d2765845f01835ad26.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWALOT.png"
+dest_files=["res://.godot/imported/SWALOT.png-de3d68c6fccc5f278f930c350b070597.ctex"]
 
 [params]
 

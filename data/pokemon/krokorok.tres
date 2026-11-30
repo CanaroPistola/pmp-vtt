@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dvfi3k7o4cynx"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://88k4chh7sru0"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_ledcu"]
 
@@ -9,6 +9,8 @@ display_name = "Krokorok"
 id = "krokorok"
 types = Array[int]([8, 15])
 sr = "5"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 5
 evolution_stage = 2
 armor_class = 13
@@ -16,7 +18,8 @@ hit_points = 50
 hit_dice = "d8"
 movement = {
 0: 9.0,
-1: 6.0
+1: 6.0,
+4: 9.0
 }
 attributes = {
 0: 13,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ba2ttd5mlt05o"
-path="res://.godot/imported/claydol.png-1c56609a18af600dc71c7199343e6cf7.ctex"
+uid="uid://pahhi8r716v2"
+path="res://.godot/imported/CLAYDOL.png-62dddedac41c354dac5000c12beaa78e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/claydol.png"
-dest_files=["res://.godot/imported/claydol.png-1c56609a18af600dc71c7199343e6cf7.ctex"]
+source_file="res://assets/pc_sprites/shiny/CLAYDOL.png"
+dest_files=["res://.godot/imported/CLAYDOL.png-62dddedac41c354dac5000c12beaa78e.ctex"]
 
 [params]
 

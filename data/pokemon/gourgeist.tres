@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://btxl4w1orecgw"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b4ngmv48wyux6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_xnvg5"]
 
@@ -9,13 +9,16 @@ display_name = "Gourgeist"
 id = "gourgeist"
 types = Array[int]([13, 4])
 sr = "12"
+size_category = "pequeno"
+size_meters = 0.9
 min_level = 8
 evolution_stage = 2
 armor_class = 18
 hit_points = 84
 hit_dice = "d10"
 movement = {
-0: 7.5
+0: 7.5,
+3: 7.5
 }
 attributes = {
 0: 16,
@@ -56,7 +59,8 @@ variant_data = {
 }
 },
 "display_name": "Gourgeist Tamanho Grande",
-"is_default": false
+"is_default": false,
+"original_species": "Gourgeist Tamanho Grande"
 },
 "Tamanho Médio": {
 "diff": {
@@ -82,12 +86,14 @@ variant_data = {
 }
 },
 "display_name": "Gourgeist Tamanho Médio",
-"is_default": false
+"is_default": false,
+"original_species": "Gourgeist Tamanho Médio"
 },
 "Tamanho Pequeno": {
 "diff": {},
 "display_name": "Gourgeist Tamanho Pequeno",
-"is_default": true
+"is_default": true,
+"original_species": "Gourgeist Tamanho Pequeno"
 },
 "Tamanho Super": {
 "diff": {
@@ -97,6 +103,7 @@ variant_data = {
 }
 },
 "display_name": "Gourgeist Tamanho Super",
-"is_default": false
+"is_default": false,
+"original_species": "Gourgeist Tamanho Super"
 }
 }

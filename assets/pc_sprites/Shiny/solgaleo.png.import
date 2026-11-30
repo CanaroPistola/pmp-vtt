@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsmkb4ndnr6nm"
-path="res://.godot/imported/solgaleo.png-118be007c1d283ce700f9f40c99cd56f.ctex"
+uid="uid://bjjhdu4gfbphd"
+path="res://.godot/imported/SOLGALEO.png-70be451ee3138988a9d50511cf3a993f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/solgaleo.png"
-dest_files=["res://.godot/imported/solgaleo.png-118be007c1d283ce700f9f40c99cd56f.ctex"]
+source_file="res://assets/pc_sprites/shiny/SOLGALEO.png"
+dest_files=["res://.godot/imported/SOLGALEO.png-70be451ee3138988a9d50511cf3a993f.ctex"]
 
 [params]
 

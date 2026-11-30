@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnqlly8m047fb"
-path="res://.godot/imported/silicobra.png-cd98677780d298d1831a0fef59f35a09.ctex"
+uid="uid://ckieymu4kolom"
+path="res://.godot/imported/SILICOBRA.png-6e6f2bcb1a173be62356ab292ea6a23a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/silicobra.png"
-dest_files=["res://.godot/imported/silicobra.png-cd98677780d298d1831a0fef59f35a09.ctex"]
+source_file="res://assets/pc_sprites/shiny/SILICOBRA.png"
+dest_files=["res://.godot/imported/SILICOBRA.png-6e6f2bcb1a173be62356ab292ea6a23a.ctex"]
 
 [params]
 

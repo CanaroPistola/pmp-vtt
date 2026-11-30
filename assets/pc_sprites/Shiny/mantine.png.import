@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4cis35i4sh43"
-path="res://.godot/imported/mantine.png-17c8fb529137a5616ce3e5c979f6ce9a.ctex"
+uid="uid://ctwpg8indqxha"
+path="res://.godot/imported/MANTINE.png-929886d657322ca63929f1aaa475a6c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mantine.png"
-dest_files=["res://.godot/imported/mantine.png-17c8fb529137a5616ce3e5c979f6ce9a.ctex"]
+source_file="res://assets/pc_sprites/shiny/MANTINE.png"
+dest_files=["res://.godot/imported/MANTINE.png-929886d657322ca63929f1aaa475a6c3.ctex"]
 
 [params]
 

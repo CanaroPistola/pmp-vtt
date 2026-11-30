@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5n7lg6kf7pna"
-path="res://.godot/imported/ludicolo.png-f6dad60305ad5b3509e1d762c3946941.ctex"
+uid="uid://dpqdkk65bh4oj"
+path="res://.godot/imported/LUDICOLO.png-f5025388c3513724739272c28a4a8350.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ludicolo.png"
-dest_files=["res://.godot/imported/ludicolo.png-f6dad60305ad5b3509e1d762c3946941.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUDICOLO.png"
+dest_files=["res://.godot/imported/LUDICOLO.png-f5025388c3513724739272c28a4a8350.ctex"]
 
 [params]
 

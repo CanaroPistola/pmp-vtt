@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgveyx3stsplk"
-path="res://.godot/imported/boldore.png-3b5f18e468a775f46b709461d8f94b84.ctex"
+uid="uid://d2f845sxl54uv"
+path="res://.godot/imported/BOLDORE.png-12f1ed5ce5e37a170510f6da57f95131.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/boldore.png"
-dest_files=["res://.godot/imported/boldore.png-3b5f18e468a775f46b709461d8f94b84.ctex"]
+source_file="res://assets/pc_sprites/BOLDORE.png"
+dest_files=["res://.godot/imported/BOLDORE.png-12f1ed5ce5e37a170510f6da57f95131.ctex"]
 
 [params]
 

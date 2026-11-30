@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhqmohr0whj6n"
-path="res://.godot/imported/delibird.png-73454194ff2cf9515882014335e282f6.ctex"
+uid="uid://b6hfrbomn7awo"
+path="res://.godot/imported/DELIBIRD.png-262f6ad68826e1ff38749a698b536e12.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/delibird.png"
-dest_files=["res://.godot/imported/delibird.png-73454194ff2cf9515882014335e282f6.ctex"]
+source_file="res://assets/pc_sprites/shiny/DELIBIRD.png"
+dest_files=["res://.godot/imported/DELIBIRD.png-262f6ad68826e1ff38749a698b536e12.ctex"]
 
 [params]
 

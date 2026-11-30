@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wfka1ejpprde"
-path="res://.godot/imported/seismitoad.png-5d7dc18d8275c2c77dac25d53c5f41a8.ctex"
+uid="uid://d3cjd4bgk3mhj"
+path="res://.godot/imported/SEISMITOAD.png-42c5ff6b9109f42025bc923dd3210b3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/seismitoad.png"
-dest_files=["res://.godot/imported/seismitoad.png-5d7dc18d8275c2c77dac25d53c5f41a8.ctex"]
+source_file="res://assets/pc_sprites/SEISMITOAD.png"
+dest_files=["res://.godot/imported/SEISMITOAD.png-42c5ff6b9109f42025bc923dd3210b3e.ctex"]
 
 [params]
 

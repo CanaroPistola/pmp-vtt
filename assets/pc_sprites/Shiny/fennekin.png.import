@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buqpmvsbp22u8"
-path="res://.godot/imported/fennekin.png-6499ed77d0c8e26adaa5bc32db623ae0.ctex"
+uid="uid://bte8lpeqbdfje"
+path="res://.godot/imported/FENNEKIN.png-b8dbec68d30b89daea6e7950b9cefcef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/fennekin.png"
-dest_files=["res://.godot/imported/fennekin.png-6499ed77d0c8e26adaa5bc32db623ae0.ctex"]
+source_file="res://assets/pc_sprites/shiny/FENNEKIN.png"
+dest_files=["res://.godot/imported/FENNEKIN.png-b8dbec68d30b89daea6e7950b9cefcef.ctex"]
 
 [params]
 

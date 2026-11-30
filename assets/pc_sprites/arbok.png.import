@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rq6uwunmsxwr"
-path="res://.godot/imported/arbok.png-05587034399d876cfe172570182bd8bc.ctex"
+uid="uid://dtij1337fnib5"
+path="res://.godot/imported/ARBOK.png-16b033360c0bc07a4fd07ffb6fcbab71.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arbok.png"
-dest_files=["res://.godot/imported/arbok.png-05587034399d876cfe172570182bd8bc.ctex"]
+source_file="res://assets/pc_sprites/ARBOK.png"
+dest_files=["res://.godot/imported/ARBOK.png-16b033360c0bc07a4fd07ffb6fcbab71.ctex"]
 
 [params]
 

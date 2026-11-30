@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://f8msn4w2o0rv"
-path="res://.godot/imported/golett.png-aec15d8b5c28d1d48d30d1c8fcc99fb9.ctex"
+uid="uid://dexh72qwj0w4s"
+path="res://.godot/imported/GOLETT.png-956c21400133e73102cd760167b9ea86.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golett.png"
-dest_files=["res://.godot/imported/golett.png-aec15d8b5c28d1d48d30d1c8fcc99fb9.ctex"]
+source_file="res://assets/pc_sprites/GOLETT.png"
+dest_files=["res://.godot/imported/GOLETT.png-956c21400133e73102cd760167b9ea86.ctex"]
 
 [params]
 

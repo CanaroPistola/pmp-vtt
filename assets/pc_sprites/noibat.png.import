@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b410isq41wyi0"
-path="res://.godot/imported/noibat.png-f29bd9f10eeaf3abdf9e8a0c82d4c6e5.ctex"
+uid="uid://dplsb2vxngcbo"
+path="res://.godot/imported/NOIBAT.png-12e7be8842beac6fcf5bad7f1d4628e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/noibat.png"
-dest_files=["res://.godot/imported/noibat.png-f29bd9f10eeaf3abdf9e8a0c82d4c6e5.ctex"]
+source_file="res://assets/pc_sprites/NOIBAT.png"
+dest_files=["res://.godot/imported/NOIBAT.png-12e7be8842beac6fcf5bad7f1d4628e8.ctex"]
 
 [params]
 

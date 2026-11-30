@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bv7e6qv2io2lc"
-path="res://.godot/imported/zweilous.png-29006a2fde69df90624d11f88325e63e.ctex"
+uid="uid://b862s8a8lxku5"
+path="res://.godot/imported/ZWEILOUS.png-b680c8bc6376daa207291e57376284b5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zweilous.png"
-dest_files=["res://.godot/imported/zweilous.png-29006a2fde69df90624d11f88325e63e.ctex"]
+source_file="res://assets/pc_sprites/ZWEILOUS.png"
+dest_files=["res://.godot/imported/ZWEILOUS.png-b680c8bc6376daa207291e57376284b5.ctex"]
 
 [params]
 

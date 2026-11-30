@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cccroxw0ia6b4"
-path="res://.godot/imported/flapple.png-9700b6c7514e75d9dc41abb75a512032.ctex"
+uid="uid://bkqqmiqpyq27k"
+path="res://.godot/imported/FLAPPLE.png-42c947c18369a0245cf43145c6786bc1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/flapple.png"
-dest_files=["res://.godot/imported/flapple.png-9700b6c7514e75d9dc41abb75a512032.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLAPPLE.png"
+dest_files=["res://.godot/imported/FLAPPLE.png-42c947c18369a0245cf43145c6786bc1.ctex"]
 
 [params]
 

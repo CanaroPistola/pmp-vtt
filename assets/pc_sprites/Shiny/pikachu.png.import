@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4p8bv5hx415q"
-path="res://.godot/imported/pikachu.png-ce088f26ad5c0b5e96c3c04b1bce29fa.ctex"
+uid="uid://bqyvtg5s1waob"
+path="res://.godot/imported/PIKACHU.png-2b66624430e0f5bef24626c220a9aae1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pikachu.png"
-dest_files=["res://.godot/imported/pikachu.png-ce088f26ad5c0b5e96c3c04b1bce29fa.ctex"]
+source_file="res://assets/pc_sprites/shiny/PIKACHU.png"
+dest_files=["res://.godot/imported/PIKACHU.png-2b66624430e0f5bef24626c220a9aae1.ctex"]
 
 [params]
 

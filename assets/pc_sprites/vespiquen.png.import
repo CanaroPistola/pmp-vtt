@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b60f1kfv65eae"
-path="res://.godot/imported/vespiquen.png-2c98ef1aaa6004914127a715e31391d9.ctex"
+uid="uid://mweercjv7ce3"
+path="res://.godot/imported/VESPIQUEN.png-b8a0cb7eb0608149d9db26250025f71d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/vespiquen.png"
-dest_files=["res://.godot/imported/vespiquen.png-2c98ef1aaa6004914127a715e31391d9.ctex"]
+source_file="res://assets/pc_sprites/VESPIQUEN.png"
+dest_files=["res://.godot/imported/VESPIQUEN.png-b8a0cb7eb0608149d9db26250025f71d.ctex"]
 
 [params]
 

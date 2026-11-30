@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wd5qk5m4oe4y"
-path="res://.godot/imported/steelix.png-8fd25794eba66f9b75399b6d558f1617.ctex"
+uid="uid://by3bc6qo2w51t"
+path="res://.godot/imported/STEELIX.png-4b2e4d3140a457e16216d8ff6b5fe5e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/steelix.png"
-dest_files=["res://.godot/imported/steelix.png-8fd25794eba66f9b75399b6d558f1617.ctex"]
+source_file="res://assets/pc_sprites/STEELIX.png"
+dest_files=["res://.godot/imported/STEELIX.png-4b2e4d3140a457e16216d8ff6b5fe5e8.ctex"]
 
 [params]
 

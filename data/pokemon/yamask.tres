@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dlijgeilsjnxw"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://djrque28uodmo"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_m5eq1"]
 
@@ -9,9 +9,14 @@ display_name = "Yamask"
 id = "yamask"
 types = Array[int]([13])
 sr = "1"
+size_category = "miúdo"
+size_meters = 0.5
 evolution_stage = 1
 armor_class = 14
 hit_points = 17
+movement = {
+3: 7.5
+}
 attributes = {
 0: 11,
 1: 9,
@@ -50,7 +55,8 @@ variant_data = {
 "Yamask": {
 "diff": {},
 "display_name": "Yamask",
-"is_default": true
+"is_default": true,
+"original_species": "Yamask"
 },
 "Yamask de Galar": {
 "diff": {
@@ -78,6 +84,7 @@ variant_data = {
 "types": [8, 13]
 },
 "display_name": "Yamask de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Yamask de Galar"
 }
 }

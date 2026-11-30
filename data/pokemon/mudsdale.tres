@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://btan3vdvjb7y7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://pqkwm10a1ghr"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_3rc53"]
 
@@ -9,6 +9,8 @@ display_name = "Mudsdale"
 id = "mudsdale"
 types = Array[int]([8])
 sr = "10"
+size_category = "grande"
+size_meters = 2.5
 min_level = 5
 evolution_stage = 2
 armor_class = 16

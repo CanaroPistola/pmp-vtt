@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2jc2hjdyo8pq"
-path="res://.godot/imported/probopass.png-79bda108befa4af949093ce2cbef2340.ctex"
+uid="uid://w6to5v1e145t"
+path="res://.godot/imported/PROBOPASS.png-2d18fa59d8766b253a7cbce684b9df63.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/probopass.png"
-dest_files=["res://.godot/imported/probopass.png-79bda108befa4af949093ce2cbef2340.ctex"]
+source_file="res://assets/pc_sprites/PROBOPASS.png"
+dest_files=["res://.godot/imported/PROBOPASS.png-2d18fa59d8766b253a7cbce684b9df63.ctex"]
 
 [params]
 

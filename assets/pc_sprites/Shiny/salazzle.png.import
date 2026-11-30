@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l0q2nv6y5yjy"
-path="res://.godot/imported/salazzle.png-f6018efc72c06152a201acd73946c672.ctex"
+uid="uid://bb2f65i3ys4om"
+path="res://.godot/imported/SALAZZLE.png-ab4a1d5da49e4acb95f97e36782d4f8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/salazzle.png"
-dest_files=["res://.godot/imported/salazzle.png-f6018efc72c06152a201acd73946c672.ctex"]
+source_file="res://assets/pc_sprites/shiny/SALAZZLE.png"
+dest_files=["res://.godot/imported/SALAZZLE.png-ab4a1d5da49e4acb95f97e36782d4f8d.ctex"]
 
 [params]
 

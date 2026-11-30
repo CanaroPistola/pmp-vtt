@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqpjjyv0o63fd"
-path="res://.godot/imported/sandile.png-09b0fb982bcd401a32cdfe6ac2d85c2a.ctex"
+uid="uid://cawubykpl6ee3"
+path="res://.godot/imported/SANDILE.png-7013a490c4fa46b7296e8c346ff684c4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sandile.png"
-dest_files=["res://.godot/imported/sandile.png-09b0fb982bcd401a32cdfe6ac2d85c2a.ctex"]
+source_file="res://assets/pc_sprites/shiny/SANDILE.png"
+dest_files=["res://.godot/imported/SANDILE.png-7013a490c4fa46b7296e8c346ff684c4.ctex"]
 
 [params]
 

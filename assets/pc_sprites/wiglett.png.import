@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnae0e8bw03nv"
-path="res://.godot/imported/wiglett.png-694a793affd715daeebecd2cab673685.ctex"
+uid="uid://blf24lv2yjr6"
+path="res://.godot/imported/WIGLETT.png-4d93996e0033cba04cb902b991f170ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wiglett.png"
-dest_files=["res://.godot/imported/wiglett.png-694a793affd715daeebecd2cab673685.ctex"]
+source_file="res://assets/pc_sprites/WIGLETT.png"
+dest_files=["res://.godot/imported/WIGLETT.png-4d93996e0033cba04cb902b991f170ba.ctex"]
 
 [params]
 

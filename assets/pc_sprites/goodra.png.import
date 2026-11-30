@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://s3i8i1j5ku5t"
-path="res://.godot/imported/goodra.png-114878f00190737d4ba16a17277e5294.ctex"
+uid="uid://ch183mmktp20w"
+path="res://.godot/imported/GOODRA.png-792d9c3fa3323aa59ce5fdd67675a0db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/goodra.png"
-dest_files=["res://.godot/imported/goodra.png-114878f00190737d4ba16a17277e5294.ctex"]
+source_file="res://assets/pc_sprites/GOODRA.png"
+dest_files=["res://.godot/imported/GOODRA.png-792d9c3fa3323aa59ce5fdd67675a0db.ctex"]
 
 [params]
 

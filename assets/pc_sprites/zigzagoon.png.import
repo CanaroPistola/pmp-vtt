@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbnjjbe5umk0f"
-path="res://.godot/imported/zigzagoon.png-1f69c4fd8f3fbb536d93308d757afac6.ctex"
+uid="uid://d3l5h47haci4k"
+path="res://.godot/imported/ZIGZAGOON.png-e117c0b48d021d0340cd81377b302112.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zigzagoon.png"
-dest_files=["res://.godot/imported/zigzagoon.png-1f69c4fd8f3fbb536d93308d757afac6.ctex"]
+source_file="res://assets/pc_sprites/ZIGZAGOON.png"
+dest_files=["res://.godot/imported/ZIGZAGOON.png-e117c0b48d021d0340cd81377b302112.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfejutivajja4"
-path="res://.godot/imported/latias.png-1e00df90aac326d720e5a231e98fa004.ctex"
+uid="uid://c5dhxgumgiaa1"
+path="res://.godot/imported/LATIAS.png-5fa182c2bdbd679e865b1275580537ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/latias.png"
-dest_files=["res://.godot/imported/latias.png-1e00df90aac326d720e5a231e98fa004.ctex"]
+source_file="res://assets/pc_sprites/LATIAS.png"
+dest_files=["res://.godot/imported/LATIAS.png-5fa182c2bdbd679e865b1275580537ff.ctex"]
 
 [params]
 

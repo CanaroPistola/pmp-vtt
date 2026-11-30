@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1marn0vprco3"
-path="res://.godot/imported/sirfetchd.png-2a7fac1d9464880f587e42102c8fbfe3.ctex"
+uid="uid://rop4mkr0degv"
+path="res://.godot/imported/SIRFETCHD.png-214d13b6d2600d7f3b9e34089ee16b33.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sirfetchd.png"
-dest_files=["res://.godot/imported/sirfetchd.png-2a7fac1d9464880f587e42102c8fbfe3.ctex"]
+source_file="res://assets/pc_sprites/shiny/SIRFETCHD.png"
+dest_files=["res://.godot/imported/SIRFETCHD.png-214d13b6d2600d7f3b9e34089ee16b33.ctex"]
 
 [params]
 

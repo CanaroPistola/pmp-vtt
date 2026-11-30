@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6y674ovrju4p"
-path="res://.godot/imported/toedscool.png-db1e294e4a3ab98434da850073544272.ctex"
+uid="uid://b1ew1s4i3aywm"
+path="res://.godot/imported/TOEDSCOOL.png-988365a6e027138d0083c1086810d629.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/toedscool.png"
-dest_files=["res://.godot/imported/toedscool.png-db1e294e4a3ab98434da850073544272.ctex"]
+source_file="res://assets/pc_sprites/TOEDSCOOL.png"
+dest_files=["res://.godot/imported/TOEDSCOOL.png-988365a6e027138d0083c1086810d629.ctex"]
 
 [params]
 

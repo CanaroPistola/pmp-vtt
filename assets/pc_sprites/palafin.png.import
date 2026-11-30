@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxt2buyyygho3"
-path="res://.godot/imported/palafin.png-2f796a1be4284cfaf39276a164d81487.ctex"
+uid="uid://d2aubfujlwhs5"
+path="res://.godot/imported/PALAFIN.png-7dc777bbe708d691499efcd4b7dc184f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/palafin.png"
-dest_files=["res://.godot/imported/palafin.png-2f796a1be4284cfaf39276a164d81487.ctex"]
+source_file="res://assets/pc_sprites/PALAFIN.png"
+dest_files=["res://.godot/imported/PALAFIN.png-7dc777bbe708d691499efcd4b7dc184f.ctex"]
 
 [params]
 

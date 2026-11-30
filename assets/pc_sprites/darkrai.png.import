@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2g6hb0cxd3em"
-path="res://.godot/imported/darkrai.png-ef05caef51987cd41dc1e94c2549fb82.ctex"
+uid="uid://uf3s4ebjt7xw"
+path="res://.godot/imported/DARKRAI.png-e33b9385a06f16f233dc49d5141196e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/darkrai.png"
-dest_files=["res://.godot/imported/darkrai.png-ef05caef51987cd41dc1e94c2549fb82.ctex"]
+source_file="res://assets/pc_sprites/DARKRAI.png"
+dest_files=["res://.godot/imported/DARKRAI.png-e33b9385a06f16f233dc49d5141196e1.ctex"]
 
 [params]
 

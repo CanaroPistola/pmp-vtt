@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw5v51lfgwcdt"
-path="res://.godot/imported/joltik.png-8fd8811b5e79074b3a7e94bc347a67d9.ctex"
+uid="uid://dyxb2ajxxgxar"
+path="res://.godot/imported/JOLTIK.png-2e8771eac1e00941407c9b01a7da8db3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/joltik.png"
-dest_files=["res://.godot/imported/joltik.png-8fd8811b5e79074b3a7e94bc347a67d9.ctex"]
+source_file="res://assets/pc_sprites/shiny/JOLTIK.png"
+dest_files=["res://.godot/imported/JOLTIK.png-2e8771eac1e00941407c9b01a7da8db3.ctex"]
 
 [params]
 

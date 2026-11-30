@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckw3desqsfw1o"
-path="res://.godot/imported/fraxure.png-755467fe08bc72beb1a72dc1189733a5.ctex"
+uid="uid://pf4vy6idoefq"
+path="res://.godot/imported/FRAXURE.png-2c4fbdb4c81016de0b8b64a9223dcdf1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/fraxure.png"
-dest_files=["res://.godot/imported/fraxure.png-755467fe08bc72beb1a72dc1189733a5.ctex"]
+source_file="res://assets/pc_sprites/shiny/FRAXURE.png"
+dest_files=["res://.godot/imported/FRAXURE.png-2c4fbdb4c81016de0b8b64a9223dcdf1.ctex"]
 
 [params]
 

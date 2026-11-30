@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqcsvang87t36"
-path="res://.godot/imported/overqwil.png-d2544044f8d0382886d862fd1439d636.ctex"
+uid="uid://dpk6do5lhs1o0"
+path="res://.godot/imported/OVERQWIL.png-a0854c438345b48d0d766d3aa9629ac3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/overqwil.png"
-dest_files=["res://.godot/imported/overqwil.png-d2544044f8d0382886d862fd1439d636.ctex"]
+source_file="res://assets/pc_sprites/OVERQWIL.png"
+dest_files=["res://.godot/imported/OVERQWIL.png-a0854c438345b48d0d766d3aa9629ac3.ctex"]
 
 [params]
 

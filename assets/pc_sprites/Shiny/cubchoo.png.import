@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ohbbcgk2alik"
-path="res://.godot/imported/cubchoo.png-967c7041044fc1a5e65ab3c8cc4a2f20.ctex"
+uid="uid://blkoog23s5nhx"
+path="res://.godot/imported/CUBCHOO.png-5c793a0431820a283e53cf65107bfd72.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cubchoo.png"
-dest_files=["res://.godot/imported/cubchoo.png-967c7041044fc1a5e65ab3c8cc4a2f20.ctex"]
+source_file="res://assets/pc_sprites/shiny/CUBCHOO.png"
+dest_files=["res://.godot/imported/CUBCHOO.png-5c793a0431820a283e53cf65107bfd72.ctex"]
 
 [params]
 

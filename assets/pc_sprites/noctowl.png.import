@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://833iycnyujxm"
-path="res://.godot/imported/noctowl.png-ec7d38848bd8ae518f4b6f1acf13ee0b.ctex"
+uid="uid://dgrehxmx8coo3"
+path="res://.godot/imported/NOCTOWL.png-339fb3f1bf7f4b263f95b21c24eb19df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/noctowl.png"
-dest_files=["res://.godot/imported/noctowl.png-ec7d38848bd8ae518f4b6f1acf13ee0b.ctex"]
+source_file="res://assets/pc_sprites/NOCTOWL.png"
+dest_files=["res://.godot/imported/NOCTOWL.png-339fb3f1bf7f4b263f95b21c24eb19df.ctex"]
 
 [params]
 

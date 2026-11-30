@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b87s0wmfsihyy"
-path="res://.godot/imported/floatzel.png-b8ee4f2648b5fe25d6725531973c9580.ctex"
+uid="uid://cjghvikrwnb3v"
+path="res://.godot/imported/FLOATZEL.png-be7a55a5852229d2a830c6cc640d623d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/floatzel.png"
-dest_files=["res://.godot/imported/floatzel.png-b8ee4f2648b5fe25d6725531973c9580.ctex"]
+source_file="res://assets/pc_sprites/FLOATZEL.png"
+dest_files=["res://.godot/imported/FLOATZEL.png-be7a55a5852229d2a830c6cc640d623d.ctex"]
 
 [params]
 

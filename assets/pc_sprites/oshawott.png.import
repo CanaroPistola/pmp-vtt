@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvowvv055ifrx"
-path="res://.godot/imported/oshawott.png-faa5046bbe0a3b6b3472efe84ab84366.ctex"
+uid="uid://dsuoidt6y1ift"
+path="res://.godot/imported/OSHAWOTT.png-6e7a430903c69d083d6908743df90a32.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/oshawott.png"
-dest_files=["res://.godot/imported/oshawott.png-faa5046bbe0a3b6b3472efe84ab84366.ctex"]
+source_file="res://assets/pc_sprites/OSHAWOTT.png"
+dest_files=["res://.godot/imported/OSHAWOTT.png-6e7a430903c69d083d6908743df90a32.ctex"]
 
 [params]
 

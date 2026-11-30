@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crfb040l6prh4"
-path="res://.godot/imported/magearna.png-6d6968d2e07a662011edc871c2329fb4.ctex"
+uid="uid://b8gyb35ersc8g"
+path="res://.godot/imported/MAGEARNA.png-a239ba746863dfd275c8dcaeac8fc250.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/magearna.png"
-dest_files=["res://.godot/imported/magearna.png-6d6968d2e07a662011edc871c2329fb4.ctex"]
+source_file="res://assets/pc_sprites/MAGEARNA.png"
+dest_files=["res://.godot/imported/MAGEARNA.png-a239ba746863dfd275c8dcaeac8fc250.ctex"]
 
 [params]
 

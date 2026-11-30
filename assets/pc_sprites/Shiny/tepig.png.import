@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvgg3qsoi5wor"
-path="res://.godot/imported/tepig.png-3f0199db9ba572b13bd60b4947e52a55.ctex"
+uid="uid://bhfok22ywlbnc"
+path="res://.godot/imported/TEPIG.png-2aa257cd6554e2cee7f62fca66a29f4d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tepig.png"
-dest_files=["res://.godot/imported/tepig.png-3f0199db9ba572b13bd60b4947e52a55.ctex"]
+source_file="res://assets/pc_sprites/shiny/TEPIG.png"
+dest_files=["res://.godot/imported/TEPIG.png-2aa257cd6554e2cee7f62fca66a29f4d.ctex"]
 
 [params]
 

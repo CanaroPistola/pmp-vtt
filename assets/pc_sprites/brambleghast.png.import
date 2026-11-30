@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7gb4gwvtusk"
-path="res://.godot/imported/brambleghast.png-027d6ce353dc0af1effe98be66b6973e.ctex"
+uid="uid://c1yow0uwk7chw"
+path="res://.godot/imported/BRAMBLEGHAST.png-bfa5e648b7bb7326c5d058af386669fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/brambleghast.png"
-dest_files=["res://.godot/imported/brambleghast.png-027d6ce353dc0af1effe98be66b6973e.ctex"]
+source_file="res://assets/pc_sprites/BRAMBLEGHAST.png"
+dest_files=["res://.godot/imported/BRAMBLEGHAST.png-bfa5e648b7bb7326c5d058af386669fe.ctex"]
 
 [params]
 

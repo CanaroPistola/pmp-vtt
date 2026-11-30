@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cl8j11ig87avr"
-path="res://.godot/imported/cacnea.png-e290427e313c94d1e29b2b5de78dae8e.ctex"
+uid="uid://5i0rp7wibjqg"
+path="res://.godot/imported/CACNEA.png-36531a3efbca9e9cf5a924781fbbf967.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cacnea.png"
-dest_files=["res://.godot/imported/cacnea.png-e290427e313c94d1e29b2b5de78dae8e.ctex"]
+source_file="res://assets/pc_sprites/shiny/CACNEA.png"
+dest_files=["res://.godot/imported/CACNEA.png-36531a3efbca9e9cf5a924781fbbf967.ctex"]
 
 [params]
 

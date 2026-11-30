@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsvhat63m3jnh"
-path="res://.godot/imported/pignite.png-6d14dcd6e03ec6a42c9b9c772a65eb6b.ctex"
+uid="uid://u6cjcwbtw7pi"
+path="res://.godot/imported/PIGNITE.png-9bc4fe2e8811b87f7d1a9a69aac32459.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pignite.png"
-dest_files=["res://.godot/imported/pignite.png-6d14dcd6e03ec6a42c9b9c772a65eb6b.ctex"]
+source_file="res://assets/pc_sprites/shiny/PIGNITE.png"
+dest_files=["res://.godot/imported/PIGNITE.png-9bc4fe2e8811b87f7d1a9a69aac32459.ctex"]
 
 [params]
 

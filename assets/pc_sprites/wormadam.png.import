@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vdjfo31uu3u7"
-path="res://.godot/imported/wormadam.png-604ac1a1979e88402ea075e964758093.ctex"
+uid="uid://bnlbolpyd65ej"
+path="res://.godot/imported/WORMADAM.png-cfd9aadf664927bea8142506cb3e32a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wormadam.png"
-dest_files=["res://.godot/imported/wormadam.png-604ac1a1979e88402ea075e964758093.ctex"]
+source_file="res://assets/pc_sprites/WORMADAM.png"
+dest_files=["res://.godot/imported/WORMADAM.png-cfd9aadf664927bea8142506cb3e32a2.ctex"]
 
 [params]
 

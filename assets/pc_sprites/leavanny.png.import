@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqd1wt57ayrvn"
-path="res://.godot/imported/leavanny.png-bee954a2807b54c75d9aafe4f5ecaadc.ctex"
+uid="uid://8q7vpyerhi11"
+path="res://.godot/imported/LEAVANNY.png-fff3a12409e23de04b9ce9fb7ee926c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/leavanny.png"
-dest_files=["res://.godot/imported/leavanny.png-bee954a2807b54c75d9aafe4f5ecaadc.ctex"]
+source_file="res://assets/pc_sprites/LEAVANNY.png"
+dest_files=["res://.godot/imported/LEAVANNY.png-fff3a12409e23de04b9ce9fb7ee926c9.ctex"]
 
 [params]
 

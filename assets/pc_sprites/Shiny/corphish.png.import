@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuhws8nnr06rx"
-path="res://.godot/imported/corphish.png-b67364538d5aa2696e54fb76fbdd07fc.ctex"
+uid="uid://nmm71fmu4dah"
+path="res://.godot/imported/CORPHISH.png-ce1529e38a1fe54a6026ad2886716a95.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/corphish.png"
-dest_files=["res://.godot/imported/corphish.png-b67364538d5aa2696e54fb76fbdd07fc.ctex"]
+source_file="res://assets/pc_sprites/shiny/CORPHISH.png"
+dest_files=["res://.godot/imported/CORPHISH.png-ce1529e38a1fe54a6026ad2886716a95.ctex"]
 
 [params]
 

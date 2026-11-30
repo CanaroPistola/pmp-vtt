@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c8jtyq77xmbap"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://2230h4mx6wjj"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_a80br"]
 
@@ -9,6 +9,8 @@ display_name = "Simisage"
 id = "simisage"
 types = Array[int]([4])
 sr = "10"
+size_category = "pequeno"
+size_meters = 1.1
 min_level = 8
 evolution_stage = 2
 armor_class = 15

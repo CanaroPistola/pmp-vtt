@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6rumii7y8o76"
-path="res://.godot/imported/bouffalant.png-ea1b8a718f1254428d4d60291d1aec2a.ctex"
+uid="uid://ub3hqui802ou"
+path="res://.godot/imported/BOUFFALANT.png-64ec56713095d0e532f48c0c183377aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bouffalant.png"
-dest_files=["res://.godot/imported/bouffalant.png-ea1b8a718f1254428d4d60291d1aec2a.ctex"]
+source_file="res://assets/pc_sprites/shiny/BOUFFALANT.png"
+dest_files=["res://.godot/imported/BOUFFALANT.png-64ec56713095d0e532f48c0c183377aa.ctex"]
 
 [params]
 

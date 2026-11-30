@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://qg41dpn3v60l"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dg75i4wsroaew"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_fmv1l"]
 
@@ -9,6 +9,8 @@ display_name = "Gimmighoul"
 id = "gimmighoul"
 types = Array[int]([13])
 sr = "1"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 14
 hit_points = 18
@@ -44,10 +46,13 @@ variant_data = {
 "movement": {
 0: 9.0
 },
+"size_category": "miúdo",
+"size_meters": 0.1,
 "skills": [6, 15]
 },
 "display_name": "Gimmighoul Forma Andarilha",
-"is_default": false
+"is_default": false,
+"original_species": "Gimmighoul Forma Andarilha"
 },
 "Gimmighoul Forma Baú": {
 "diff": {
@@ -56,6 +61,7 @@ variant_data = {
 }
 },
 "display_name": "Gimmighoul Forma Baú",
-"is_default": true
+"is_default": true,
+"original_species": "Gimmighoul Forma Baú"
 }
 }

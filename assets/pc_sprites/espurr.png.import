@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjdv8y11g43rs"
-path="res://.godot/imported/espurr.png-912395dbc958514a28f09df1c96f6525.ctex"
+uid="uid://b4qhtgmgnudsc"
+path="res://.godot/imported/ESPURR.png-e87dab1cc6191a02adc590d1c7bc4915.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/espurr.png"
-dest_files=["res://.godot/imported/espurr.png-912395dbc958514a28f09df1c96f6525.ctex"]
+source_file="res://assets/pc_sprites/ESPURR.png"
+dest_files=["res://.godot/imported/ESPURR.png-e87dab1cc6191a02adc590d1c7bc4915.ctex"]
 
 [params]
 

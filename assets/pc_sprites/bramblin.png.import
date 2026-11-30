@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0dj561b5jiek"
-path="res://.godot/imported/bramblin.png-2bb5dd59f9a4eab98c8956320e7d878d.ctex"
+uid="uid://8yjycpk8pyih"
+path="res://.godot/imported/BRAMBLIN.png-96c73164ce9c10edae6495121e1f9ffc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bramblin.png"
-dest_files=["res://.godot/imported/bramblin.png-2bb5dd59f9a4eab98c8956320e7d878d.ctex"]
+source_file="res://assets/pc_sprites/BRAMBLIN.png"
+dest_files=["res://.godot/imported/BRAMBLIN.png-96c73164ce9c10edae6495121e1f9ffc.ctex"]
 
 [params]
 

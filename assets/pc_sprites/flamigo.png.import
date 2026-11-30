@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pmfbmwcv4jh3"
-path="res://.godot/imported/flamigo.png-e610734f30f547c6feff660c2414fedc.ctex"
+uid="uid://ch3i2jrv7c5d"
+path="res://.godot/imported/FLAMIGO.png-c4ed1bf3d399f463cd93e82cc6f86e77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/flamigo.png"
-dest_files=["res://.godot/imported/flamigo.png-e610734f30f547c6feff660c2414fedc.ctex"]
+source_file="res://assets/pc_sprites/FLAMIGO.png"
+dest_files=["res://.godot/imported/FLAMIGO.png-c4ed1bf3d399f463cd93e82cc6f86e77.ctex"]
 
 [params]
 

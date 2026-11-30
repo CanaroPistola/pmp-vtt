@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://02171u1r5doc"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dkp2u457da32t"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_kxrqc"]
 
@@ -9,6 +9,8 @@ display_name = "Overqwil"
 id = "overqwil"
 types = Array[int]([15, 7])
 sr = "11"
+size_category = "grande"
+size_meters = 2.5
 min_level = 8
 evolution_stage = 2
 armor_class = 16

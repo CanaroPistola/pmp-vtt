@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://caxa28f8crfig"
-path="res://.godot/imported/varoom.png-f227b6c67eaa172e45f7f523c3915937.ctex"
+uid="uid://ckt7q86bw886b"
+path="res://.godot/imported/VAROOM.png-158b0e12dece45b0c6ea45a17dd969c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/varoom.png"
-dest_files=["res://.godot/imported/varoom.png-f227b6c67eaa172e45f7f523c3915937.ctex"]
+source_file="res://assets/pc_sprites/VAROOM.png"
+dest_files=["res://.godot/imported/VAROOM.png-158b0e12dece45b0c6ea45a17dd969c2.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5h8vssfyvay0"
-path="res://.godot/imported/shinx.png-5d879e79158d3bc52ee8439e930c00b0.ctex"
+uid="uid://dq6sfqusxanos"
+path="res://.godot/imported/SHINX.png-5cbd806498950a31847f174cd518308b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shinx.png"
-dest_files=["res://.godot/imported/shinx.png-5d879e79158d3bc52ee8439e930c00b0.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHINX.png"
+dest_files=["res://.godot/imported/SHINX.png-5cbd806498950a31847f174cd518308b.ctex"]
 
 [params]
 

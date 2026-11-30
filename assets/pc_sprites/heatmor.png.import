@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8w834nma5utg"
-path="res://.godot/imported/heatmor.png-783d6f11cbac39bf4d3d55fda0701bd8.ctex"
+uid="uid://dcl3qyqdl4dxv"
+path="res://.godot/imported/HEATMOR.png-0a19311b2791174cba8ac2388dcd1197.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/heatmor.png"
-dest_files=["res://.godot/imported/heatmor.png-783d6f11cbac39bf4d3d55fda0701bd8.ctex"]
+source_file="res://assets/pc_sprites/HEATMOR.png"
+dest_files=["res://.godot/imported/HEATMOR.png-0a19311b2791174cba8ac2388dcd1197.ctex"]
 
 [params]
 

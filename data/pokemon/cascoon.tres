@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c0st61lohwlbt"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c0cd8kt44i8mx"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_uw3wq"]
 
@@ -9,6 +9,8 @@ display_name = "Cascoon"
 id = "cascoon"
 types = Array[int]([11])
 sr = "1"
+size_category = "pequeno"
+size_meters = 0.7
 min_level = 2
 evolution_stage = 2
 armor_class = 11

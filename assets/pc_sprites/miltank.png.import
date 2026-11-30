@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cb5x8pmqft42p"
-path="res://.godot/imported/miltank.png-75392768b1fcc4da0cde0ab4d93cf147.ctex"
+uid="uid://ddf3i3f2g5y3m"
+path="res://.godot/imported/MILTANK.png-9daff60e0a02d1c914c96dc120a54bca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/miltank.png"
-dest_files=["res://.godot/imported/miltank.png-75392768b1fcc4da0cde0ab4d93cf147.ctex"]
+source_file="res://assets/pc_sprites/MILTANK.png"
+dest_files=["res://.godot/imported/MILTANK.png-9daff60e0a02d1c914c96dc120a54bca.ctex"]
 
 [params]
 

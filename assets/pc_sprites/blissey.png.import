@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xtlp6t0vfc4h"
-path="res://.godot/imported/blissey.png-5c3d181336376683f5f57364c70ff117.ctex"
+uid="uid://uueq0kgrctam"
+path="res://.godot/imported/BLISSEY.png-7fee81b29f23d25acdff5cb0004c1d62.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/blissey.png"
-dest_files=["res://.godot/imported/blissey.png-5c3d181336376683f5f57364c70ff117.ctex"]
+source_file="res://assets/pc_sprites/BLISSEY.png"
+dest_files=["res://.godot/imported/BLISSEY.png-7fee81b29f23d25acdff5cb0004c1d62.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dscwjpcmakbok"
-path="res://.godot/imported/aurorus.png-3747844a100ab6c6db560525624c8798.ctex"
+uid="uid://0ft4kapu3ihw"
+path="res://.godot/imported/AURORUS.png-58d0232252b566ade341b395a699341a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/aurorus.png"
-dest_files=["res://.godot/imported/aurorus.png-3747844a100ab6c6db560525624c8798.ctex"]
+source_file="res://assets/pc_sprites/shiny/AURORUS.png"
+dest_files=["res://.godot/imported/AURORUS.png-58d0232252b566ade341b395a699341a.ctex"]
 
 [params]
 

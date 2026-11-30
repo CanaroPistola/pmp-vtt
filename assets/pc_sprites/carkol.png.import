@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fkw17e8t3lrp"
-path="res://.godot/imported/carkol.png-73267eb7ccc7191ae7779eaccd94eac6.ctex"
+uid="uid://cxifbiipcraqd"
+path="res://.godot/imported/CARKOL.png-8bf3c3843202a09e1b3d0be4d594e2b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/carkol.png"
-dest_files=["res://.godot/imported/carkol.png-73267eb7ccc7191ae7779eaccd94eac6.ctex"]
+source_file="res://assets/pc_sprites/CARKOL.png"
+dest_files=["res://.godot/imported/CARKOL.png-8bf3c3843202a09e1b3d0be4d594e2b6.ctex"]
 
 [params]
 

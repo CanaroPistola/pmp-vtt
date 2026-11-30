@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs1gu0ae5kf64"
-path="res://.godot/imported/phantump.png-311766a6b0b705115dbb07a4e985c1cd.ctex"
+uid="uid://cjvosbtg7luab"
+path="res://.godot/imported/PHANTUMP.png-f48b7c74177433b6427a7569fca444fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/phantump.png"
-dest_files=["res://.godot/imported/phantump.png-311766a6b0b705115dbb07a4e985c1cd.ctex"]
+source_file="res://assets/pc_sprites/PHANTUMP.png"
+dest_files=["res://.godot/imported/PHANTUMP.png-f48b7c74177433b6427a7569fca444fe.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rnejq6eck6n0"
-path="res://.godot/imported/frillish.png-6936b754638280769aef3e3ea9540436.ctex"
+uid="uid://c2mrj30vk5ar1"
+path="res://.godot/imported/FRILLISH.png-9ac2263717c7588f9654423399866755.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/frillish.png"
-dest_files=["res://.godot/imported/frillish.png-6936b754638280769aef3e3ea9540436.ctex"]
+source_file="res://assets/pc_sprites/shiny/FRILLISH.png"
+dest_files=["res://.godot/imported/FRILLISH.png-9ac2263717c7588f9654423399866755.ctex"]
 
 [params]
 

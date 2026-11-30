@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5sh81ixrxws7"
-path="res://.godot/imported/rotom.png-61cc7a9f05b817bc2b343f2f9834047b.ctex"
+uid="uid://div5q6ed4gkv1"
+path="res://.godot/imported/ROTOM.png-47428980191ef0a9985dfd6211806443.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rotom.png"
-dest_files=["res://.godot/imported/rotom.png-61cc7a9f05b817bc2b343f2f9834047b.ctex"]
+source_file="res://assets/pc_sprites/shiny/ROTOM.png"
+dest_files=["res://.godot/imported/ROTOM.png-47428980191ef0a9985dfd6211806443.ctex"]
 
 [params]
 

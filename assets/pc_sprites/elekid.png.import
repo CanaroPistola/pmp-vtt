@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0qemmey78856"
-path="res://.godot/imported/elekid.png-bdca5903ff183a5e82c7f905f5ca823b.ctex"
+uid="uid://c43wdrsvlfeov"
+path="res://.godot/imported/ELEKID.png-bf389726ac46b0a9c32ff8ae4280f6dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/elekid.png"
-dest_files=["res://.godot/imported/elekid.png-bdca5903ff183a5e82c7f905f5ca823b.ctex"]
+source_file="res://assets/pc_sprites/ELEKID.png"
+dest_files=["res://.godot/imported/ELEKID.png-bf389726ac46b0a9c32ff8ae4280f6dd.ctex"]
 
 [params]
 

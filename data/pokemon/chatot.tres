@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bs5ehd0dhdob5"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://us12y75jjq0v"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_pring"]
 
@@ -9,13 +9,16 @@ display_name = "Chatot"
 id = "chatot"
 types = Array[int]([0, 9])
 sr = "5"
+size_category = "miúdo"
+size_meters = 0.5
 min_level = 5
 evolution_stage = 1
 armor_class = 13
 hit_points = 46
 hit_dice = "d10"
 movement = {
-0: 6.0
+0: 6.0,
+3: 10.5
 }
 attributes = {
 0: 11,

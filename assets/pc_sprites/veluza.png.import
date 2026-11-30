@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhd2fi64yt4b5"
-path="res://.godot/imported/veluza.png-3cd3cbb414ba373f980a1f05ecea876d.ctex"
+uid="uid://36g8tiw356mt"
+path="res://.godot/imported/VELUZA.png-353ac10aead3663db67ec0abbad6e917.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/veluza.png"
-dest_files=["res://.godot/imported/veluza.png-3cd3cbb414ba373f980a1f05ecea876d.ctex"]
+source_file="res://assets/pc_sprites/VELUZA.png"
+dest_files=["res://.godot/imported/VELUZA.png-353ac10aead3663db67ec0abbad6e917.ctex"]
 
 [params]
 

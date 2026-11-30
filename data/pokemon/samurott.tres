@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://djsmg18bodqev"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dw3ug7rdhken0"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_58afe"]
 
@@ -9,6 +9,8 @@ display_name = "Samurott"
 id = "samurott"
 types = Array[int]([2])
 sr = "13"
+size_category = "médio"
+size_meters = 1.5
 min_level = 10
 evolution_stage = 3
 armor_class = 15
@@ -52,7 +54,8 @@ variant_data = {
 "Samurott": {
 "diff": {},
 "display_name": "Samurott",
-"is_default": true
+"is_default": true,
+"original_species": "Samurott"
 },
 "Samurott de Hisui": {
 "diff": {
@@ -77,6 +80,7 @@ variant_data = {
 "types": [2, 15]
 },
 "display_name": "Samurott de Hisui",
-"is_default": false
+"is_default": false,
+"original_species": "Samurott de Hisui"
 }
 }

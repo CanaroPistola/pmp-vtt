@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://o68ra0xqdw5w"
-path="res://.godot/imported/skorupi.png-70de0384a260c33d43ffad6ee2bf7da0.ctex"
+uid="uid://do34ha3unys65"
+path="res://.godot/imported/SKORUPI.png-da5e1115245152062227181fe5e3efdf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/skorupi.png"
-dest_files=["res://.godot/imported/skorupi.png-70de0384a260c33d43ffad6ee2bf7da0.ctex"]
+source_file="res://assets/pc_sprites/shiny/SKORUPI.png"
+dest_files=["res://.godot/imported/SKORUPI.png-da5e1115245152062227181fe5e3efdf.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c6xd2kp4fce76"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cgn6hkrc5t7lx"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_r7tfb"]
 
@@ -9,6 +9,8 @@ display_name = "Victini"
 id = "victini"
 types = Array[int]([10, 1])
 sr = "15"
+size_category = "miúdo"
+size_meters = 0.4
 min_level = 15
 evolution_stage = 1
 armor_class = 18
@@ -16,7 +18,8 @@ hit_points = 246
 hit_dice = "d12"
 movement = {
 0: 9.0,
-2: 9.0
+2: 9.0,
+3: 12.0
 }
 attributes = {
 0: 18,

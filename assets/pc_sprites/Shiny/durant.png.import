@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckowbfvo3bbjq"
-path="res://.godot/imported/durant.png-7f30c043a595547e8668e6a721bcdb6b.ctex"
+uid="uid://2b6vg6egspr8"
+path="res://.godot/imported/DURANT.png-12ad7cd1dcd169e5f74b7a6cbdb10410.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/durant.png"
-dest_files=["res://.godot/imported/durant.png-7f30c043a595547e8668e6a721bcdb6b.ctex"]
+source_file="res://assets/pc_sprites/shiny/DURANT.png"
+dest_files=["res://.godot/imported/DURANT.png-12ad7cd1dcd169e5f74b7a6cbdb10410.ctex"]
 
 [params]
 

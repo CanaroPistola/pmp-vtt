@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c70g1lp2gg553"
-path="res://.godot/imported/fidough.png-24f78c8508026f2269adcae58e489aff.ctex"
+uid="uid://b4pjqxt4hhm3t"
+path="res://.godot/imported/FIDOUGH.png-cc7f7bfe17d21f1006ab3a27bc46013d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/fidough.png"
-dest_files=["res://.godot/imported/fidough.png-24f78c8508026f2269adcae58e489aff.ctex"]
+source_file="res://assets/pc_sprites/FIDOUGH.png"
+dest_files=["res://.godot/imported/FIDOUGH.png-cc7f7bfe17d21f1006ab3a27bc46013d.ctex"]
 
 [params]
 

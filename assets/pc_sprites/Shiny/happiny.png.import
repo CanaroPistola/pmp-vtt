@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2tsbn7f7vguj"
-path="res://.godot/imported/happiny.png-35dc88cbea78d284b45d4a87665a2480.ctex"
+uid="uid://ievjgu6nmdf7"
+path="res://.godot/imported/HAPPINY.png-6670c294551361808eedba3bf61a2fd5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/happiny.png"
-dest_files=["res://.godot/imported/happiny.png-35dc88cbea78d284b45d4a87665a2480.ctex"]
+source_file="res://assets/pc_sprites/shiny/HAPPINY.png"
+dest_files=["res://.godot/imported/HAPPINY.png-6670c294551361808eedba3bf61a2fd5.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cquihns7f1rcn"
-path="res://.godot/imported/staravia.png-dc679bc6569576dc048e68f57fdcca78.ctex"
+uid="uid://c3fm8bf7doius"
+path="res://.godot/imported/STARAVIA.png-2ee100fa81743159f0be755a4db5c44c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/staravia.png"
-dest_files=["res://.godot/imported/staravia.png-dc679bc6569576dc048e68f57fdcca78.ctex"]
+source_file="res://assets/pc_sprites/STARAVIA.png"
+dest_files=["res://.godot/imported/STARAVIA.png-2ee100fa81743159f0be755a4db5c44c.ctex"]
 
 [params]
 

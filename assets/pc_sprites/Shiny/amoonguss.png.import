@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnlgrl8wqn7nb"
-path="res://.godot/imported/amoonguss.png-3b6f71e1630adb7c4691cd55a435cbe0.ctex"
+uid="uid://b84cennx0g631"
+path="res://.godot/imported/AMOONGUSS.png-2674d9bf9ff0a8c7f9183056b0f5f271.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/amoonguss.png"
-dest_files=["res://.godot/imported/amoonguss.png-3b6f71e1630adb7c4691cd55a435cbe0.ctex"]
+source_file="res://assets/pc_sprites/shiny/AMOONGUSS.png"
+dest_files=["res://.godot/imported/AMOONGUSS.png-2674d9bf9ff0a8c7f9183056b0f5f271.ctex"]
 
 [params]
 

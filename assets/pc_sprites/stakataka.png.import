@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfvihrmuu0hq2"
-path="res://.godot/imported/stakataka.png-ba568ad54d231a1bfd44a482abafe6ef.ctex"
+uid="uid://brds8ra8q2yfo"
+path="res://.godot/imported/STAKATAKA.png-d2eb1e4e53f7498acb1688cbc923579b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/stakataka.png"
-dest_files=["res://.godot/imported/stakataka.png-ba568ad54d231a1bfd44a482abafe6ef.ctex"]
+source_file="res://assets/pc_sprites/STAKATAKA.png"
+dest_files=["res://.godot/imported/STAKATAKA.png-d2eb1e4e53f7498acb1688cbc923579b.ctex"]
 
 [params]
 

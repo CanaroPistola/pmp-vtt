@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctj6phnctl63h"
-path="res://.godot/imported/sableye.png-f1dafdaeb15ec49240ad6bf15c850f88.ctex"
+uid="uid://c8l13a1exlegx"
+path="res://.godot/imported/SABLEYE.png-e551a90857b97845d30bf7ca319c1376.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sableye.png"
-dest_files=["res://.godot/imported/sableye.png-f1dafdaeb15ec49240ad6bf15c850f88.ctex"]
+source_file="res://assets/pc_sprites/SABLEYE.png"
+dest_files=["res://.godot/imported/SABLEYE.png-e551a90857b97845d30bf7ca319c1376.ctex"]
 
 [params]
 

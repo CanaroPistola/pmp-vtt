@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt8unjxjqafxr"
-path="res://.godot/imported/nickit.png-631fe1863e03df0b97ae94263a337fd1.ctex"
+uid="uid://d2ktlmic4fdur"
+path="res://.godot/imported/NICKIT.png-31282f5a9a4dcd12cbf8496574c57121.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/nickit.png"
-dest_files=["res://.godot/imported/nickit.png-631fe1863e03df0b97ae94263a337fd1.ctex"]
+source_file="res://assets/pc_sprites/shiny/NICKIT.png"
+dest_files=["res://.godot/imported/NICKIT.png-31282f5a9a4dcd12cbf8496574c57121.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://sgwl0rjso2la"
-path="res://.godot/imported/jellicent.png-029ea40d52aab2618b6b879200141f4c.ctex"
+uid="uid://q1t3sgav0ej2"
+path="res://.godot/imported/JELLICENT.png-7f6b5c94c968970b51b2160ac702eb4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/jellicent.png"
-dest_files=["res://.godot/imported/jellicent.png-029ea40d52aab2618b6b879200141f4c.ctex"]
+source_file="res://assets/pc_sprites/JELLICENT.png"
+dest_files=["res://.godot/imported/JELLICENT.png-7f6b5c94c968970b51b2160ac702eb4f.ctex"]
 
 [params]
 

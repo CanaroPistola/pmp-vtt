@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbualfchbwt0s"
-path="res://.godot/imported/carnivine.png-ee70bd1b182fe1303fd4ed6e099c304d.ctex"
+uid="uid://c00iyyj6olag2"
+path="res://.godot/imported/CARNIVINE.png-257e9d0ed6d30e2dd7b1e9a002aeb34c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/carnivine.png"
-dest_files=["res://.godot/imported/carnivine.png-ee70bd1b182fe1303fd4ed6e099c304d.ctex"]
+source_file="res://assets/pc_sprites/CARNIVINE.png"
+dest_files=["res://.godot/imported/CARNIVINE.png-257e9d0ed6d30e2dd7b1e9a002aeb34c.ctex"]
 
 [params]
 

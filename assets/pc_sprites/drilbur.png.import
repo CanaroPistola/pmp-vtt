@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1gm5b3x230ym"
-path="res://.godot/imported/drilbur.png-225e8acfd8182df3e6a29bc71eb768b7.ctex"
+uid="uid://bq8imixec1443"
+path="res://.godot/imported/DRILBUR.png-a5b308a9f1a7d77369c659b0e284e9bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drilbur.png"
-dest_files=["res://.godot/imported/drilbur.png-225e8acfd8182df3e6a29bc71eb768b7.ctex"]
+source_file="res://assets/pc_sprites/DRILBUR.png"
+dest_files=["res://.godot/imported/DRILBUR.png-a5b308a9f1a7d77369c659b0e284e9bb.ctex"]
 
 [params]
 

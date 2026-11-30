@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnux5ayykcyys"
-path="res://.godot/imported/copperajah.png-2347e07bbe1d49e0abd818d6eb64c7da.ctex"
+uid="uid://opasahb5q7li"
+path="res://.godot/imported/COPPERAJAH.png-cd472bcb02a245acb79f0aec71e9f4a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/copperajah.png"
-dest_files=["res://.godot/imported/copperajah.png-2347e07bbe1d49e0abd818d6eb64c7da.ctex"]
+source_file="res://assets/pc_sprites/COPPERAJAH.png"
+dest_files=["res://.godot/imported/COPPERAJAH.png-cd472bcb02a245acb79f0aec71e9f4a9.ctex"]
 
 [params]
 

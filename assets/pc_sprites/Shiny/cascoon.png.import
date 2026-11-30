@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxsqqdd4m2g48"
-path="res://.godot/imported/cascoon.png-d9f67d20d1a02af4a1c3351d3b97c41f.ctex"
+uid="uid://d3dspcgy0pa8f"
+path="res://.godot/imported/CASCOON.png-0e049da7478b58dda3184a9893f51226.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cascoon.png"
-dest_files=["res://.godot/imported/cascoon.png-d9f67d20d1a02af4a1c3351d3b97c41f.ctex"]
+source_file="res://assets/pc_sprites/shiny/CASCOON.png"
+dest_files=["res://.godot/imported/CASCOON.png-0e049da7478b58dda3184a9893f51226.ctex"]
 
 [params]
 

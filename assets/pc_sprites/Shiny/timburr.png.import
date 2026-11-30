@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://u0qwlafgbh8u"
-path="res://.godot/imported/timburr.png-29ba6b97a907ad1cc606532882ebd338.ctex"
+uid="uid://d3v2hytqqpbjh"
+path="res://.godot/imported/TIMBURR.png-1ec70b726a71732a2227575b70991ad9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/timburr.png"
-dest_files=["res://.godot/imported/timburr.png-29ba6b97a907ad1cc606532882ebd338.ctex"]
+source_file="res://assets/pc_sprites/shiny/TIMBURR.png"
+dest_files=["res://.godot/imported/TIMBURR.png-1ec70b726a71732a2227575b70991ad9.ctex"]
 
 [params]
 

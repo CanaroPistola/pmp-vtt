@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdvffkb554yri"
-path="res://.godot/imported/pelipper.png-062a6bf5099b7b4b42053d20429a1b77.ctex"
+uid="uid://b3gl7g65myhh"
+path="res://.godot/imported/PELIPPER.png-4d14f9511a2c825d7f74fbe468aed097.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pelipper.png"
-dest_files=["res://.godot/imported/pelipper.png-062a6bf5099b7b4b42053d20429a1b77.ctex"]
+source_file="res://assets/pc_sprites/shiny/PELIPPER.png"
+dest_files=["res://.godot/imported/PELIPPER.png-4d14f9511a2c825d7f74fbe468aed097.ctex"]
 
 [params]
 

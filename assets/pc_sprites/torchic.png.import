@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds4wtdhfr1dy"
-path="res://.godot/imported/torchic.png-622c5772975b5b1b7e8820c6574dcd04.ctex"
+uid="uid://btecjh8v3wjmw"
+path="res://.godot/imported/TORCHIC.png-0b704c3681930b1227b7900ba06d7441.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/torchic.png"
-dest_files=["res://.godot/imported/torchic.png-622c5772975b5b1b7e8820c6574dcd04.ctex"]
+source_file="res://assets/pc_sprites/TORCHIC.png"
+dest_files=["res://.godot/imported/TORCHIC.png-0b704c3681930b1227b7900ba06d7441.ctex"]
 
 [params]
 

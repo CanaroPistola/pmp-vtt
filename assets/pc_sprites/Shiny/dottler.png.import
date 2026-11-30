@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://coqepufx415c4"
-path="res://.godot/imported/dottler.png-0d03851f2d10d806ab9ed74462e6831c.ctex"
+uid="uid://c0skwa5frmvyn"
+path="res://.godot/imported/DOTTLER.png-0ec2ce366365e1123df686715ca78ef1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dottler.png"
-dest_files=["res://.godot/imported/dottler.png-0d03851f2d10d806ab9ed74462e6831c.ctex"]
+source_file="res://assets/pc_sprites/shiny/DOTTLER.png"
+dest_files=["res://.godot/imported/DOTTLER.png-0ec2ce366365e1123df686715ca78ef1.ctex"]
 
 [params]
 

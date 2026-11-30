@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckadbj65rot47"
-path="res://.godot/imported/togetic.png-18c7d8b07341667f27d6153b5aae2a0c.ctex"
+uid="uid://vu2mgw86vqlw"
+path="res://.godot/imported/TOGETIC.png-3c018288d711f0dc000c4e19c3178a2b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/togetic.png"
-dest_files=["res://.godot/imported/togetic.png-18c7d8b07341667f27d6153b5aae2a0c.ctex"]
+source_file="res://assets/pc_sprites/TOGETIC.png"
+dest_files=["res://.godot/imported/TOGETIC.png-3c018288d711f0dc000c4e19c3178a2b.ctex"]
 
 [params]
 

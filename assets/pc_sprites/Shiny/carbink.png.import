@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2dv3oj3lvyo"
-path="res://.godot/imported/carbink.png-294db4c4325172e626888166764cc0bc.ctex"
+uid="uid://dg4s53vnskiry"
+path="res://.godot/imported/CARBINK.png-5b3b21a1efa9247670e9cae5917dad3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/carbink.png"
-dest_files=["res://.godot/imported/carbink.png-294db4c4325172e626888166764cc0bc.ctex"]
+source_file="res://assets/pc_sprites/shiny/CARBINK.png"
+dest_files=["res://.godot/imported/CARBINK.png-5b3b21a1efa9247670e9cae5917dad3e.ctex"]
 
 [params]
 

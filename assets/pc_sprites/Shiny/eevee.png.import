@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://w7fcahvbwntw"
-path="res://.godot/imported/eevee.png-89b3b67045f0a5ac7dd19b9d40972cd6.ctex"
+uid="uid://cvhdh0gek7qqj"
+path="res://.godot/imported/EEVEE.png-5a71f03277843d5d24cd707efdc8b7aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/eevee.png"
-dest_files=["res://.godot/imported/eevee.png-89b3b67045f0a5ac7dd19b9d40972cd6.ctex"]
+source_file="res://assets/pc_sprites/shiny/EEVEE.png"
+dest_files=["res://.godot/imported/EEVEE.png-5a71f03277843d5d24cd707efdc8b7aa.ctex"]
 
 [params]
 

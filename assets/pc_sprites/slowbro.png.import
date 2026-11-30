@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8afk3ov0c25"
-path="res://.godot/imported/slowbro.png-0b2f30457c3c6355228327c8404d87ce.ctex"
+uid="uid://y24ttf7klckp"
+path="res://.godot/imported/SLOWBRO.png-dc41ad1d6397bf78994006b2040a3eac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slowbro.png"
-dest_files=["res://.godot/imported/slowbro.png-0b2f30457c3c6355228327c8404d87ce.ctex"]
+source_file="res://assets/pc_sprites/SLOWBRO.png"
+dest_files=["res://.godot/imported/SLOWBRO.png-dc41ad1d6397bf78994006b2040a3eac.ctex"]
 
 [params]
 

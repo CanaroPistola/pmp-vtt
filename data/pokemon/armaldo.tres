@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dnbuqnbscw2sq"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://w8pw3hh4k13l"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_0rvkr"]
 
@@ -9,6 +9,8 @@ display_name = "Armaldo"
 id = "armaldo"
 types = Array[int]([12, 11])
 sr = "10"
+size_category = "médio"
+size_meters = 1.5
 min_level = 8
 evolution_stage = 2
 armor_class = 16

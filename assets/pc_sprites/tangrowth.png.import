@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l21oxq1rvulx"
-path="res://.godot/imported/tangrowth.png-f5bc4ea6f5deecf3a0fb93d95d7f27c3.ctex"
+uid="uid://cq5ai3p238bjq"
+path="res://.godot/imported/TANGROWTH.png-f33c6ab417cb1d70f934a74d5ed2e8f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tangrowth.png"
-dest_files=["res://.godot/imported/tangrowth.png-f5bc4ea6f5deecf3a0fb93d95d7f27c3.ctex"]
+source_file="res://assets/pc_sprites/TANGROWTH.png"
+dest_files=["res://.godot/imported/TANGROWTH.png-f33c6ab417cb1d70f934a74d5ed2e8f4.ctex"]
 
 [params]
 

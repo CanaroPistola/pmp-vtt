@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbkxap5sppn83"
-path="res://.godot/imported/binacle.png-47e727b20ed6083d23e4cdfb3c4fb3f3.ctex"
+uid="uid://p05fjcu0rvl0"
+path="res://.godot/imported/BINACLE.png-0a396c529824f70952432128dfd8f0d2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/binacle.png"
-dest_files=["res://.godot/imported/binacle.png-47e727b20ed6083d23e4cdfb3c4fb3f3.ctex"]
+source_file="res://assets/pc_sprites/BINACLE.png"
+dest_files=["res://.godot/imported/BINACLE.png-0a396c529824f70952432128dfd8f0d2.ctex"]
 
 [params]
 

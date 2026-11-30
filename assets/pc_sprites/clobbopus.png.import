@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bv8lh00g474qk"
-path="res://.godot/imported/clobbopus.png-a7c6fb5c4e71a956e84b3b6f4536ed23.ctex"
+uid="uid://j86htgcnlex2"
+path="res://.godot/imported/CLOBBOPUS.png-fd9fee777d07c847fc072c0bc345641f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/clobbopus.png"
-dest_files=["res://.godot/imported/clobbopus.png-a7c6fb5c4e71a956e84b3b6f4536ed23.ctex"]
+source_file="res://assets/pc_sprites/CLOBBOPUS.png"
+dest_files=["res://.godot/imported/CLOBBOPUS.png-fd9fee777d07c847fc072c0bc345641f.ctex"]
 
 [params]
 

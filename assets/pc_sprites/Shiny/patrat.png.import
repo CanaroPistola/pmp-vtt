@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7oniagnkea87"
-path="res://.godot/imported/patrat.png-b574febedceada4dba433ee87b75a8a9.ctex"
+uid="uid://dvqif384f8484"
+path="res://.godot/imported/PATRAT.png-e736af0b3c0f556b2d454a9a66512b7c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/patrat.png"
-dest_files=["res://.godot/imported/patrat.png-b574febedceada4dba433ee87b75a8a9.ctex"]
+source_file="res://assets/pc_sprites/shiny/PATRAT.png"
+dest_files=["res://.godot/imported/PATRAT.png-e736af0b3c0f556b2d454a9a66512b7c.ctex"]
 
 [params]
 

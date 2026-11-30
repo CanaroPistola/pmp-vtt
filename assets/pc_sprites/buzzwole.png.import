@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfh3jljmjba2"
-path="res://.godot/imported/buzzwole.png-b1955527c6ff1f9cd23303923f0dbe3c.ctex"
+uid="uid://bxqs4gro4whud"
+path="res://.godot/imported/BUZZWOLE.png-765b0337588ab0e96b8ed09a2c7a3b03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/buzzwole.png"
-dest_files=["res://.godot/imported/buzzwole.png-b1955527c6ff1f9cd23303923f0dbe3c.ctex"]
+source_file="res://assets/pc_sprites/BUZZWOLE.png"
+dest_files=["res://.godot/imported/BUZZWOLE.png-765b0337588ab0e96b8ed09a2c7a3b03.ctex"]
 
 [params]
 

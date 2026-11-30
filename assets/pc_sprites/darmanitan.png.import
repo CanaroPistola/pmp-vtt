@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://67elbsx538tm"
-path="res://.godot/imported/darmanitan.png-c53e65de43587e665ebef6d8900bd278.ctex"
+uid="uid://co2gxi3tjd4un"
+path="res://.godot/imported/DARMANITAN.png-7bf64568f32146f0ecb873011a065e1a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/darmanitan.png"
-dest_files=["res://.godot/imported/darmanitan.png-c53e65de43587e665ebef6d8900bd278.ctex"]
+source_file="res://assets/pc_sprites/DARMANITAN.png"
+dest_files=["res://.godot/imported/DARMANITAN.png-7bf64568f32146f0ecb873011a065e1a.ctex"]
 
 [params]
 

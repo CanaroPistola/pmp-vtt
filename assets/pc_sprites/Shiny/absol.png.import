@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://baoqrdai5cl8u"
-path="res://.godot/imported/absol.png-dcc0f171b06ad32a115e5d6ac290e491.ctex"
+uid="uid://bab4s7esy6gt0"
+path="res://.godot/imported/ABSOL.png-fd89db2f1b4b063f1803bdfb7518b5c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/absol.png"
-dest_files=["res://.godot/imported/absol.png-dcc0f171b06ad32a115e5d6ac290e491.ctex"]
+source_file="res://assets/pc_sprites/shiny/ABSOL.png"
+dest_files=["res://.godot/imported/ABSOL.png-fd89db2f1b4b063f1803bdfb7518b5c9.ctex"]
 
 [params]
 

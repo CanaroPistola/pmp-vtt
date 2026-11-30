@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5umiijoaim8r"
-path="res://.godot/imported/nacli.png-b217fd68b34981d9ce514f628b8fb758.ctex"
+uid="uid://cje3pa5s3oqhr"
+path="res://.godot/imported/NACLI.png-a21c61c99cd2de59953ca9d50da0103f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nacli.png"
-dest_files=["res://.godot/imported/nacli.png-b217fd68b34981d9ce514f628b8fb758.ctex"]
+source_file="res://assets/pc_sprites/NACLI.png"
+dest_files=["res://.godot/imported/NACLI.png-a21c61c99cd2de59953ca9d50da0103f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oswlc5ohf0yt"
-path="res://.godot/imported/dodrio.png-1d77a53248748a3d41aaa2010120c19d.ctex"
+uid="uid://b7w65ig1do0d6"
+path="res://.godot/imported/DODRIO.png-4b92e462e2e8fffeec4cbd3169bf0f42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dodrio.png"
-dest_files=["res://.godot/imported/dodrio.png-1d77a53248748a3d41aaa2010120c19d.ctex"]
+source_file="res://assets/pc_sprites/shiny/DODRIO.png"
+dest_files=["res://.godot/imported/DODRIO.png-4b92e462e2e8fffeec4cbd3169bf0f42.ctex"]
 
 [params]
 

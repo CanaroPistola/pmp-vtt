@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bfrgb7whiwfj8"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d3wc0xf37uyfx"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_h7fsu"]
 
@@ -9,13 +9,16 @@ display_name = "Meloetta"
 id = "meloetta"
 types = Array[int]([0, 10])
 sr = "15"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 15
 evolution_stage = 1
 armor_class = 18
 hit_points = 246
 hit_dice = "d12"
 movement = {
-0: 9.0
+0: 9.0,
+3: 9.0
 }
 attributes = {
 0: 15,
@@ -55,7 +58,8 @@ variant_data = {
 "Meloetta Forma Aria": {
 "diff": {},
 "display_name": "Meloetta Forma Aria",
-"is_default": true
+"is_default": true,
+"original_species": "Meloetta Forma Aria"
 },
 "Meloetta Forma Pirueta": {
 "diff": {
@@ -71,6 +75,9 @@ variant_data = {
 "types": [0, 6]
 },
 "display_name": "Meloetta Forma Pirueta",
-"is_default": false
+"is_default": false,
+"original_species": "Meloetta Forma Pirueta"
 }
 }
+variant_create_mode = "default"
+variant_permanent = false

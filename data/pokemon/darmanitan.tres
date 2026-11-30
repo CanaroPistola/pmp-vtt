@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c6pv2gak1x7d1"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dvq01miwll5gw"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_suy5l"]
 
@@ -9,6 +9,8 @@ display_name = "Darmanitan"
 id = "darmanitan"
 types = Array[int]([1])
 sr = "12"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 14
@@ -53,7 +55,8 @@ variant_data = {
 }
 },
 "display_name": "Darmanitan",
-"is_default": true
+"is_default": true,
+"original_species": "Darmanitan"
 },
 "Darmanitan Modo Zen": {
 "diff": {
@@ -65,7 +68,8 @@ variant_data = {
 "types": [1, 10]
 },
 "display_name": "Darmanitan Modo Zen",
-"is_default": false
+"is_default": false,
+"original_species": "Darmanitan Modo Zen"
 },
 "Darmanitan de Galar": {
 "diff": {
@@ -89,10 +93,13 @@ variant_data = {
 "starting_moves": ["Bite", "Icicle Crash", "Powder Snow", "Tackle", "Taunt"],
 "tms": ["tm_13", "tm_16", "tm_29", "tm_35", "tm_37", "tm_55", "tm_87", "tm_92", "tm_94", "tm_95", "tm_100", "tm_113", "tm_136", "tm_140", "tm_141", "tm_152", "tm_165", "tm_166", "tm_186", "tm_199", "tm_214", "tm_223", "tm_225", "tm_228", "tm_255", "tm_257", "tm_271", "tm_288", "tm_303", "tm_316"]
 },
+"size_category": "médio",
+"size_meters": 1.7,
 "types": [5]
 },
 "display_name": "Darmanitan de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Darmanitan de Galar"
 },
 "Darmanitan de Galar Modo Zen": {
 "diff": {
@@ -121,9 +128,12 @@ variant_data = {
 "starting_moves": ["Bite", "Icicle Crash", "Powder Snow", "Tackle", "Taunt"],
 "tms": ["tm_13", "tm_16", "tm_29", "tm_35", "tm_37", "tm_55", "tm_87", "tm_92", "tm_94", "tm_95", "tm_100", "tm_113", "tm_136", "tm_140", "tm_141", "tm_152", "tm_165", "tm_166", "tm_186", "tm_199", "tm_214", "tm_223", "tm_225", "tm_228", "tm_255", "tm_257", "tm_271", "tm_288", "tm_303", "tm_316"]
 },
+"size_category": "médio",
+"size_meters": 1.7,
 "types": [5, 1]
 },
 "display_name": "Darmanitan de Galar Modo Zen",
-"is_default": false
+"is_default": false,
+"original_species": "Darmanitan de Galar Modo Zen"
 }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://40manl0jdl3q"
-path="res://.godot/imported/oddish.png-c1a53d99615743b338235069c1c43641.ctex"
+uid="uid://ckimr1ady8b1m"
+path="res://.godot/imported/ODDISH.png-76ec586568c5983a1baddbaccab23544.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/oddish.png"
-dest_files=["res://.godot/imported/oddish.png-c1a53d99615743b338235069c1c43641.ctex"]
+source_file="res://assets/pc_sprites/shiny/ODDISH.png"
+dest_files=["res://.godot/imported/ODDISH.png-76ec586568c5983a1baddbaccab23544.ctex"]
 
 [params]
 

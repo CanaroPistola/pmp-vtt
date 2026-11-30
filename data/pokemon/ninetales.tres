@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://crpt1jt40cbe"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c4pjn2twa8gch"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_g8jjd"]
 
@@ -9,6 +9,8 @@ display_name = "Ninetales"
 id = "ninetales"
 types = Array[int]([1])
 sr = "7"
+size_category = "pequeno"
+size_meters = 1.1
 min_level = 5
 evolution_stage = 2
 armor_class = 17
@@ -40,7 +42,8 @@ variant_data = {
 "Ninetales": {
 "diff": {},
 "display_name": "Ninetales",
-"is_default": true
+"is_default": true,
+"original_species": "Ninetales"
 },
 "Ninetales de Alola": {
 "diff": {
@@ -56,9 +59,12 @@ variant_data = {
 "starting_moves": ["Blizzard", "Confuse Ray", "Dazzling Gleam", "Ice Beam", "Ice Shard", "Icy Wind", "Imprison", "Nasty Plot", "Safeguard", "Tail Whip"],
 "tms": ["tm_5", "tm_11", "tm_13", "tm_15", "tm_16", "tm_17", "tm_18", "tm_22", "tm_25", "tm_38", "tm_41", "tm_42", "tm_45", "tm_46", "tm_48", "tm_52", "tm_53", "tm_55", "tm_56", "tm_58", "tm_59", "tm_68", "tm_69", "tm_81", "tm_83", "tm_84", "tm_87", "tm_88", "tm_106", "tm_108", "tm_109", "tm_113", "tm_122", "tm_125", "tm_129", "tm_130", "tm_131", "tm_136", "tm_139", "tm_140", "tm_143", "tm_144", "tm_145", "tm_149", "tm_151", "tm_173", "tm_178", "tm_184", "tm_186", "tm_190", "tm_198", "tm_199", "tm_201", "tm_207", "tm_209", "tm_214", "tm_216", "tm_220", "tm_226", "tm_228", "tm_229", "tm_248", "tm_255", "tm_256", "tm_257", "tm_261", "tm_268", "tm_270", "tm_276", "tm_277", "tm_280", "tm_282", "tm_286", "tm_296", "tm_302", "tm_313", "tm_317", "tm_321"]
 },
+"size_category": "pequeno",
+"size_meters": 1.1,
 "types": [5, 17]
 },
 "display_name": "Ninetales de Alola",
-"is_default": false
+"is_default": false,
+"original_species": "Ninetales de Alola"
 }
 }

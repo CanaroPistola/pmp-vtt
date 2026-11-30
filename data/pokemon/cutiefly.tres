@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cyrhnetbqa2id"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://di6eed3a2tmlb"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_j3iy6"]
 
@@ -9,11 +9,14 @@ display_name = "Cutiefly"
 id = "cutiefly"
 types = Array[int]([11, 17])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.1
 evolution_stage = 1
 armor_class = 13
 hit_points = 16
 movement = {
-0: 1.5
+0: 1.5,
+3: 7.5
 }
 attributes = {
 0: 10,

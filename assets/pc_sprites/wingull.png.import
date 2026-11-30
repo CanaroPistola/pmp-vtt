@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://diagatnle86ae"
-path="res://.godot/imported/wingull.png-bad750382cd07ad65ac45bee09883c98.ctex"
+uid="uid://cliti0ia8pces"
+path="res://.godot/imported/WINGULL.png-74cc34d4c32d26d656689cb5542dfaae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wingull.png"
-dest_files=["res://.godot/imported/wingull.png-bad750382cd07ad65ac45bee09883c98.ctex"]
+source_file="res://assets/pc_sprites/WINGULL.png"
+dest_files=["res://.godot/imported/WINGULL.png-74cc34d4c32d26d656689cb5542dfaae.ctex"]
 
 [params]
 

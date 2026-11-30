@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7ydfpj725fdn"
-path="res://.godot/imported/rampardos.png-68171eef392e88ff88ebe1638aab39d3.ctex"
+uid="uid://cihko0v0lha1u"
+path="res://.godot/imported/RAMPARDOS.png-4f96f98c839978a0073a5570a020e0d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rampardos.png"
-dest_files=["res://.godot/imported/rampardos.png-68171eef392e88ff88ebe1638aab39d3.ctex"]
+source_file="res://assets/pc_sprites/RAMPARDOS.png"
+dest_files=["res://.godot/imported/RAMPARDOS.png-4f96f98c839978a0073a5570a020e0d7.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csb83x3dcreee"
-path="res://.godot/imported/jigglypuff.png-d340c2647614dc141d8f2822abe2a08b.ctex"
+uid="uid://c12kpkoymxuuq"
+path="res://.godot/imported/JIGGLYPUFF.png-713bea36e41c032ca7c478b20cb6faa1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/jigglypuff.png"
-dest_files=["res://.godot/imported/jigglypuff.png-d340c2647614dc141d8f2822abe2a08b.ctex"]
+source_file="res://assets/pc_sprites/JIGGLYPUFF.png"
+dest_files=["res://.godot/imported/JIGGLYPUFF.png-713bea36e41c032ca7c478b20cb6faa1.ctex"]
 
 [params]
 

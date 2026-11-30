@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cup1l18vvruj0"
-path="res://.godot/imported/snorunt.png-cf0f8aaaaa29be019b6e12e0d010b8e3.ctex"
+uid="uid://c3ath0lf3ir1g"
+path="res://.godot/imported/SNORUNT.png-c220cc59f4da4e28acc940e272d56c4d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/snorunt.png"
-dest_files=["res://.godot/imported/snorunt.png-cf0f8aaaaa29be019b6e12e0d010b8e3.ctex"]
+source_file="res://assets/pc_sprites/shiny/SNORUNT.png"
+dest_files=["res://.godot/imported/SNORUNT.png-c220cc59f4da4e28acc940e272d56c4d.ctex"]
 
 [params]
 

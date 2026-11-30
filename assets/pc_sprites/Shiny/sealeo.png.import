@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cteufj2vdttf3"
-path="res://.godot/imported/sealeo.png-9898648351c2c2a574082278a0815a88.ctex"
+uid="uid://da51nm1g45bpu"
+path="res://.godot/imported/SEALEO.png-05579390ba76f25a643c7c9068dcef5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sealeo.png"
-dest_files=["res://.godot/imported/sealeo.png-9898648351c2c2a574082278a0815a88.ctex"]
+source_file="res://assets/pc_sprites/shiny/SEALEO.png"
+dest_files=["res://.godot/imported/SEALEO.png-05579390ba76f25a643c7c9068dcef5f.ctex"]
 
 [params]
 

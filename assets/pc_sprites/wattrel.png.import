@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjtab0ss4nete"
-path="res://.godot/imported/wattrel.png-9930fa93d813b84678fad3f1379d5ff1.ctex"
+uid="uid://pygl1732vn6o"
+path="res://.godot/imported/WATTREL.png-b9357ea2fffd6cbd74e36f046643273d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wattrel.png"
-dest_files=["res://.godot/imported/wattrel.png-9930fa93d813b84678fad3f1379d5ff1.ctex"]
+source_file="res://assets/pc_sprites/WATTREL.png"
+dest_files=["res://.godot/imported/WATTREL.png-b9357ea2fffd6cbd74e36f046643273d.ctex"]
 
 [params]
 

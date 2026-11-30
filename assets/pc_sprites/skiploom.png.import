@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmlku65q6ck00"
-path="res://.godot/imported/skiploom.png-38ee91e888590b680e49453f53f53228.ctex"
+uid="uid://l3sofal7qn33"
+path="res://.godot/imported/SKIPLOOM.png-acc2a8be7eed541c0e2f8b8ea3403b8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/skiploom.png"
-dest_files=["res://.godot/imported/skiploom.png-38ee91e888590b680e49453f53f53228.ctex"]
+source_file="res://assets/pc_sprites/SKIPLOOM.png"
+dest_files=["res://.godot/imported/SKIPLOOM.png-acc2a8be7eed541c0e2f8b8ea3403b8f.ctex"]
 
 [params]
 

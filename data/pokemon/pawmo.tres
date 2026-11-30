@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://eu2u0uw64nwc"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://pwryilnkbw4n"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_bd01y"]
 
@@ -9,6 +9,8 @@ display_name = "Pawmo"
 id = "pawmo"
 types = Array[int]([3, 6])
 sr = "3"
+size_category = "miúdo"
+size_meters = 0.4
 min_level = 5
 evolution_stage = 2
 armor_class = 13

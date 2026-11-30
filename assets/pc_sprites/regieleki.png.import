@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyupujk5qnto8"
-path="res://.godot/imported/regieleki.png-68e0c067b63556aaa265161a0f05f36f.ctex"
+uid="uid://bvfc5f618i00b"
+path="res://.godot/imported/REGIELEKI.png-25896a450eb0b244346ce3c9174aa9b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/regieleki.png"
-dest_files=["res://.godot/imported/regieleki.png-68e0c067b63556aaa265161a0f05f36f.ctex"]
+source_file="res://assets/pc_sprites/REGIELEKI.png"
+dest_files=["res://.godot/imported/REGIELEKI.png-25896a450eb0b244346ce3c9174aa9b3.ctex"]
 
 [params]
 

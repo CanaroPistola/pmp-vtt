@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqcjvjw8nqhe0"
-path="res://.godot/imported/sigilyph.png-be17a849e22fb226945ae0481baaeb9d.ctex"
+uid="uid://cwl2e4kep45m0"
+path="res://.godot/imported/SIGILYPH.png-0591a2a398fc02c20a1f6a6b5ef7c6bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sigilyph.png"
-dest_files=["res://.godot/imported/sigilyph.png-be17a849e22fb226945ae0481baaeb9d.ctex"]
+source_file="res://assets/pc_sprites/SIGILYPH.png"
+dest_files=["res://.godot/imported/SIGILYPH.png-0591a2a398fc02c20a1f6a6b5ef7c6bb.ctex"]
 
 [params]
 

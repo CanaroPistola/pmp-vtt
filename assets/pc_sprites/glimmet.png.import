@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0sjrk7mg0qwo"
-path="res://.godot/imported/glimmet.png-677ecb045107b4b65799073b4e87d6d6.ctex"
+uid="uid://8gjsfo0cam2m"
+path="res://.godot/imported/GLIMMET.png-e0e270bab14b0a4def603f90cd4f91cb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/glimmet.png"
-dest_files=["res://.godot/imported/glimmet.png-677ecb045107b4b65799073b4e87d6d6.ctex"]
+source_file="res://assets/pc_sprites/GLIMMET.png"
+dest_files=["res://.godot/imported/GLIMMET.png-e0e270bab14b0a4def603f90cd4f91cb.ctex"]
 
 [params]
 

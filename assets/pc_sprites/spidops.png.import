@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcfjavfwxga4p"
-path="res://.godot/imported/spidops.png-aaaaac6eaa8e78f743874d832bc4b746.ctex"
+uid="uid://bxlsyok64amtc"
+path="res://.godot/imported/SPIDOPS.png-d16180a2b8289057f7adbdd096e12333.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/spidops.png"
-dest_files=["res://.godot/imported/spidops.png-aaaaac6eaa8e78f743874d832bc4b746.ctex"]
+source_file="res://assets/pc_sprites/SPIDOPS.png"
+dest_files=["res://.godot/imported/SPIDOPS.png-d16180a2b8289057f7adbdd096e12333.ctex"]
 
 [params]
 

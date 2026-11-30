@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cihurco4eg0ae"
-path="res://.godot/imported/tyrunt.png-52c97793b4370ef606a72f7a5d959f1c.ctex"
+uid="uid://88wygxby1j63"
+path="res://.godot/imported/TYRUNT.png-44742bf16ed50044b7bf94e75eff8e96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tyrunt.png"
-dest_files=["res://.godot/imported/tyrunt.png-52c97793b4370ef606a72f7a5d959f1c.ctex"]
+source_file="res://assets/pc_sprites/shiny/TYRUNT.png"
+dest_files=["res://.godot/imported/TYRUNT.png-44742bf16ed50044b7bf94e75eff8e96.ctex"]
 
 [params]
 

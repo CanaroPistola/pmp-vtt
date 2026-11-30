@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dm8wpfv4osjkw"
-path="res://.godot/imported/pawmo.png-6d917fd7621a328c6e8fb2d4203f07e7.ctex"
+uid="uid://bu86k01o163lx"
+path="res://.godot/imported/PAWMO.png-4b1fa83c9e5cc9cd067b863b543ca70c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pawmo.png"
-dest_files=["res://.godot/imported/pawmo.png-6d917fd7621a328c6e8fb2d4203f07e7.ctex"]
+source_file="res://assets/pc_sprites/PAWMO.png"
+dest_files=["res://.godot/imported/PAWMO.png-4b1fa83c9e5cc9cd067b863b543ca70c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8yp3dvabd3p3"
-path="res://.godot/imported/quaxly.png-b54f9e128e0b0f44ff48e536db8b6a5f.ctex"
+uid="uid://doykqsis3ef0g"
+path="res://.godot/imported/QUAXLY.png-6492996decf82ef4df9e38bd73e247a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/quaxly.png"
-dest_files=["res://.godot/imported/quaxly.png-b54f9e128e0b0f44ff48e536db8b6a5f.ctex"]
+source_file="res://assets/pc_sprites/QUAXLY.png"
+dest_files=["res://.godot/imported/QUAXLY.png-6492996decf82ef4df9e38bd73e247a8.ctex"]
 
 [params]
 

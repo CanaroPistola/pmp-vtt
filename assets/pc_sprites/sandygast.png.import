@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqk88wpaoy7ah"
-path="res://.godot/imported/sandygast.png-f2f99b902bb12715f6adaf3389d6e44d.ctex"
+uid="uid://csduyvpxqu1de"
+path="res://.godot/imported/SANDYGAST.png-a22fe3ea06f550abefcaa10fe4d402ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sandygast.png"
-dest_files=["res://.godot/imported/sandygast.png-f2f99b902bb12715f6adaf3389d6e44d.ctex"]
+source_file="res://assets/pc_sprites/SANDYGAST.png"
+dest_files=["res://.godot/imported/SANDYGAST.png-a22fe3ea06f550abefcaa10fe4d402ca.ctex"]
 
 [params]
 

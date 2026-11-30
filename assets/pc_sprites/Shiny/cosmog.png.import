@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://n0wayl401fdy"
-path="res://.godot/imported/cosmog.png-e3c31275b0baa074ea72a4aea19984db.ctex"
+uid="uid://o5pwhcn6u8jb"
+path="res://.godot/imported/COSMOG.png-d4f964161c9306394aca822a0c9947c4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cosmog.png"
-dest_files=["res://.godot/imported/cosmog.png-e3c31275b0baa074ea72a4aea19984db.ctex"]
+source_file="res://assets/pc_sprites/shiny/COSMOG.png"
+dest_files=["res://.godot/imported/COSMOG.png-d4f964161c9306394aca822a0c9947c4.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj7ja86p4vgjc"
-path="res://.godot/imported/arctozolt.png-2caa11f426dc2e9132f2d72387d9779a.ctex"
+uid="uid://boslmjugrm2bg"
+path="res://.godot/imported/ARCTOZOLT.png-4c0089907eb62f9ddb0c5ced45d6917e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arctozolt.png"
-dest_files=["res://.godot/imported/arctozolt.png-2caa11f426dc2e9132f2d72387d9779a.ctex"]
+source_file="res://assets/pc_sprites/ARCTOZOLT.png"
+dest_files=["res://.godot/imported/ARCTOZOLT.png-4c0089907eb62f9ddb0c5ced45d6917e.ctex"]
 
 [params]
 

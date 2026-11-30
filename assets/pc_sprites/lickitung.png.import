@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://41s3sjcyk4bh"
-path="res://.godot/imported/lickitung.png-661e22fc18d453c4256383b2ee616d1f.ctex"
+uid="uid://c06cq642xvncj"
+path="res://.godot/imported/LICKITUNG.png-30bc6459cf21e29406d58d566ed05ffd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lickitung.png"
-dest_files=["res://.godot/imported/lickitung.png-661e22fc18d453c4256383b2ee616d1f.ctex"]
+source_file="res://assets/pc_sprites/LICKITUNG.png"
+dest_files=["res://.godot/imported/LICKITUNG.png-30bc6459cf21e29406d58d566ed05ffd.ctex"]
 
 [params]
 

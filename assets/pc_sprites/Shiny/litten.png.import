@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://diveuf2cgdgx0"
-path="res://.godot/imported/litten.png-c8408a9cb81a38355c96213133e7bf68.ctex"
+uid="uid://cp6b8akdhtbke"
+path="res://.godot/imported/LITTEN.png-24dfafffe4a74ab282d974decf01fdc0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/litten.png"
-dest_files=["res://.godot/imported/litten.png-c8408a9cb81a38355c96213133e7bf68.ctex"]
+source_file="res://assets/pc_sprites/shiny/LITTEN.png"
+dest_files=["res://.godot/imported/LITTEN.png-24dfafffe4a74ab282d974decf01fdc0.ctex"]
 
 [params]
 

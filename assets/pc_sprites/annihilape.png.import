@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btdx5775ucs3l"
-path="res://.godot/imported/annihilape.png-365b918c525ed722355db42f8f3b1780.ctex"
+uid="uid://x6ua7gpxdbna"
+path="res://.godot/imported/ANNIHILAPE.png-9d75e77454e680bf14c7a8c12951b660.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/annihilape.png"
-dest_files=["res://.godot/imported/annihilape.png-365b918c525ed722355db42f8f3b1780.ctex"]
+source_file="res://assets/pc_sprites/ANNIHILAPE.png"
+dest_files=["res://.godot/imported/ANNIHILAPE.png-9d75e77454e680bf14c7a8c12951b660.ctex"]
 
 [params]
 

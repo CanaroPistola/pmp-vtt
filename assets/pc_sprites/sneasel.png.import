@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbf7fl3hrgbx0"
-path="res://.godot/imported/sneasel.png-70aa5e8ae37269388ba1750e014b6297.ctex"
+uid="uid://do5m6u4t542tc"
+path="res://.godot/imported/SNEASEL.png-42793f073b63712d28a3b50b32a897c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sneasel.png"
-dest_files=["res://.godot/imported/sneasel.png-70aa5e8ae37269388ba1750e014b6297.ctex"]
+source_file="res://assets/pc_sprites/SNEASEL.png"
+dest_files=["res://.godot/imported/SNEASEL.png-42793f073b63712d28a3b50b32a897c7.ctex"]
 
 [params]
 

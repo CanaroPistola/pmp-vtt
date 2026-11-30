@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4dq1o1xvlnb2"
-path="res://.godot/imported/dracozolt.png-a6ee9a38aeb5f1cbb6ac085e1752024e.ctex"
+uid="uid://b2w1qmorvfgx1"
+path="res://.godot/imported/DRACOZOLT.png-d5f281ba437e9edf30f83873fb6277af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dracozolt.png"
-dest_files=["res://.godot/imported/dracozolt.png-a6ee9a38aeb5f1cbb6ac085e1752024e.ctex"]
+source_file="res://assets/pc_sprites/DRACOZOLT.png"
+dest_files=["res://.godot/imported/DRACOZOLT.png-d5f281ba437e9edf30f83873fb6277af.ctex"]
 
 [params]
 

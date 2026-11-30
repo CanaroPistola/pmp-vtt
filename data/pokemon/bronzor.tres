@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bl3v6jgnuhxls"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bn7spw4rnivmf"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_yp4wv"]
 
@@ -9,9 +9,14 @@ display_name = "Bronzor"
 id = "bronzor"
 types = Array[int]([16, 10])
 sr = "2"
+size_category = "miúdo"
+size_meters = 0.5
 evolution_stage = 1
 armor_class = 15
 hit_points = 19
+movement = {
+3: 4.5
+}
 attributes = {
 0: 12,
 1: 8,

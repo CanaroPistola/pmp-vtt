@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biwxkq18ppiyk"
-path="res://.godot/imported/happiny.png-b72a195c812a1c287b66d1355b3c2240.ctex"
+uid="uid://cclxdhcfsquml"
+path="res://.godot/imported/HAPPINY.png-870608a1def03d82a5b9c1606f70ccd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/happiny.png"
-dest_files=["res://.godot/imported/happiny.png-b72a195c812a1c287b66d1355b3c2240.ctex"]
+source_file="res://assets/pc_sprites/HAPPINY.png"
+dest_files=["res://.godot/imported/HAPPINY.png-870608a1def03d82a5b9c1606f70ccd2.ctex"]
 
 [params]
 

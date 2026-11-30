@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvd4ru53lrf"
-path="res://.godot/imported/scatterbug.png-e1cb5a227534da0b4c1093fcde2c2a91.ctex"
+uid="uid://327iypc5q37n"
+path="res://.godot/imported/SCATTERBUG.png-9e7ed1692ca22986762593b13009d264.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/scatterbug.png"
-dest_files=["res://.godot/imported/scatterbug.png-e1cb5a227534da0b4c1093fcde2c2a91.ctex"]
+source_file="res://assets/pc_sprites/SCATTERBUG.png"
+dest_files=["res://.godot/imported/SCATTERBUG.png-9e7ed1692ca22986762593b13009d264.ctex"]
 
 [params]
 

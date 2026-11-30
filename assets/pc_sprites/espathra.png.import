@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cp4bh8622ppu6"
-path="res://.godot/imported/espathra.png-a59d2c9989e968f09355638a5631ff90.ctex"
+uid="uid://c7yrr0f7qnvk4"
+path="res://.godot/imported/ESPATHRA.png-e095a3d324c1bf7df86c9bc9affa4bf9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/espathra.png"
-dest_files=["res://.godot/imported/espathra.png-a59d2c9989e968f09355638a5631ff90.ctex"]
+source_file="res://assets/pc_sprites/ESPATHRA.png"
+dest_files=["res://.godot/imported/ESPATHRA.png-e095a3d324c1bf7df86c9bc9affa4bf9.ctex"]
 
 [params]
 

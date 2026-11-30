@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xg2wiy3o6jg6"
-path="res://.godot/imported/weavile.png-354654b019ff6a88dc34b354f9d442b7.ctex"
+uid="uid://b0lq4kx5hy38h"
+path="res://.godot/imported/WEAVILE.png-87b30f79384ab87a120f7556a4a4cd5b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/weavile.png"
-dest_files=["res://.godot/imported/weavile.png-354654b019ff6a88dc34b354f9d442b7.ctex"]
+source_file="res://assets/pc_sprites/WEAVILE.png"
+dest_files=["res://.godot/imported/WEAVILE.png-87b30f79384ab87a120f7556a4a4cd5b.ctex"]
 
 [params]
 

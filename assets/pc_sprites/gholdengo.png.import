@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dny86htg2a3r1"
-path="res://.godot/imported/gholdengo.png-fad8e1a451c24fa4d4c7dd21465c581f.ctex"
+uid="uid://dylaq7y5aflfd"
+path="res://.godot/imported/GHOLDENGO.png-a3563368636ec488ef896475ef0e011c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gholdengo.png"
-dest_files=["res://.godot/imported/gholdengo.png-fad8e1a451c24fa4d4c7dd21465c581f.ctex"]
+source_file="res://assets/pc_sprites/GHOLDENGO.png"
+dest_files=["res://.godot/imported/GHOLDENGO.png-a3563368636ec488ef896475ef0e011c.ctex"]
 
 [params]
 

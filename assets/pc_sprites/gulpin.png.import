@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7oqwum2xqgt3"
-path="res://.godot/imported/gulpin.png-862c24b9cdf892f77aff3fdc2c5106b4.ctex"
+uid="uid://go46qlv8e7hi"
+path="res://.godot/imported/GULPIN.png-5741cd48f248181f33d17c72df103f88.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gulpin.png"
-dest_files=["res://.godot/imported/gulpin.png-862c24b9cdf892f77aff3fdc2c5106b4.ctex"]
+source_file="res://assets/pc_sprites/GULPIN.png"
+dest_files=["res://.godot/imported/GULPIN.png-5741cd48f248181f33d17c72df103f88.ctex"]
 
 [params]
 

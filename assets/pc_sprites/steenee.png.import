@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3b1yrf52edsu"
-path="res://.godot/imported/steenee.png-6c50b303fd26c5b7e88b35a4c76822f6.ctex"
+uid="uid://cpu32k5qhogc5"
+path="res://.godot/imported/STEENEE.png-9d6688a9b914f92de0be0adee99ad392.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/steenee.png"
-dest_files=["res://.godot/imported/steenee.png-6c50b303fd26c5b7e88b35a4c76822f6.ctex"]
+source_file="res://assets/pc_sprites/STEENEE.png"
+dest_files=["res://.godot/imported/STEENEE.png-9d6688a9b914f92de0be0adee99ad392.ctex"]
 
 [params]
 

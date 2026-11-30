@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl4dnfv20spho"
-path="res://.godot/imported/graveler.png-3a06cb8bd6d991ef3e13db5fe182e9d4.ctex"
+uid="uid://d1gx8kgndcguu"
+path="res://.godot/imported/GRAVELER.png-d3c7816b0f544b714133f8a3cbb39f0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/graveler.png"
-dest_files=["res://.godot/imported/graveler.png-3a06cb8bd6d991ef3e13db5fe182e9d4.ctex"]
+source_file="res://assets/pc_sprites/shiny/GRAVELER.png"
+dest_files=["res://.godot/imported/GRAVELER.png-d3c7816b0f544b714133f8a3cbb39f0c.ctex"]
 
 [params]
 

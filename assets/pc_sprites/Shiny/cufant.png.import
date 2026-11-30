@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ku8e63ltroac"
-path="res://.godot/imported/cufant.png-0b64589e150bc6c9832c7122299e94da.ctex"
+uid="uid://cm3pptyar7tck"
+path="res://.godot/imported/CUFANT.png-c6ccaff7e1b237fdea181e55f90f8231.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cufant.png"
-dest_files=["res://.godot/imported/cufant.png-0b64589e150bc6c9832c7122299e94da.ctex"]
+source_file="res://assets/pc_sprites/shiny/CUFANT.png"
+dest_files=["res://.godot/imported/CUFANT.png-c6ccaff7e1b237fdea181e55f90f8231.ctex"]
 
 [params]
 

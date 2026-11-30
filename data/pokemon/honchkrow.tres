@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c8eihnfsof6si"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bvoletl3jh8d6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_r4an0"]
 
@@ -9,13 +9,16 @@ display_name = "Honchkrow"
 id = "honchkrow"
 types = Array[int]([15, 9])
 sr = "10"
+size_category = "pequeno"
+size_meters = 0.9
 min_level = 8
 evolution_stage = 2
 armor_class = 14
 hit_points = 89
 hit_dice = "d12"
 movement = {
-0: 6.0
+0: 6.0,
+3: 9.0
 }
 attributes = {
 0: 16,

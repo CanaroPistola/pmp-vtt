@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bd5jbgccekjur"
-path="res://.godot/imported/sunkern.png-d786197442ff8e7e8bb8970a176b558e.ctex"
+uid="uid://cm31cyuiff6cj"
+path="res://.godot/imported/SUNKERN.png-0ec79d3339a8cf67e00600f3816f866f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sunkern.png"
-dest_files=["res://.godot/imported/sunkern.png-d786197442ff8e7e8bb8970a176b558e.ctex"]
+source_file="res://assets/pc_sprites/SUNKERN.png"
+dest_files=["res://.godot/imported/SUNKERN.png-0ec79d3339a8cf67e00600f3816f866f.ctex"]
 
 [params]
 

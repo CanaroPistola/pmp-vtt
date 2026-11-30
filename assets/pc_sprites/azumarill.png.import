@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bv8kscqlqdg"
-path="res://.godot/imported/azumarill.png-33ec50fa7f9dc48e41ac8645b84f29af.ctex"
+uid="uid://byl3yfua2qx1u"
+path="res://.godot/imported/AZUMARILL.png-658c5d67b642538635934ec5399d1bf1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/azumarill.png"
-dest_files=["res://.godot/imported/azumarill.png-33ec50fa7f9dc48e41ac8645b84f29af.ctex"]
+source_file="res://assets/pc_sprites/AZUMARILL.png"
+dest_files=["res://.godot/imported/AZUMARILL.png-658c5d67b642538635934ec5399d1bf1.ctex"]
 
 [params]
 

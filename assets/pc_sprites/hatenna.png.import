@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5meuus5xbxvn"
-path="res://.godot/imported/hatenna.png-7b25b9b18ac5d5e9b8c5412ff557b069.ctex"
+uid="uid://c53oel3lbyugv"
+path="res://.godot/imported/HATENNA.png-cc3cfed3ecec0aeea762dbd9bbdee99b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hatenna.png"
-dest_files=["res://.godot/imported/hatenna.png-7b25b9b18ac5d5e9b8c5412ff557b069.ctex"]
+source_file="res://assets/pc_sprites/HATENNA.png"
+dest_files=["res://.godot/imported/HATENNA.png-cc3cfed3ecec0aeea762dbd9bbdee99b.ctex"]
 
 [params]
 

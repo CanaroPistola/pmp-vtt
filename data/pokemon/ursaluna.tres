@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cild64shr7qny"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bdl22fetpvase"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_iptsl"]
 
@@ -9,6 +9,8 @@ display_name = "Ursaluna"
 id = "ursaluna"
 types = Array[int]([8, 0])
 sr = "14"
+size_category = "médio"
+size_meters = 2.4
 min_level = 10
 evolution_stage = 3
 armor_class = 16
@@ -16,7 +18,8 @@ hit_points = 132
 hit_dice = "d12"
 movement = {
 0: 9.0,
-2: 9.0
+2: 9.0,
+4: 4.5
 }
 attributes = {
 0: 19,
@@ -54,7 +57,8 @@ variant_data = {
 "Ursaluna": {
 "diff": {},
 "display_name": "Ursaluna",
-"is_default": true
+"is_default": true,
+"original_species": "Ursaluna"
 },
 "Ursaluna Lua Sangrenta": {
 "diff": {
@@ -86,9 +90,12 @@ variant_data = {
 "range_m": 12.0,
 "type": 0
 }],
+"size_category": "grande",
+"size_meters": 2.7,
 "skills": [2, 3, 8, 12, 17]
 },
 "display_name": "Ursaluna Lua Sangrenta",
-"is_default": false
+"is_default": false,
+"original_species": "Ursaluna Lua Sangrenta"
 }
 }

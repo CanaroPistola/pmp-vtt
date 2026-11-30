@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://co34iyk67pphr"
-path="res://.godot/imported/pichu.png-0d36e1011932a291c1d4351c5ccc7ad3.ctex"
+uid="uid://bljjh4nty60sw"
+path="res://.godot/imported/PICHU.png-5979c564b6a6d9778fa5e52928666db0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pichu.png"
-dest_files=["res://.godot/imported/pichu.png-0d36e1011932a291c1d4351c5ccc7ad3.ctex"]
+source_file="res://assets/pc_sprites/PICHU.png"
+dest_files=["res://.godot/imported/PICHU.png-5979c564b6a6d9778fa5e52928666db0.ctex"]
 
 [params]
 

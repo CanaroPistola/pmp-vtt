@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2pfywffds3qv"
-path="res://.godot/imported/dubwool.png-2b3aeadfc5efa4895e273b9a27811f01.ctex"
+uid="uid://tq84i8rv48yo"
+path="res://.godot/imported/DUBWOOL.png-f64c5a0fa3d6589d6b87cbd2df67fbec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dubwool.png"
-dest_files=["res://.godot/imported/dubwool.png-2b3aeadfc5efa4895e273b9a27811f01.ctex"]
+source_file="res://assets/pc_sprites/DUBWOOL.png"
+dest_files=["res://.godot/imported/DUBWOOL.png-f64c5a0fa3d6589d6b87cbd2df67fbec.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xathg5gmoxe"
-path="res://.godot/imported/ampharos.png-c58be87a11c30d03427946dfa264e2af.ctex"
+uid="uid://ctxm6tbloekj2"
+path="res://.godot/imported/AMPHAROS.png-a4aa9778bd4845ab2f6f45575b67677d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ampharos.png"
-dest_files=["res://.godot/imported/ampharos.png-c58be87a11c30d03427946dfa264e2af.ctex"]
+source_file="res://assets/pc_sprites/shiny/AMPHAROS.png"
+dest_files=["res://.godot/imported/AMPHAROS.png-a4aa9778bd4845ab2f6f45575b67677d.ctex"]
 
 [params]
 

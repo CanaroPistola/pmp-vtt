@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0agl2gx4uqyq"
-path="res://.godot/imported/bellsprout.png-94979e25c26604a8b8fe6b9fc06fe09b.ctex"
+uid="uid://c4jkoerhly07e"
+path="res://.godot/imported/BELLSPROUT.png-b16ff3df7ebb9ef001ddbaf3403c45d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bellsprout.png"
-dest_files=["res://.godot/imported/bellsprout.png-94979e25c26604a8b8fe6b9fc06fe09b.ctex"]
+source_file="res://assets/pc_sprites/BELLSPROUT.png"
+dest_files=["res://.godot/imported/BELLSPROUT.png-b16ff3df7ebb9ef001ddbaf3403c45d3.ctex"]
 
 [params]
 

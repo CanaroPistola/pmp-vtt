@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b70ycipc3ltwf"
-path="res://.godot/imported/cinccino.png-fa7ed0cd05472ad1b067322b4f0b161d.ctex"
+uid="uid://cxud7om7ts3h3"
+path="res://.godot/imported/CINCCINO.png-9c8f3440228d86da78fd869c40ab1f94.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cinccino.png"
-dest_files=["res://.godot/imported/cinccino.png-fa7ed0cd05472ad1b067322b4f0b161d.ctex"]
+source_file="res://assets/pc_sprites/shiny/CINCCINO.png"
+dest_files=["res://.godot/imported/CINCCINO.png-9c8f3440228d86da78fd869c40ab1f94.ctex"]
 
 [params]
 

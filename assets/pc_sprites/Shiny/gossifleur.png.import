@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqr2g7mhlseku"
-path="res://.godot/imported/gossifleur.png-1ba4fb4800dd821205d5910a1403681b.ctex"
+uid="uid://ccb1hnof0xcrt"
+path="res://.godot/imported/GOSSIFLEUR.png-b1121b396c8a9df4cdedbe056c8588d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gossifleur.png"
-dest_files=["res://.godot/imported/gossifleur.png-1ba4fb4800dd821205d5910a1403681b.ctex"]
+source_file="res://assets/pc_sprites/shiny/GOSSIFLEUR.png"
+dest_files=["res://.godot/imported/GOSSIFLEUR.png-b1121b396c8a9df4cdedbe056c8588d4.ctex"]
 
 [params]
 

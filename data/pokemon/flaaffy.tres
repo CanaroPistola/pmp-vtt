@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://j644x4kervaf"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://beqa7dr73bld4"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_v2c0j"]
 
@@ -9,6 +9,8 @@ display_name = "Flaaffy"
 id = "flaaffy"
 types = Array[int]([3])
 sr = "4"
+size_category = "pequeno"
+size_meters = 0.8
 min_level = 5
 evolution_stage = 2
 armor_class = 13

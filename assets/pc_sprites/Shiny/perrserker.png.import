@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfeuff3iihnkm"
-path="res://.godot/imported/perrserker.png-49980daf9755a2f9f0401af5d0ea309f.ctex"
+uid="uid://ddoj1nryubjym"
+path="res://.godot/imported/PERRSERKER.png-2bbb6bf52bd8ea71b3404b6c929c854b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/perrserker.png"
-dest_files=["res://.godot/imported/perrserker.png-49980daf9755a2f9f0401af5d0ea309f.ctex"]
+source_file="res://assets/pc_sprites/shiny/PERRSERKER.png"
+dest_files=["res://.godot/imported/PERRSERKER.png-2bbb6bf52bd8ea71b3404b6c929c854b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kkc3icfipp2j"
-path="res://.godot/imported/gothitelle.png-6380620659b1006ae0cd3a8c6898a6d3.ctex"
+uid="uid://dk05uboc2pved"
+path="res://.godot/imported/GOTHITELLE.png-6a21003cae2d38b3f5f68fa770e8249f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gothitelle.png"
-dest_files=["res://.godot/imported/gothitelle.png-6380620659b1006ae0cd3a8c6898a6d3.ctex"]
+source_file="res://assets/pc_sprites/GOTHITELLE.png"
+dest_files=["res://.godot/imported/GOTHITELLE.png-6a21003cae2d38b3f5f68fa770e8249f.ctex"]
 
 [params]
 

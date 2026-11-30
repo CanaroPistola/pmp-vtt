@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dok176s18kjxq"
-path="res://.godot/imported/gimmighoul.png-82d2fdf9488d5f4efbd8375303b3120e.ctex"
+uid="uid://bkhahvkapxh0f"
+path="res://.godot/imported/GIMMIGHOUL.png-cc8585cf6fb886fba5b3ea5e6b9ea31a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gimmighoul.png"
-dest_files=["res://.godot/imported/gimmighoul.png-82d2fdf9488d5f4efbd8375303b3120e.ctex"]
+source_file="res://assets/pc_sprites/GIMMIGHOUL.png"
+dest_files=["res://.godot/imported/GIMMIGHOUL.png-cc8585cf6fb886fba5b3ea5e6b9ea31a.ctex"]
 
 [params]
 

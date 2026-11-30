@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b62ask33tcyf5"
-path="res://.godot/imported/poliwrath.png-3a11f80037b994af37175b5d40c3e63a.ctex"
+uid="uid://cbl74d4kokdcj"
+path="res://.godot/imported/POLIWRATH.png-3794cddcb101325b737df3ea9eda411a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/poliwrath.png"
-dest_files=["res://.godot/imported/poliwrath.png-3a11f80037b994af37175b5d40c3e63a.ctex"]
+source_file="res://assets/pc_sprites/shiny/POLIWRATH.png"
+dest_files=["res://.godot/imported/POLIWRATH.png-3794cddcb101325b737df3ea9eda411a.ctex"]
 
 [params]
 

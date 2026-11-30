@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgp3fsc1oh1lt"
-path="res://.godot/imported/skiddo.png-68278f233f9222f253b26e28cc04243c.ctex"
+uid="uid://bohagap3r6mad"
+path="res://.godot/imported/SKIDDO.png-7672fdab0916d1ed72014735fd3e384d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/skiddo.png"
-dest_files=["res://.godot/imported/skiddo.png-68278f233f9222f253b26e28cc04243c.ctex"]
+source_file="res://assets/pc_sprites/shiny/SKIDDO.png"
+dest_files=["res://.godot/imported/SKIDDO.png-7672fdab0916d1ed72014735fd3e384d.ctex"]
 
 [params]
 

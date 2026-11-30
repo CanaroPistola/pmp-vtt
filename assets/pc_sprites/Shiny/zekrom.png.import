@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxo6dvy4yve8g"
-path="res://.godot/imported/zekrom.png-1d35d7bbbaec48533f0e35c6e8571fcb.ctex"
+uid="uid://b1hm7qednf6uv"
+path="res://.godot/imported/ZEKROM.png-3ac01c7f28581c825418fd669e2d2f24.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zekrom.png"
-dest_files=["res://.godot/imported/zekrom.png-1d35d7bbbaec48533f0e35c6e8571fcb.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZEKROM.png"
+dest_files=["res://.godot/imported/ZEKROM.png-3ac01c7f28581c825418fd669e2d2f24.ctex"]
 
 [params]
 

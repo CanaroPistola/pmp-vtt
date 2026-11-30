@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://53qqi2fs5tgf"
-path="res://.godot/imported/bruxish.png-6c4187a510a1c0003417b81f954df9c9.ctex"
+uid="uid://dc8i6k1f8jvyw"
+path="res://.godot/imported/BRUXISH.png-be91ed6810f512dc4f68b82affe1033f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bruxish.png"
-dest_files=["res://.godot/imported/bruxish.png-6c4187a510a1c0003417b81f954df9c9.ctex"]
+source_file="res://assets/pc_sprites/BRUXISH.png"
+dest_files=["res://.godot/imported/BRUXISH.png-be91ed6810f512dc4f68b82affe1033f.ctex"]
 
 [params]
 

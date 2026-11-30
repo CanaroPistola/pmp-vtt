@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d06bbslyw8rtu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b6ib3y131ak3e"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_0558q"]
 
@@ -9,6 +9,8 @@ display_name = "Eiscue"
 id = "eiscue"
 types = Array[int]([5])
 sr = "8"
+size_category = "médio"
+size_meters = 1.4
 min_level = 5
 evolution_stage = 1
 armor_class = 17
@@ -53,11 +55,13 @@ variant_data = {
 }
 },
 "display_name": "Eiscue Cara Derretida",
-"is_default": false
+"is_default": false,
+"original_species": "Eiscue Cara Derretida"
 },
 "Eiscue Cara de Gelo": {
 "diff": {},
 "display_name": "Eiscue Cara de Gelo",
-"is_default": true
+"is_default": true,
+"original_species": "Eiscue Cara de Gelo"
 }
 }

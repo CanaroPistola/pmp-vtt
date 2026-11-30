@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://box3q23mpismm"
-path="res://.godot/imported/throh.png-e87dd1e91f5d2df8785641a29b185372.ctex"
+uid="uid://c5x1sqas0lpux"
+path="res://.godot/imported/THROH.png-d9bde343a09f92c7065644169f03e647.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/throh.png"
-dest_files=["res://.godot/imported/throh.png-e87dd1e91f5d2df8785641a29b185372.ctex"]
+source_file="res://assets/pc_sprites/shiny/THROH.png"
+dest_files=["res://.godot/imported/THROH.png-d9bde343a09f92c7065644169f03e647.ctex"]
 
 [params]
 

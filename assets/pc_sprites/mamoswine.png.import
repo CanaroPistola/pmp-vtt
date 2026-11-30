@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://buijt0xf00nbo"
-path="res://.godot/imported/mamoswine.png-aec41e1ee1febb38eed5a2db146b5023.ctex"
+uid="uid://b46g44ip0002c"
+path="res://.godot/imported/MAMOSWINE.png-0f3bdd16516479e0885e4486f7efaa6b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mamoswine.png"
-dest_files=["res://.godot/imported/mamoswine.png-aec41e1ee1febb38eed5a2db146b5023.ctex"]
+source_file="res://assets/pc_sprites/MAMOSWINE.png"
+dest_files=["res://.godot/imported/MAMOSWINE.png-0f3bdd16516479e0885e4486f7efaa6b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://roil8l71kw6l"
-path="res://.godot/imported/dustox.png-09882256a012c3d090794387dcfe9ad6.ctex"
+uid="uid://boow8o61fxx5q"
+path="res://.godot/imported/DUSTOX.png-e9827a1be209f361713c811d36e23ea7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dustox.png"
-dest_files=["res://.godot/imported/dustox.png-09882256a012c3d090794387dcfe9ad6.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUSTOX.png"
+dest_files=["res://.godot/imported/DUSTOX.png-e9827a1be209f361713c811d36e23ea7.ctex"]
 
 [params]
 

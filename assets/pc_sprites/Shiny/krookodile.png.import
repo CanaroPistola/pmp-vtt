@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://w1vkts7m3gwl"
-path="res://.godot/imported/krookodile.png-ff061f552cc04baf92e4a665c8878aab.ctex"
+uid="uid://bc5vhf3wgvkd2"
+path="res://.godot/imported/KROOKODILE.png-decf4cff89f52a0fed29f5c77ed2131c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/krookodile.png"
-dest_files=["res://.godot/imported/krookodile.png-ff061f552cc04baf92e4a665c8878aab.ctex"]
+source_file="res://assets/pc_sprites/shiny/KROOKODILE.png"
+dest_files=["res://.godot/imported/KROOKODILE.png-decf4cff89f52a0fed29f5c77ed2131c.ctex"]
 
 [params]
 

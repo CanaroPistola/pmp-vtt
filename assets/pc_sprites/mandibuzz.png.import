@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq0emb6q756xe"
-path="res://.godot/imported/mandibuzz.png-547211743d431add11dae756c4888736.ctex"
+uid="uid://bji0ry7s84qwp"
+path="res://.godot/imported/MANDIBUZZ.png-1c21cfa3ebf470f616a2910c7eb58d0e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mandibuzz.png"
-dest_files=["res://.godot/imported/mandibuzz.png-547211743d431add11dae756c4888736.ctex"]
+source_file="res://assets/pc_sprites/MANDIBUZZ.png"
+dest_files=["res://.godot/imported/MANDIBUZZ.png-1c21cfa3ebf470f616a2910c7eb58d0e.ctex"]
 
 [params]
 

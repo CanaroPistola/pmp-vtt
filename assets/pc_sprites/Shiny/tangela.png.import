@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3xf62b7mn2pi"
-path="res://.godot/imported/tangela.png-ba90bbeff316590cf75a94c4159ecc7e.ctex"
+uid="uid://df5as74ytubde"
+path="res://.godot/imported/TANGELA.png-79e9a73f0b1ae3a5cad9e71c3ecd3fa3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tangela.png"
-dest_files=["res://.godot/imported/tangela.png-ba90bbeff316590cf75a94c4159ecc7e.ctex"]
+source_file="res://assets/pc_sprites/shiny/TANGELA.png"
+dest_files=["res://.godot/imported/TANGELA.png-79e9a73f0b1ae3a5cad9e71c3ecd3fa3.ctex"]
 
 [params]
 

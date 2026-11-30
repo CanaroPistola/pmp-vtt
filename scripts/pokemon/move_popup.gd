@@ -66,15 +66,12 @@ var _type_textures: Dictionary = {}
 func _ready() -> void:
 	close_requested.connect(hide)
 	
-	# Opcional: Deixa o texto do título e do nome do tipo mais bonito
 	title_label.add_theme_font_size_override("font_size", 24)
 	type_name.add_theme_font_size_override("font_size", 16)
 
-## Preenche os dados do popup. Chame este método ao clicar no MoveSlot.
 func setup(move: MoveData, pkmn: PokemonInstance, current_pp: int) -> void:
 	if not move or not pkmn: return
 	
-	# 1. Textos Básicos
 	title_label.text = move.display_name.to_upper()
 	pp_value.text = "%d/%d" % [current_pp, move.pp]
 	cost_value.text = move.get_activation_display()
@@ -83,13 +80,9 @@ func setup(move: MoveData, pkmn: PokemonInstance, current_pp: int) -> void:
 	power_value.text = move.get_move_power_string()
 	desc_label.text = move.description
 
-	# 2. Cálculo de Dano
 	_calculate_damage(move, pkmn)
-
-	# 3. Cores e Imagem do Tipo
 	_apply_type_visuals(move.type)
 	
-	# Abre a janela centralizada na tela
 	popup_centered()
 
 func _calculate_damage(move: MoveData, pkmn: PokemonInstance) -> void:
@@ -97,38 +90,51 @@ func _calculate_damage(move: MoveData, pkmn: PokemonInstance) -> void:
 		damage_value.text = "Status"
 		return
 		
-	# Pega a string de dados baseada no nível (ex: "2d12")
 	var dice_str = move.get_damage_string(pkmn.level)
 	if dice_str == "":
 		damage_value.text = "Status"
 		return
 		
-	# Pega o modificador do atributo (ex: FOR ou DES)
 	var mod_value = 0
 	if not move.move_power_attributes.is_empty():
-		# Se tiver mais de um (ex: FOR/DES), pega o maior modificador entre eles
 		for attr in move.move_power_attributes:
 			var mod = pkmn.get_attribute_modifier(attr)
 			if mod > mod_value:
 				mod_value = mod
 				
-	# Aplica a penalidade/acréscimo do Move (ex: -2)
 	mod_value += move.move_power_modifier
 	
-	# Calcula STAB
 	var stab = 0
-	# Verifica se o tipo do move está nos tipos do Pokémon
 	var pkmn_types = pkmn.get_form_data().get("types", [])
 	if move.type in pkmn_types:
 		stab = pkmn.stab
 		
-	# Monta o texto final. Ex: 2d12 + 3 + 2
 	var final_text = dice_str
 	if mod_value != 0:
 		final_text += (" + %d" % mod_value) if mod_value > 0 else (" - %d" % abs(mod_value))
 	if stab != 0:
 		final_text += " + %d (STAB)" % stab
 		
+	# Adiciona avisos de talentos
+	if "atacante_bestial" in pkmn.talents:
+		final_text += "\n* Pode rerrolar os dados de dano (Atacante Bestial)"
+		
+	if "mestre_de_combate_corpo_a_corpo" in pkmn.talents and move.range_category == MoveData.RangeCategory.MELEE:
+		final_text += "\n* Pode usar -5 no acerto para +10 no dano (Mestre Corpo a Corpo)"
+		
+	if "mestre_de_combate_a_distancia" in pkmn.talents and move.range_category in [
+			MoveData.RangeCategory.RANGED, 
+			MoveData.RangeCategory.SPECIAL, 
+			MoveData.RangeCategory.SELF_OR_RANGED
+		]:
+		final_text += "\n* Pode usar -5 no acerto para +10 no dano (Mestre à Distância)"
+		
+	if "controlador_de_area" in pkmn.talents and move.is_area():
+		final_text += "\n* Alcance da área dobrado (Controlador de Área)"
+		
+	if "escultor_de_poder" in pkmn.talents and move.is_area():
+		final_text += "\n* Pode proteger aliados na área (Escultor de Poder)"
+
 	damage_value.text = final_text
 
 func _apply_type_visuals(type: Constants.PokemonType) -> void:
@@ -136,27 +142,23 @@ func _apply_type_visuals(type: Constants.PokemonType) -> void:
 	var dark_color = color.darkened(0.4)
 	var light_color = color.lightened(0.2)
 	
-	# Pinta o painel principal (Borda e Fundo)
 	var style_main = StyleBoxFlat.new()
 	style_main.bg_color = light_color
 	style_main.border_color = dark_color
-	style_main.set_border_width_all(4) # Borda grossa igual a imagem de referência
+	style_main.set_border_width_all(4)
 	style_main.set_corner_radius_all(8)
 	panel_main.add_theme_stylebox_override("panel", style_main)
 	
-	# Pinta o painel do título (Fundo escuro)
 	var title_style = StyleBoxFlat.new()
 	title_style.bg_color = dark_color
 	title_style.set_corner_radius_all(4)
 	title_panel.add_theme_stylebox_override("panel", title_style)
 	
-	# Ajusta a cor da fonte do título (Preto se a cor for clara, Branco se for escura)
 	var text_color = Color.BLACK if color.get_luminance() > 0.5 else Color.WHITE
 	title_label.add_theme_color_override("font_color", text_color)
 	
-	# Pinta o painel de descrição (Fundo bege/creme)
 	var desc_style = StyleBoxFlat.new()
-	desc_style.bg_color = Color(0.96, 0.93, 0.86) # Cor creme
+	desc_style.bg_color = Color(0.96, 0.93, 0.86)
 	desc_style.set_corner_radius_all(4)
 	desc_style.content_margin_left = 8
 	desc_style.content_margin_right = 8
@@ -164,11 +166,9 @@ func _apply_type_visuals(type: Constants.PokemonType) -> void:
 	desc_style.content_margin_bottom = 8
 	desc_panel.add_theme_stylebox_override("panel", desc_style)
 	
-	# Coloca o nome do tipo no rodapé
 	type_name.text = TYPE_NAMES.get(type, "???")
-	type_name.add_theme_color_override("font_color", Color.WHITE) # Como o fundo é colorido, a fonte fica branca
+	type_name.add_theme_color_override("font_color", Color.WHITE)
 	
-	# Carrega a imagem do tipo
 	var type_name_str = Constants.PokemonType.keys()[type].to_lower()
 	var path = TYPE_ASSET_DIR + type_name_str + ".png"
 	if ResourceLoader.exists(path):

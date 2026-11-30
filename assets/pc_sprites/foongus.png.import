@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l1xpw1dx47gi"
-path="res://.godot/imported/foongus.png-9024fcdb8f84089a82e1d9cfdc279394.ctex"
+uid="uid://cop6uq5eiarsf"
+path="res://.godot/imported/FOONGUS.png-e1949924f80b803f29f5b40e8484752a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/foongus.png"
-dest_files=["res://.godot/imported/foongus.png-9024fcdb8f84089a82e1d9cfdc279394.ctex"]
+source_file="res://assets/pc_sprites/FOONGUS.png"
+dest_files=["res://.godot/imported/FOONGUS.png-e1949924f80b803f29f5b40e8484752a.ctex"]
 
 [params]
 

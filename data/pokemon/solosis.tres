@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://belswlm10ryfo"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://n7u4g2mak2p0"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wwu4w"]
 
@@ -9,9 +9,14 @@ display_name = "Solosis"
 id = "solosis"
 types = Array[int]([10])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 12
 hit_points = 17
+movement = {
+3: 4.5
+}
 attributes = {
 0: 10,
 1: 10,

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dijp3s8ntqoe0"
-path="res://.godot/imported/lombre.png-e1014976556650e64af0fef52aa1fc4c.ctex"
+uid="uid://5sitfm8ygfec"
+path="res://.godot/imported/LOMBRE.png-66674a8b11cf4d4c0d17eed3d41c9e4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lombre.png"
-dest_files=["res://.godot/imported/lombre.png-e1014976556650e64af0fef52aa1fc4c.ctex"]
+source_file="res://assets/pc_sprites/shiny/LOMBRE.png"
+dest_files=["res://.godot/imported/LOMBRE.png-66674a8b11cf4d4c0d17eed3d41c9e4b.ctex"]
 
 [params]
 

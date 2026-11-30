@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://w47i6htj8h6y"
-path="res://.godot/imported/smeargle.png-ed1044df0fda5f228601d53f185db9ce.ctex"
+uid="uid://ch4nlb7ae7rnf"
+path="res://.godot/imported/SMEARGLE.png-87b9c8fb1e5c5a5cf84cfe50e69e67af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/smeargle.png"
-dest_files=["res://.godot/imported/smeargle.png-ed1044df0fda5f228601d53f185db9ce.ctex"]
+source_file="res://assets/pc_sprites/shiny/SMEARGLE.png"
+dest_files=["res://.godot/imported/SMEARGLE.png-87b9c8fb1e5c5a5cf84cfe50e69e67af.ctex"]
 
 [params]
 

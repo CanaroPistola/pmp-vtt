@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bgukev1bhuidn"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bhbl1u8gdfaok"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_m14ik"]
 
@@ -9,6 +9,8 @@ display_name = "Arctovish"
 id = "arctovish"
 types = Array[int]([2, 5])
 sr = "11"
+size_category = "médio"
+size_meters = 2.0
 min_level = 8
 evolution_stage = 1
 armor_class = 16

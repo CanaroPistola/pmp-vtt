@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gbqw2b70kmr6"
-path="res://.godot/imported/stunfisk.png-44b099378efa146bb592ce596b6ccf67.ctex"
+uid="uid://dkgd5rvof3brx"
+path="res://.godot/imported/STUNFISK.png-ef49bd176e5391c73bea176d0fe2bacf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/stunfisk.png"
-dest_files=["res://.godot/imported/stunfisk.png-44b099378efa146bb592ce596b6ccf67.ctex"]
+source_file="res://assets/pc_sprites/STUNFISK.png"
+dest_files=["res://.godot/imported/STUNFISK.png-ef49bd176e5391c73bea176d0fe2bacf.ctex"]
 
 [params]
 

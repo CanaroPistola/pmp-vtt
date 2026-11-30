@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://lp7wpvlvlo2j"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://wq88wo2skvye"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_c4tou"]
 
@@ -9,6 +9,8 @@ display_name = "Kingambit"
 id = "kingambit"
 types = Array[int]([15, 16])
 sr = "14"
+size_category = "médio"
+size_meters = 2.0
 min_level = 10
 evolution_stage = 3
 armor_class = 17

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blmaaeovf8uub"
-path="res://.godot/imported/lillipup.png-80a6177d616c1feba480b01bf8963193.ctex"
+uid="uid://ckw2ii6dxl8x8"
+path="res://.godot/imported/LILLIPUP.png-927d99730d78a6e6655b90374ca6bba0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lillipup.png"
-dest_files=["res://.godot/imported/lillipup.png-80a6177d616c1feba480b01bf8963193.ctex"]
+source_file="res://assets/pc_sprites/shiny/LILLIPUP.png"
+dest_files=["res://.godot/imported/LILLIPUP.png-927d99730d78a6e6655b90374ca6bba0.ctex"]
 
 [params]
 

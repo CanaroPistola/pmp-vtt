@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc16bis0001qu"
-path="res://.godot/imported/grookey.png-0f3ba9fe13697883aace2aaf39bc6223.ctex"
+uid="uid://dx5yllxvixpd2"
+path="res://.godot/imported/GROOKEY.png-b61a8313fbf6ad20f8c161eb37a967fa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/grookey.png"
-dest_files=["res://.godot/imported/grookey.png-0f3ba9fe13697883aace2aaf39bc6223.ctex"]
+source_file="res://assets/pc_sprites/GROOKEY.png"
+dest_files=["res://.godot/imported/GROOKEY.png-b61a8313fbf6ad20f8c161eb37a967fa.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bja6f6xfdad8w"
-path="res://.godot/imported/solosis.png-4486aaf6aa5fa9756a72bc59a17918bb.ctex"
+uid="uid://iyvf8ic5r35a"
+path="res://.godot/imported/SOLOSIS.png-d1187ce58ec4eb7e1e1874f3e12b5851.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/solosis.png"
-dest_files=["res://.godot/imported/solosis.png-4486aaf6aa5fa9756a72bc59a17918bb.ctex"]
+source_file="res://assets/pc_sprites/SOLOSIS.png"
+dest_files=["res://.godot/imported/SOLOSIS.png-d1187ce58ec4eb7e1e1874f3e12b5851.ctex"]
 
 [params]
 

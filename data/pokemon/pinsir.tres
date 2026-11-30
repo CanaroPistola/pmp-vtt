@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://qdn7275xw3ay"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://eagt40fjrk8b"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_kpwe3"]
 
@@ -9,6 +9,7 @@ display_name = "Pinsir"
 id = "pinsir"
 types = Array[int]([11])
 sr = "9"
+size_category = "pequeno"
 min_level = 5
 evolution_stage = 1
 armor_class = 16

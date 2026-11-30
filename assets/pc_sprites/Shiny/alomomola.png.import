@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cysqs3sbvkqwu"
-path="res://.godot/imported/alomomola.png-17f230cee42fdeb841a7dddba16a4856.ctex"
+uid="uid://dfmqx0xvi6jmr"
+path="res://.godot/imported/ALOMOMOLA.png-e2835f7f6d2ba191816850a19283dfec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/alomomola.png"
-dest_files=["res://.godot/imported/alomomola.png-17f230cee42fdeb841a7dddba16a4856.ctex"]
+source_file="res://assets/pc_sprites/shiny/ALOMOMOLA.png"
+dest_files=["res://.godot/imported/ALOMOMOLA.png-e2835f7f6d2ba191816850a19283dfec.ctex"]
 
 [params]
 

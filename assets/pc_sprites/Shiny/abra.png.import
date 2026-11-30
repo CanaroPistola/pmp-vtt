@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj6iqg20ecnjo"
-path="res://.godot/imported/abra.png-a9753f67ecc9b3e07f098ef668d5b566.ctex"
+uid="uid://c3quo7tjdw8xb"
+path="res://.godot/imported/ABRA.png-62b38bcff489088d6bd9d1681b430f13.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/abra.png"
-dest_files=["res://.godot/imported/abra.png-a9753f67ecc9b3e07f098ef668d5b566.ctex"]
+source_file="res://assets/pc_sprites/shiny/ABRA.png"
+dest_files=["res://.godot/imported/ABRA.png-62b38bcff489088d6bd9d1681b430f13.ctex"]
 
 [params]
 

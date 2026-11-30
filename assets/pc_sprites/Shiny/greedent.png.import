@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs1rm67cxnrpm"
-path="res://.godot/imported/greedent.png-2fa1a86bac4a723f254cf7e0006827ba.ctex"
+uid="uid://cwtub5vbi6fw"
+path="res://.godot/imported/GREEDENT.png-0918293dfd991152529ec56807da07b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/greedent.png"
-dest_files=["res://.godot/imported/greedent.png-2fa1a86bac4a723f254cf7e0006827ba.ctex"]
+source_file="res://assets/pc_sprites/shiny/GREEDENT.png"
+dest_files=["res://.godot/imported/GREEDENT.png-0918293dfd991152529ec56807da07b7.ctex"]
 
 [params]
 

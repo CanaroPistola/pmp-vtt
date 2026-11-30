@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bpmgvxbhos1mb"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dmivmmwj4dwfn"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_7106w"]
 
@@ -9,6 +9,8 @@ display_name = "Slowking"
 id = "slowking"
 types = Array[int]([2, 10])
 sr = "11"
+size_category = "médio"
+size_meters = 2.0
 min_level = 8
 evolution_stage = 2
 armor_class = 16
@@ -51,7 +53,8 @@ variant_data = {
 "Slowking": {
 "diff": {},
 "display_name": "Slowking",
-"is_default": true
+"is_default": true,
+"original_species": "Slowking"
 },
 "Slowking de Galar": {
 "diff": {
@@ -82,9 +85,12 @@ variant_data = {
 "starting_moves": ["Acid", "Curse", "Eerie Spell", "Growl", "Nasty Plot", "Power Gem", "Swagger", "Tackle"],
 "tms": ["tm_1", "tm_10", "tm_13", "tm_16", "tm_22", "tm_25", "tm_29", "tm_30", "tm_35", "tm_38", "tm_42", "tm_51", "tm_55", "tm_57", "tm_67", "tm_74", "tm_83", "tm_85", "tm_87", "tm_91", "tm_94", "tm_97", "tm_100", "tm_103", "tm_106", "tm_110", "tm_113", "tm_114", "tm_120", "tm_122", "tm_129", "tm_130", "tm_135", "tm_136", "tm_139", "tm_141", "tm_144", "tm_145", "tm_147", "tm_156", "tm_157", "tm_159", "tm_165", "tm_166", "tm_171", "tm_174", "tm_176", "tm_178", "tm_185", "tm_191", "tm_196", "tm_199", "tm_200", "tm_201", "tm_202", "tm_204", "tm_205", "tm_207", "tm_209", "tm_210", "tm_214", "tm_228", "tm_229", "tm_234", "tm_240", "tm_244", "tm_248", "tm_249", "tm_250", "tm_253", "tm_255", "tm_256", "tm_266", "tm_268", "tm_270", "tm_271", "tm_275", "tm_277", "tm_282", "tm_283", "tm_286", "tm_292", "tm_293", "tm_296", "tm_297", "tm_300", "tm_301", "tm_307", "tm_311", "tm_312", "tm_313", "tm_314", "tm_317", "tm_321"]
 },
+"size_category": "médio",
+"size_meters": 1.8,
 "types": [7, 10]
 },
 "display_name": "Slowking de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Slowking de Galar"
 }
 }

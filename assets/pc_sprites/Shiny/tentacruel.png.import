@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://13p8q42lknr1"
-path="res://.godot/imported/tentacruel.png-e23711650f1fcb8886373307804039d8.ctex"
+uid="uid://di4mluxeyq6gb"
+path="res://.godot/imported/TENTACRUEL.png-6877ba61f58df3670284c54d216e1a37.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tentacruel.png"
-dest_files=["res://.godot/imported/tentacruel.png-e23711650f1fcb8886373307804039d8.ctex"]
+source_file="res://assets/pc_sprites/shiny/TENTACRUEL.png"
+dest_files=["res://.godot/imported/TENTACRUEL.png-6877ba61f58df3670284c54d216e1a37.ctex"]
 
 [params]
 

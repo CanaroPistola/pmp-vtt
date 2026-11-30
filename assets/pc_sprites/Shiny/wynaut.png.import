@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds1isg8ct5csb"
-path="res://.godot/imported/wynaut.png-8579f6d87186df239917013c7c88de8f.ctex"
+uid="uid://cco0vdapi2yi"
+path="res://.godot/imported/WYNAUT.png-6dc50f9ddc5e9cfd843855000ce31f35.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wynaut.png"
-dest_files=["res://.godot/imported/wynaut.png-8579f6d87186df239917013c7c88de8f.ctex"]
+source_file="res://assets/pc_sprites/shiny/WYNAUT.png"
+dest_files=["res://.godot/imported/WYNAUT.png-6dc50f9ddc5e9cfd843855000ce31f35.ctex"]
 
 [params]
 

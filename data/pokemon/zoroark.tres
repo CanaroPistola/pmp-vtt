@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://7x1m36kh65yr"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cp6g0mwj85nb7"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_tpy3y"]
 
@@ -9,6 +9,8 @@ display_name = "Zoroark"
 id = "zoroark"
 types = Array[int]([15])
 sr = "12"
+size_category = "médio"
+size_meters = 1.6
 min_level = 8
 evolution_stage = 2
 armor_class = 15
@@ -50,7 +52,8 @@ variant_data = {
 "Zoroark": {
 "diff": {},
 "display_name": "Zoroark",
-"is_default": true
+"is_default": true,
+"original_species": "Zoroark"
 },
 "Zoroark de Hisui": {
 "diff": {
@@ -73,6 +76,7 @@ variant_data = {
 "types": [0, 13]
 },
 "display_name": "Zoroark de Hisui",
-"is_default": false
+"is_default": false,
+"original_species": "Zoroark de Hisui"
 }
 }

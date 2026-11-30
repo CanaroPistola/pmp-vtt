@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbcgnoeo0fpf4"
-path="res://.godot/imported/spectrier.png-ee95226ae8b6498dd57519bdea834e61.ctex"
+uid="uid://ccoai8o68favw"
+path="res://.godot/imported/SPECTRIER.png-daf7129f42888c6b859a0cb758e7be36.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/spectrier.png"
-dest_files=["res://.godot/imported/spectrier.png-ee95226ae8b6498dd57519bdea834e61.ctex"]
+source_file="res://assets/pc_sprites/SPECTRIER.png"
+dest_files=["res://.godot/imported/SPECTRIER.png-daf7129f42888c6b859a0cb758e7be36.ctex"]
 
 [params]
 

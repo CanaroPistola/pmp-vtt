@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5ykb6yijaid4"
-path="res://.godot/imported/staryu.png-589689b59f3d131b77cb1351ec66ec60.ctex"
+uid="uid://ba08y5rwpo3c5"
+path="res://.godot/imported/STARYU.png-c885471c3666d26510a9fb117bdc04a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/staryu.png"
-dest_files=["res://.godot/imported/staryu.png-589689b59f3d131b77cb1351ec66ec60.ctex"]
+source_file="res://assets/pc_sprites/STARYU.png"
+dest_files=["res://.godot/imported/STARYU.png-c885471c3666d26510a9fb117bdc04a8.ctex"]
 
 [params]
 

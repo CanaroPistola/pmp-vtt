@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt6lw6ytejbjc"
-path="res://.godot/imported/houndour.png-9ccf39169f6dfd0fcdfbe1e3033c2ffd.ctex"
+uid="uid://bepi71a32tol2"
+path="res://.godot/imported/HOUNDOUR.png-12b9ed84e369b279f3def1a52ac142b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/houndour.png"
-dest_files=["res://.godot/imported/houndour.png-9ccf39169f6dfd0fcdfbe1e3033c2ffd.ctex"]
+source_file="res://assets/pc_sprites/shiny/HOUNDOUR.png"
+dest_files=["res://.godot/imported/HOUNDOUR.png-12b9ed84e369b279f3def1a52ac142b7.ctex"]
 
 [params]
 

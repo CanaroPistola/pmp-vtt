@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mmgdljfvunqf"
-path="res://.godot/imported/tynamo.png-e6b9583739ef333cb8b878b30927b326.ctex"
+uid="uid://ce027edrc8im3"
+path="res://.godot/imported/TYNAMO.png-4c7caf04610b91d2a6acc53a7708d703.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tynamo.png"
-dest_files=["res://.godot/imported/tynamo.png-e6b9583739ef333cb8b878b30927b326.ctex"]
+source_file="res://assets/pc_sprites/shiny/TYNAMO.png"
+dest_files=["res://.godot/imported/TYNAMO.png-4c7caf04610b91d2a6acc53a7708d703.ctex"]
 
 [params]
 

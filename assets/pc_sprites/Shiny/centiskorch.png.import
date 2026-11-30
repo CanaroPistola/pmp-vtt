@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dg7y0h5hscrni"
-path="res://.godot/imported/centiskorch.png-12d254647b288f888d7d8f1b1fa58a82.ctex"
+uid="uid://cqvqloxwovm6u"
+path="res://.godot/imported/CENTISKORCH.png-5bcc545a63d1c94797374b3a5dc57fc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/centiskorch.png"
-dest_files=["res://.godot/imported/centiskorch.png-12d254647b288f888d7d8f1b1fa58a82.ctex"]
+source_file="res://assets/pc_sprites/shiny/CENTISKORCH.png"
+dest_files=["res://.godot/imported/CENTISKORCH.png-5bcc545a63d1c94797374b3a5dc57fc7.ctex"]
 
 [params]
 

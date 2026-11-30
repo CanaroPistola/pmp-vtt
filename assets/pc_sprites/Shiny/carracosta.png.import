@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxntfqqxcjxlq"
-path="res://.godot/imported/carracosta.png-a88d0a9ba011e5d46380c32ac2e571a2.ctex"
+uid="uid://cdfxnko1m8eal"
+path="res://.godot/imported/CARRACOSTA.png-5c98c25c628ece60e8e13d5919046f04.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/carracosta.png"
-dest_files=["res://.godot/imported/carracosta.png-a88d0a9ba011e5d46380c32ac2e571a2.ctex"]
+source_file="res://assets/pc_sprites/shiny/CARRACOSTA.png"
+dest_files=["res://.godot/imported/CARRACOSTA.png-5c98c25c628ece60e8e13d5919046f04.ctex"]
 
 [params]
 

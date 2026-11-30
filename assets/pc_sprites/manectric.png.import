@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcff0ma12cqbx"
-path="res://.godot/imported/manectric.png-9c8e1d2497a5d127466e1b4ba25d1052.ctex"
+uid="uid://cr7of4okdwv57"
+path="res://.godot/imported/MANECTRIC.png-417e6d5290b8c604cacfaa534338cd24.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/manectric.png"
-dest_files=["res://.godot/imported/manectric.png-9c8e1d2497a5d127466e1b4ba25d1052.ctex"]
+source_file="res://assets/pc_sprites/MANECTRIC.png"
+dest_files=["res://.godot/imported/MANECTRIC.png-417e6d5290b8c604cacfaa534338cd24.ctex"]
 
 [params]
 

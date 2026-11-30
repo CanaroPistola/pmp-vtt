@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbq7di6ipmrvu"
-path="res://.godot/imported/reuniclus.png-a76304fb88c9d59ea1cb6cd1b01ba10e.ctex"
+uid="uid://j5ydour554id"
+path="res://.godot/imported/REUNICLUS.png-c5ddc8122f5f48ba351a2fa95ac9d00c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/reuniclus.png"
-dest_files=["res://.godot/imported/reuniclus.png-a76304fb88c9d59ea1cb6cd1b01ba10e.ctex"]
+source_file="res://assets/pc_sprites/REUNICLUS.png"
+dest_files=["res://.godot/imported/REUNICLUS.png-c5ddc8122f5f48ba351a2fa95ac9d00c.ctex"]
 
 [params]
 

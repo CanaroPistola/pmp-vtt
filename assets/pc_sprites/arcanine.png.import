@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci7aw3fixy4st"
-path="res://.godot/imported/arcanine.png-c907a5618d6b0ea49f5368765ecd8059.ctex"
+uid="uid://c2tku35v107k3"
+path="res://.godot/imported/ARCANINE.png-3603855a40860087ef7270d2bb57009b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/arcanine.png"
-dest_files=["res://.godot/imported/arcanine.png-c907a5618d6b0ea49f5368765ecd8059.ctex"]
+source_file="res://assets/pc_sprites/ARCANINE.png"
+dest_files=["res://.godot/imported/ARCANINE.png-3603855a40860087ef7270d2bb57009b.ctex"]
 
 [params]
 

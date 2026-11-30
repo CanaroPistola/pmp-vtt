@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bv42gkl3ovvw8"
-path="res://.godot/imported/roggenrola.png-404ca3f035a9bda2a596824f0080cfb1.ctex"
+uid="uid://d13muak3fl0yn"
+path="res://.godot/imported/ROGGENROLA.png-6d15e6a976cfbf9dba5634a9f861cf2a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/roggenrola.png"
-dest_files=["res://.godot/imported/roggenrola.png-404ca3f035a9bda2a596824f0080cfb1.ctex"]
+source_file="res://assets/pc_sprites/shiny/ROGGENROLA.png"
+dest_files=["res://.godot/imported/ROGGENROLA.png-6d15e6a976cfbf9dba5634a9f861cf2a.ctex"]
 
 [params]
 

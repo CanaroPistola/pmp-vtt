@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6ljrvc1rbufu"
-path="res://.godot/imported/miraidon.png-81df443069ed7cd63dafe12311721fea.ctex"
+uid="uid://dh2135gqe5j40"
+path="res://.godot/imported/MIRAIDON.png-ba2f4697bcb48e4e8a11a75eb543f3a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/miraidon.png"
-dest_files=["res://.godot/imported/miraidon.png-81df443069ed7cd63dafe12311721fea.ctex"]
+source_file="res://assets/pc_sprites/MIRAIDON.png"
+dest_files=["res://.godot/imported/MIRAIDON.png-ba2f4697bcb48e4e8a11a75eb543f3a5.ctex"]
 
 [params]
 

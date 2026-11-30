@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bipnogn3qccqs"
-path="res://.godot/imported/rellor.png-feb40fbf1d5aef076ce167be38c537f7.ctex"
+uid="uid://cu1rt12cdjudb"
+path="res://.godot/imported/RELLOR.png-a055db762517eb7f2761174f7ef2553b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/rellor.png"
-dest_files=["res://.godot/imported/rellor.png-feb40fbf1d5aef076ce167be38c537f7.ctex"]
+source_file="res://assets/pc_sprites/RELLOR.png"
+dest_files=["res://.godot/imported/RELLOR.png-a055db762517eb7f2761174f7ef2553b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gmvepycuartk"
-path="res://.godot/imported/meltan.png-6e3e478c9dce33daa96edc9314edfd58.ctex"
+uid="uid://bsctdy8siguua"
+path="res://.godot/imported/MELTAN.png-26f50c0ade044ee581bdd8a739a26d66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/meltan.png"
-dest_files=["res://.godot/imported/meltan.png-6e3e478c9dce33daa96edc9314edfd58.ctex"]
+source_file="res://assets/pc_sprites/MELTAN.png"
+dest_files=["res://.godot/imported/MELTAN.png-26f50c0ade044ee581bdd8a739a26d66.ctex"]
 
 [params]
 

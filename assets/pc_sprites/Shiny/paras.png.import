@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjibv4qq4f6ta"
-path="res://.godot/imported/paras.png-4e0866ca3dbe044ab7f1072e7b85ca17.ctex"
+uid="uid://dxpfn621djau0"
+path="res://.godot/imported/PARAS.png-b59b68793702ca82f552bc182a9cf81c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/paras.png"
-dest_files=["res://.godot/imported/paras.png-4e0866ca3dbe044ab7f1072e7b85ca17.ctex"]
+source_file="res://assets/pc_sprites/shiny/PARAS.png"
+dest_files=["res://.godot/imported/PARAS.png-b59b68793702ca82f552bc182a9cf81c.ctex"]
 
 [params]
 

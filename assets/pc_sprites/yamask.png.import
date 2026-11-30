@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnlv12bymkc8g"
-path="res://.godot/imported/yamask.png-78586ba867f131f7d1d36adc3a8d1aef.ctex"
+uid="uid://wn1modn0i0hd"
+path="res://.godot/imported/YAMASK.png-b6b5e3e62fee998b5660a8c3e485e2dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/yamask.png"
-dest_files=["res://.godot/imported/yamask.png-78586ba867f131f7d1d36adc3a8d1aef.ctex"]
+source_file="res://assets/pc_sprites/YAMASK.png"
+dest_files=["res://.godot/imported/YAMASK.png-b6b5e3e62fee998b5660a8c3e485e2dc.ctex"]
 
 [params]
 

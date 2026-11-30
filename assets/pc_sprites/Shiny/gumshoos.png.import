@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3yllpilh2gw3"
-path="res://.godot/imported/gumshoos.png-fa899d46d7a67ba89fc3e86cea46f7ff.ctex"
+uid="uid://5py01qt4w1b6"
+path="res://.godot/imported/GUMSHOOS.png-155ab9c2caa7761d376881444c252c0a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gumshoos.png"
-dest_files=["res://.godot/imported/gumshoos.png-fa899d46d7a67ba89fc3e86cea46f7ff.ctex"]
+source_file="res://assets/pc_sprites/shiny/GUMSHOOS.png"
+dest_files=["res://.godot/imported/GUMSHOOS.png-155ab9c2caa7761d376881444c252c0a.ctex"]
 
 [params]
 

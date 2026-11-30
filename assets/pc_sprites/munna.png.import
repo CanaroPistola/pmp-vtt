@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://be7apt1xouw2"
-path="res://.godot/imported/munna.png-0e32a4a93662d7851ebe597008c73437.ctex"
+uid="uid://dld0mr435q2nb"
+path="res://.godot/imported/MUNNA.png-2f0f4e530c4223ff6760ae1c8c729c41.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/munna.png"
-dest_files=["res://.godot/imported/munna.png-0e32a4a93662d7851ebe597008c73437.ctex"]
+source_file="res://assets/pc_sprites/MUNNA.png"
+dest_files=["res://.godot/imported/MUNNA.png-2f0f4e530c4223ff6760ae1c8c729c41.ctex"]
 
 [params]
 

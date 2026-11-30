@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://g6icyevj0jdc"
-path="res://.godot/imported/heracross.png-3125911cc3ed3253cba05c3cf974607d.ctex"
+uid="uid://cibjuv2ua1gqr"
+path="res://.godot/imported/HERACROSS.png-780767474399fa4e1822a23952c74156.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/heracross.png"
-dest_files=["res://.godot/imported/heracross.png-3125911cc3ed3253cba05c3cf974607d.ctex"]
+source_file="res://assets/pc_sprites/shiny/HERACROSS.png"
+dest_files=["res://.godot/imported/HERACROSS.png-780767474399fa4e1822a23952c74156.ctex"]
 
 [params]
 

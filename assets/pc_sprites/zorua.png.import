@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xwot74j265gv"
-path="res://.godot/imported/zorua.png-36a6223161926b152b8b6e8c420e6174.ctex"
+uid="uid://bhiavdxwxsggy"
+path="res://.godot/imported/ZORUA.png-a073c51cf5bcba3874b799a53207a73b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zorua.png"
-dest_files=["res://.godot/imported/zorua.png-36a6223161926b152b8b6e8c420e6174.ctex"]
+source_file="res://assets/pc_sprites/ZORUA.png"
+dest_files=["res://.godot/imported/ZORUA.png-a073c51cf5bcba3874b799a53207a73b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l08o1rxwpefn"
-path="res://.godot/imported/charizard.png-f6e7dcd763e2439dd6709f22afe0ab4e.ctex"
+uid="uid://j7v0ns5di37r"
+path="res://.godot/imported/CHARIZARD.png-559c12df285824c185b46c8d448002d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/charizard.png"
-dest_files=["res://.godot/imported/charizard.png-f6e7dcd763e2439dd6709f22afe0ab4e.ctex"]
+source_file="res://assets/pc_sprites/CHARIZARD.png"
+dest_files=["res://.godot/imported/CHARIZARD.png-559c12df285824c185b46c8d448002d3.ctex"]
 
 [params]
 

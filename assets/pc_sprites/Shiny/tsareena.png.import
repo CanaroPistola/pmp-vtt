@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1adueyrc0g76"
-path="res://.godot/imported/tsareena.png-9335f58e3fad772d7644579d2067b544.ctex"
+uid="uid://dcwublvjoh51k"
+path="res://.godot/imported/TSAREENA.png-b1b06068a8c264818f16085ee913dcf5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tsareena.png"
-dest_files=["res://.godot/imported/tsareena.png-9335f58e3fad772d7644579d2067b544.ctex"]
+source_file="res://assets/pc_sprites/shiny/TSAREENA.png"
+dest_files=["res://.godot/imported/TSAREENA.png-b1b06068a8c264818f16085ee913dcf5.ctex"]
 
 [params]
 

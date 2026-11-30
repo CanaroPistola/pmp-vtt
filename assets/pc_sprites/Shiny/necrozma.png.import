@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://57djng0n5spr"
-path="res://.godot/imported/necrozma.png-d90af5914863948f8fb812c2846b7e99.ctex"
+uid="uid://ccgxt2el5lst"
+path="res://.godot/imported/NECROZMA.png-7030be143f6a2c420afe3bd15c5125d6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/necrozma.png"
-dest_files=["res://.godot/imported/necrozma.png-d90af5914863948f8fb812c2846b7e99.ctex"]
+source_file="res://assets/pc_sprites/shiny/NECROZMA.png"
+dest_files=["res://.godot/imported/NECROZMA.png-7030be143f6a2c420afe3bd15c5125d6.ctex"]
 
 [params]
 

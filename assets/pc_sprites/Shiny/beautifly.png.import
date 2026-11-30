@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1xtwmy55exd1"
-path="res://.godot/imported/beautifly.png-ce6d9eafb1abc0e02dd2132f00d0ab68.ctex"
+uid="uid://c13sjhettp3wq"
+path="res://.godot/imported/BEAUTIFLY.png-dcbe23c0e394290fbbfac4731f91f2f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/beautifly.png"
-dest_files=["res://.godot/imported/beautifly.png-ce6d9eafb1abc0e02dd2132f00d0ab68.ctex"]
+source_file="res://assets/pc_sprites/shiny/BEAUTIFLY.png"
+dest_files=["res://.godot/imported/BEAUTIFLY.png-dcbe23c0e394290fbbfac4731f91f2f2.ctex"]
 
 [params]
 

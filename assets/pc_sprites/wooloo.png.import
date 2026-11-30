@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5dqsoq3yewr2"
-path="res://.godot/imported/wooloo.png-62b026aac7faebb4a858f4d5df1bec90.ctex"
+uid="uid://8tdi2gl2fnqr"
+path="res://.godot/imported/WOOLOO.png-b3248ea65f37e505c8345b83b010da4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wooloo.png"
-dest_files=["res://.godot/imported/wooloo.png-62b026aac7faebb4a858f4d5df1bec90.ctex"]
+source_file="res://assets/pc_sprites/WOOLOO.png"
+dest_files=["res://.godot/imported/WOOLOO.png-b3248ea65f37e505c8345b83b010da4f.ctex"]
 
 [params]
 

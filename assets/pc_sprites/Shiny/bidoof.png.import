@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dyvibejvc8g1o"
-path="res://.godot/imported/bidoof.png-5829bd4ff5351e1ae82adb1e9febd523.ctex"
+uid="uid://cwx1dfffy743k"
+path="res://.godot/imported/BIDOOF.png-3d6e089e394a045b1afb247869f9fad7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/bidoof.png"
-dest_files=["res://.godot/imported/bidoof.png-5829bd4ff5351e1ae82adb1e9febd523.ctex"]
+source_file="res://assets/pc_sprites/shiny/BIDOOF.png"
+dest_files=["res://.godot/imported/BIDOOF.png-3d6e089e394a045b1afb247869f9fad7.ctex"]
 
 [params]
 

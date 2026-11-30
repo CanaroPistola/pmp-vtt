@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yen87ew4ab1t"
-path="res://.godot/imported/whismur.png-43ce7957402e7649a5b7cd43b129b745.ctex"
+uid="uid://ducxsc11t12pg"
+path="res://.godot/imported/WHISMUR.png-9c0c33009ee6a08b92d82314a46b709f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/whismur.png"
-dest_files=["res://.godot/imported/whismur.png-43ce7957402e7649a5b7cd43b129b745.ctex"]
+source_file="res://assets/pc_sprites/shiny/WHISMUR.png"
+dest_files=["res://.godot/imported/WHISMUR.png-9c0c33009ee6a08b92d82314a46b709f.ctex"]
 
 [params]
 

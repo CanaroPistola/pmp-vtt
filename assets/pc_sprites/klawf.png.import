@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxenus5dgqt2a"
-path="res://.godot/imported/klawf.png-ed824eb168d659e424602f7823ee467e.ctex"
+uid="uid://bd13xupobh0xk"
+path="res://.godot/imported/KLAWF.png-bcd6e3ecf3668c260a596246d5c9ff17.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/klawf.png"
-dest_files=["res://.godot/imported/klawf.png-ed824eb168d659e424602f7823ee467e.ctex"]
+source_file="res://assets/pc_sprites/KLAWF.png"
+dest_files=["res://.godot/imported/KLAWF.png-bcd6e3ecf3668c260a596246d5c9ff17.ctex"]
 
 [params]
 

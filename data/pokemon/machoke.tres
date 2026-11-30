@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://rk410q3o054c"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dwlg350j8m7vr"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_ixmql"]
 
@@ -9,6 +9,8 @@ display_name = "Machoke"
 id = "machoke"
 types = Array[int]([6])
 sr = "5"
+size_category = "médio"
+size_meters = 1.5
 min_level = 5
 evolution_stage = 2
 armor_class = 14

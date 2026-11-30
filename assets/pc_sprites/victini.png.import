@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7ilo5lrt5xjc"
-path="res://.godot/imported/victini.png-2ddb8e0a3a33ac7c3ef52439cf8ed9c7.ctex"
+uid="uid://bsywmdyyd77kh"
+path="res://.godot/imported/VICTINI.png-63b3affe850a63a8bc1b9988dc1fd105.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/victini.png"
-dest_files=["res://.godot/imported/victini.png-2ddb8e0a3a33ac7c3ef52439cf8ed9c7.ctex"]
+source_file="res://assets/pc_sprites/VICTINI.png"
+dest_files=["res://.godot/imported/VICTINI.png-63b3affe850a63a8bc1b9988dc1fd105.ctex"]
 
 [params]
 

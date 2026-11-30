@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d11qag67bbi4x"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b3hkxbd4hq3u5"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_cdn4p"]
 
@@ -9,6 +9,8 @@ display_name = "Liepard"
 id = "liepard"
 types = Array[int]([15])
 sr = "8"
+size_category = "pequeno"
+size_meters = 1.1
 min_level = 5
 evolution_stage = 2
 armor_class = 14

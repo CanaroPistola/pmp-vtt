@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cydsbrrg4tct7"
-path="res://.godot/imported/zangoose.png-20280019e94aaf62c608f511137faba3.ctex"
+uid="uid://cpdtol56t4xfk"
+path="res://.godot/imported/ZANGOOSE.png-f3103009fd79fab362579581cf00f45f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zangoose.png"
-dest_files=["res://.godot/imported/zangoose.png-20280019e94aaf62c608f511137faba3.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZANGOOSE.png"
+dest_files=["res://.godot/imported/ZANGOOSE.png-f3103009fd79fab362579581cf00f45f.ctex"]
 
 [params]
 

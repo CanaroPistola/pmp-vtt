@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjdh418ilmsqk"
-path="res://.godot/imported/cyndaquil.png-7f3a8216cf5f3d6b82376fdb07c7a79b.ctex"
+uid="uid://k7knlbwqnxwq"
+path="res://.godot/imported/CYNDAQUIL.png-c3bd183c12128907815fd7ae4ac95496.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cyndaquil.png"
-dest_files=["res://.godot/imported/cyndaquil.png-7f3a8216cf5f3d6b82376fdb07c7a79b.ctex"]
+source_file="res://assets/pc_sprites/CYNDAQUIL.png"
+dest_files=["res://.godot/imported/CYNDAQUIL.png-c3bd183c12128907815fd7ae4ac95496.ctex"]
 
 [params]
 

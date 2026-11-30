@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dprfeo0s8ccox"
-path="res://.godot/imported/lunala.png-dbd4c3a292cfb1afb621893b8c44ab07.ctex"
+uid="uid://5dv83skr16am"
+path="res://.godot/imported/LUNALA.png-0349666fdace691d7cba68c757012a8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lunala.png"
-dest_files=["res://.godot/imported/lunala.png-dbd4c3a292cfb1afb621893b8c44ab07.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUNALA.png"
+dest_files=["res://.godot/imported/LUNALA.png-0349666fdace691d7cba68c757012a8d.ctex"]
 
 [params]
 

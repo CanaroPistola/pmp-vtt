@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://s65c8kiv3cdr"
-path="res://.godot/imported/typhlosion.png-7f7dec58e98a4b85c4824b475da03cb0.ctex"
+uid="uid://08f04vlcacr4"
+path="res://.godot/imported/TYPHLOSION.png-0fa34eef529a332ed7a98040dc4c11b8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/typhlosion.png"
-dest_files=["res://.godot/imported/typhlosion.png-7f7dec58e98a4b85c4824b475da03cb0.ctex"]
+source_file="res://assets/pc_sprites/shiny/TYPHLOSION.png"
+dest_files=["res://.godot/imported/TYPHLOSION.png-0fa34eef529a332ed7a98040dc4c11b8.ctex"]
 
 [params]
 

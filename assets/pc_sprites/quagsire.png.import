@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tp4qqggakceg"
-path="res://.godot/imported/quagsire.png-4c76ec983d3cedbdfe17ce6ada08c975.ctex"
+uid="uid://j0u422twypei"
+path="res://.godot/imported/QUAGSIRE.png-1fbae830fb5f8719ea8c4de07e14dad9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/quagsire.png"
-dest_files=["res://.godot/imported/quagsire.png-4c76ec983d3cedbdfe17ce6ada08c975.ctex"]
+source_file="res://assets/pc_sprites/QUAGSIRE.png"
+dest_files=["res://.godot/imported/QUAGSIRE.png-1fbae830fb5f8719ea8c4de07e14dad9.ctex"]
 
 [params]
 

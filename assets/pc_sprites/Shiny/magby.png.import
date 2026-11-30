@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv48by1q3ria6"
-path="res://.godot/imported/magby.png-7ae655d0d2e6b8c8c1011d67ace8075c.ctex"
+uid="uid://cuyfc00djlnfm"
+path="res://.godot/imported/MAGBY.png-ce504627e9405f2afdb6f07c0da0d182.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magby.png"
-dest_files=["res://.godot/imported/magby.png-7ae655d0d2e6b8c8c1011d67ace8075c.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGBY.png"
+dest_files=["res://.godot/imported/MAGBY.png-ce504627e9405f2afdb6f07c0da0d182.ctex"]
 
 [params]
 

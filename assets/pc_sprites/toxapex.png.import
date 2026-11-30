@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbbaxukfo8nkr"
-path="res://.godot/imported/toxapex.png-b0df571ee63fe7b67970823d9dc84ab2.ctex"
+uid="uid://dsabnsfq2xp78"
+path="res://.godot/imported/TOXAPEX.png-2092df6901b7a552c7449920aa74b989.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/toxapex.png"
-dest_files=["res://.godot/imported/toxapex.png-b0df571ee63fe7b67970823d9dc84ab2.ctex"]
+source_file="res://assets/pc_sprites/TOXAPEX.png"
+dest_files=["res://.godot/imported/TOXAPEX.png-2092df6901b7a552c7449920aa74b989.ctex"]
 
 [params]
 

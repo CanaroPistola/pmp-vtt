@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkevi50b5ool7"
-path="res://.godot/imported/tandemaus.png-a106d8b2bdd34d7433a1866b94a6e131.ctex"
+uid="uid://c672ea73lc7wd"
+path="res://.godot/imported/TANDEMAUS.png-9d9f6e0edd4a00dc56bdfde6f9addb96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tandemaus.png"
-dest_files=["res://.godot/imported/tandemaus.png-a106d8b2bdd34d7433a1866b94a6e131.ctex"]
+source_file="res://assets/pc_sprites/TANDEMAUS.png"
+dest_files=["res://.godot/imported/TANDEMAUS.png-9d9f6e0edd4a00dc56bdfde6f9addb96.ctex"]
 
 [params]
 

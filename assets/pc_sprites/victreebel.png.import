@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdyjq5m2qliyf"
-path="res://.godot/imported/victreebel.png-30457e3cfa1ebe23b340ccc164fe2f12.ctex"
+uid="uid://bguy15qy01sfd"
+path="res://.godot/imported/VICTREEBEL.png-6e5e3773f4d71b75622cbd5cbaf96dfc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/victreebel.png"
-dest_files=["res://.godot/imported/victreebel.png-30457e3cfa1ebe23b340ccc164fe2f12.ctex"]
+source_file="res://assets/pc_sprites/VICTREEBEL.png"
+dest_files=["res://.godot/imported/VICTREEBEL.png-6e5e3773f4d71b75622cbd5cbaf96dfc.ctex"]
 
 [params]
 

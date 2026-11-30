@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7wiiji8ffgws"
-path="res://.godot/imported/dugtrio.png-a3cf3c865b1eb2f892b1284d8e39c0ac.ctex"
+uid="uid://dnvn3is66jbff"
+path="res://.godot/imported/DUGTRIO.png-bc7ef6368bc09c71b2d10d7c06863035.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dugtrio.png"
-dest_files=["res://.godot/imported/dugtrio.png-a3cf3c865b1eb2f892b1284d8e39c0ac.ctex"]
+source_file="res://assets/pc_sprites/DUGTRIO.png"
+dest_files=["res://.godot/imported/DUGTRIO.png-bc7ef6368bc09c71b2d10d7c06863035.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhsq1ektmt180"
-path="res://.godot/imported/sinistcha.png-819af0a9838ac74cb4678f3243efe186.ctex"
+uid="uid://b5ve27w7h1xca"
+path="res://.godot/imported/SINISTCHA.png-2e308af70f14bce2db7e11d24da6b414.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sinistcha.png"
-dest_files=["res://.godot/imported/sinistcha.png-819af0a9838ac74cb4678f3243efe186.ctex"]
+source_file="res://assets/pc_sprites/SINISTCHA.png"
+dest_files=["res://.godot/imported/SINISTCHA.png-2e308af70f14bce2db7e11d24da6b414.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cloge57jxltja"
-path="res://.godot/imported/pumpkaboo.png-f40734f568a256f545b5be900e08a3b1.ctex"
+uid="uid://cqlnjqcqogpty"
+path="res://.godot/imported/PUMPKABOO.png-618d091df2278a680948476502dba151.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pumpkaboo.png"
-dest_files=["res://.godot/imported/pumpkaboo.png-f40734f568a256f545b5be900e08a3b1.ctex"]
+source_file="res://assets/pc_sprites/PUMPKABOO.png"
+dest_files=["res://.godot/imported/PUMPKABOO.png-618d091df2278a680948476502dba151.ctex"]
 
 [params]
 

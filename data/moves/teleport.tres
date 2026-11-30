@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://t06s05d7onn0"]
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c6j0fq1lyuk0d"]
 
 [ext_resource type="Script" uid="uid://dnutt1ictghku" path="res://scripts/data/move_data.gd" id="1_irpg7"]
 

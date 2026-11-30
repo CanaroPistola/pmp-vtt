@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6wc486xoi5vc"
-path="res://.godot/imported/makuhita.png-ddf676cd29a6d3018db0bdef8d227dd1.ctex"
+uid="uid://cxusscwcciuv"
+path="res://.godot/imported/MAKUHITA.png-41de1d1daf01182e73c55537b5293b77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/makuhita.png"
-dest_files=["res://.godot/imported/makuhita.png-ddf676cd29a6d3018db0bdef8d227dd1.ctex"]
+source_file="res://assets/pc_sprites/MAKUHITA.png"
+dest_files=["res://.godot/imported/MAKUHITA.png-41de1d1daf01182e73c55537b5293b77.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://r10sd23n77x4"
-path="res://.godot/imported/slaking.png-24c509cbb94b63bb034886205ff879ea.ctex"
+uid="uid://vf0xe5e7k5jp"
+path="res://.godot/imported/SLAKING.png-148b5cb79ebdf54b5c2d04ad061474a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slaking.png"
-dest_files=["res://.godot/imported/slaking.png-24c509cbb94b63bb034886205ff879ea.ctex"]
+source_file="res://assets/pc_sprites/SLAKING.png"
+dest_files=["res://.godot/imported/SLAKING.png-148b5cb79ebdf54b5c2d04ad061474a0.ctex"]
 
 [params]
 

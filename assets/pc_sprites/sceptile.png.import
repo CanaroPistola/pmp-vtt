@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0lyjbyi2hwr6"
-path="res://.godot/imported/sceptile.png-f4c5635b9da9f4143a5771b82bd6a735.ctex"
+uid="uid://ttnw6ridbysq"
+path="res://.godot/imported/SCEPTILE.png-708c81067dd449b8f7cac37ee012ca55.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sceptile.png"
-dest_files=["res://.godot/imported/sceptile.png-f4c5635b9da9f4143a5771b82bd6a735.ctex"]
+source_file="res://assets/pc_sprites/SCEPTILE.png"
+dest_files=["res://.godot/imported/SCEPTILE.png-708c81067dd449b8f7cac37ee012ca55.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkbcrd3x1noai"
-path="res://.godot/imported/galvantula.png-ba58b59ac0b46a6d7e5e5b5dce57205f.ctex"
+uid="uid://bfii5dfnbf1u7"
+path="res://.godot/imported/GALVANTULA.png-4876111a206195058482705b56e4697d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/galvantula.png"
-dest_files=["res://.godot/imported/galvantula.png-ba58b59ac0b46a6d7e5e5b5dce57205f.ctex"]
+source_file="res://assets/pc_sprites/shiny/GALVANTULA.png"
+dest_files=["res://.godot/imported/GALVANTULA.png-4876111a206195058482705b56e4697d.ctex"]
 
 [params]
 

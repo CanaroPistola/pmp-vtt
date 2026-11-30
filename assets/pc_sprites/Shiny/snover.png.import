@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://y7ho6sfxwuar"
-path="res://.godot/imported/snover.png-bc01e12940e2b7391e16f1b6ec341395.ctex"
+uid="uid://boxgux240ot32"
+path="res://.godot/imported/SNOVER.png-5ccf92de72ac6898846686bed6fda367.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/snover.png"
-dest_files=["res://.godot/imported/snover.png-bc01e12940e2b7391e16f1b6ec341395.ctex"]
+source_file="res://assets/pc_sprites/shiny/SNOVER.png"
+dest_files=["res://.godot/imported/SNOVER.png-5ccf92de72ac6898846686bed6fda367.ctex"]
 
 [params]
 

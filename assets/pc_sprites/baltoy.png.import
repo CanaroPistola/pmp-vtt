@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dq20ym8fadodg"
-path="res://.godot/imported/baltoy.png-902fe9374fedfbb4cd48702d8cad1c7a.ctex"
+uid="uid://cy7rwhescq5mi"
+path="res://.godot/imported/BALTOY.png-8b2fa6aee22a37271e0992924ee5ee55.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/baltoy.png"
-dest_files=["res://.godot/imported/baltoy.png-902fe9374fedfbb4cd48702d8cad1c7a.ctex"]
+source_file="res://assets/pc_sprites/BALTOY.png"
+dest_files=["res://.godot/imported/BALTOY.png-8b2fa6aee22a37271e0992924ee5ee55.ctex"]
 
 [params]
 

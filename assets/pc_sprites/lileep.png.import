@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvyr8vub7jssu"
-path="res://.godot/imported/lileep.png-112a90dd24a305e161a14dc6b325626a.ctex"
+uid="uid://tg6qo6irpyng"
+path="res://.godot/imported/LILEEP.png-4237246f447539870d5dd8775d96efc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lileep.png"
-dest_files=["res://.godot/imported/lileep.png-112a90dd24a305e161a14dc6b325626a.ctex"]
+source_file="res://assets/pc_sprites/LILEEP.png"
+dest_files=["res://.godot/imported/LILEEP.png-4237246f447539870d5dd8775d96efc7.ctex"]
 
 [params]
 

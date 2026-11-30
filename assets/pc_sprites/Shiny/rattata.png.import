@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://diut2h0bw3vsc"
-path="res://.godot/imported/rattata.png-d87ddb276dcb498221cdd1cbb90ca23b.ctex"
+uid="uid://uqikji2fuksv"
+path="res://.godot/imported/RATTATA.png-89f647575e9f726b831058e79a4a980c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rattata.png"
-dest_files=["res://.godot/imported/rattata.png-d87ddb276dcb498221cdd1cbb90ca23b.ctex"]
+source_file="res://assets/pc_sprites/shiny/RATTATA.png"
+dest_files=["res://.godot/imported/RATTATA.png-89f647575e9f726b831058e79a4a980c.ctex"]
 
 [params]
 

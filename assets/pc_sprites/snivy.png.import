@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2jrlr85p5c57"
-path="res://.godot/imported/snivy.png-dd948c77ec1d85b18b135e33b9b0fcc4.ctex"
+uid="uid://47cv5x6o0la4"
+path="res://.godot/imported/SNIVY.png-13c0f21bd23bc3c053e58688c010f00e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/snivy.png"
-dest_files=["res://.godot/imported/snivy.png-dd948c77ec1d85b18b135e33b9b0fcc4.ctex"]
+source_file="res://assets/pc_sprites/SNIVY.png"
+dest_files=["res://.godot/imported/SNIVY.png-13c0f21bd23bc3c053e58688c010f00e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://calsf6ffb16ds"
-path="res://.godot/imported/appletun.png-aef1c9f8e653331da070e304d5891567.ctex"
+uid="uid://08c0xmex6ka0"
+path="res://.godot/imported/APPLETUN.png-7939563b4d69d8f47208246188737e5b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/appletun.png"
-dest_files=["res://.godot/imported/appletun.png-aef1c9f8e653331da070e304d5891567.ctex"]
+source_file="res://assets/pc_sprites/shiny/APPLETUN.png"
+dest_files=["res://.godot/imported/APPLETUN.png-7939563b4d69d8f47208246188737e5b.ctex"]
 
 [params]
 

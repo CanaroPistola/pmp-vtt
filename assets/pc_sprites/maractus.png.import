@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwn3amv1hlm23"
-path="res://.godot/imported/maractus.png-90698acbe46f07ef0da83e7ca154f0f6.ctex"
+uid="uid://dcxjb6j6l6xpr"
+path="res://.godot/imported/MARACTUS.png-51f8dd81b725f40d7525e5d215eb53c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/maractus.png"
-dest_files=["res://.godot/imported/maractus.png-90698acbe46f07ef0da83e7ca154f0f6.ctex"]
+source_file="res://assets/pc_sprites/MARACTUS.png"
+dest_files=["res://.godot/imported/MARACTUS.png-51f8dd81b725f40d7525e5d215eb53c9.ctex"]
 
 [params]
 

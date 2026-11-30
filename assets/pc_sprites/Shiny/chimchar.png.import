@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkdidrqrkwyco"
-path="res://.godot/imported/chimchar.png-c29ba2bdeae12593428d39fdc012e6be.ctex"
+uid="uid://dfv305yf7lxwk"
+path="res://.godot/imported/CHIMCHAR.png-e5a029a8e77ee3a7b8030a7f8da19aaf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chimchar.png"
-dest_files=["res://.godot/imported/chimchar.png-c29ba2bdeae12593428d39fdc012e6be.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHIMCHAR.png"
+dest_files=["res://.godot/imported/CHIMCHAR.png-e5a029a8e77ee3a7b8030a7f8da19aaf.ctex"]
 
 [params]
 

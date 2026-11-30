@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://duaxmbguo4k8u"
-path="res://.godot/imported/golurk.png-8a014ce494db635b2f0015f1e48de07f.ctex"
+uid="uid://bjk8u07xj8phv"
+path="res://.godot/imported/GOLURK.png-4091c48a0ce6a84354f4de2ecaad495d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golurk.png"
-dest_files=["res://.godot/imported/golurk.png-8a014ce494db635b2f0015f1e48de07f.ctex"]
+source_file="res://assets/pc_sprites/GOLURK.png"
+dest_files=["res://.godot/imported/GOLURK.png-4091c48a0ce6a84354f4de2ecaad495d.ctex"]
 
 [params]
 

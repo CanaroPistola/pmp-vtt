@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dveq25ct77pex"
-path="res://.godot/imported/umbreon.png-a43e7e9fe5c1345b90a598af0eabb2df.ctex"
+uid="uid://djgclgf1x3qm5"
+path="res://.godot/imported/UMBREON.png-0b5febf9b94ebd384bd8590c50fce0aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/umbreon.png"
-dest_files=["res://.godot/imported/umbreon.png-a43e7e9fe5c1345b90a598af0eabb2df.ctex"]
+source_file="res://assets/pc_sprites/shiny/UMBREON.png"
+dest_files=["res://.godot/imported/UMBREON.png-0b5febf9b94ebd384bd8590c50fce0aa.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdfj852ttsyk3"
-path="res://.godot/imported/giratina.png-ab894d61bfa80bd769a860bfc100883f.ctex"
+uid="uid://bcw6asgxaywqk"
+path="res://.godot/imported/GIRATINA.png-67a2dd89b48957e0416efc128810e95d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/giratina.png"
-dest_files=["res://.godot/imported/giratina.png-ab894d61bfa80bd769a860bfc100883f.ctex"]
+source_file="res://assets/pc_sprites/GIRATINA.png"
+dest_files=["res://.godot/imported/GIRATINA.png-67a2dd89b48957e0416efc128810e95d.ctex"]
 
 [params]
 

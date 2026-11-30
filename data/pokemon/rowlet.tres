@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bt8nuxju1to7a"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cti8e7gjla3m"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_blgv8"]
 
@@ -9,11 +9,14 @@ display_name = "Rowlet"
 id = "rowlet"
 types = Array[int]([4, 9])
 sr = "1/2"
+size_category = "miúdo"
+size_meters = 0.3
 evolution_stage = 1
 armor_class = 13
 hit_points = 18
 movement = {
-0: 1.5
+0: 1.5,
+3: 7.5
 }
 attributes = {
 0: 10,

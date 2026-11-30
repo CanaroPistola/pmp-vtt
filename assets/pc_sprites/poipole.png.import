@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dubpfwnv2msej"
-path="res://.godot/imported/poipole.png-4a3764b22305e223caf5d23e4b20744b.ctex"
+uid="uid://civcki5jd7kgb"
+path="res://.godot/imported/POIPOLE.png-82213c2ca732ec4210eef32aefc199d6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/poipole.png"
-dest_files=["res://.godot/imported/poipole.png-4a3764b22305e223caf5d23e4b20744b.ctex"]
+source_file="res://assets/pc_sprites/POIPOLE.png"
+dest_files=["res://.godot/imported/POIPOLE.png-82213c2ca732ec4210eef32aefc199d6.ctex"]
 
 [params]
 

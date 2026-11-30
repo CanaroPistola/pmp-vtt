@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biqo6f0fcu3a3"
-path="res://.godot/imported/mesprit.png-9f14abfaac5860dac72ebdd78f0e26cb.ctex"
+uid="uid://bydw7smvttogw"
+path="res://.godot/imported/MESPRIT.png-ba1728d50491a6c5bc210d980c735c8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/mesprit.png"
-dest_files=["res://.godot/imported/mesprit.png-9f14abfaac5860dac72ebdd78f0e26cb.ctex"]
+source_file="res://assets/pc_sprites/shiny/MESPRIT.png"
+dest_files=["res://.godot/imported/MESPRIT.png-ba1728d50491a6c5bc210d980c735c8a.ctex"]
 
 [params]
 

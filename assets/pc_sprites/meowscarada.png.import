@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmua3uc8vgi8m"
-path="res://.godot/imported/meowscarada.png-45a2c300a7d73e91491079885d878855.ctex"
+uid="uid://iocncvlgcuev"
+path="res://.godot/imported/MEOWSCARADA.png-f47269c73a74fadf5752d941b76136b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/meowscarada.png"
-dest_files=["res://.godot/imported/meowscarada.png-45a2c300a7d73e91491079885d878855.ctex"]
+source_file="res://assets/pc_sprites/MEOWSCARADA.png"
+dest_files=["res://.godot/imported/MEOWSCARADA.png-f47269c73a74fadf5752d941b76136b7.ctex"]
 
 [params]
 

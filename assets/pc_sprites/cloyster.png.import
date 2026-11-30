@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dgu48j21p377x"
-path="res://.godot/imported/cloyster.png-1c37d22c60d7a9145c777489907b6990.ctex"
+uid="uid://cmcna34dulvb3"
+path="res://.godot/imported/CLOYSTER.png-4fba3dd4446cec054ede4ac5e1d8ecc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cloyster.png"
-dest_files=["res://.godot/imported/cloyster.png-1c37d22c60d7a9145c777489907b6990.ctex"]
+source_file="res://assets/pc_sprites/CLOYSTER.png"
+dest_files=["res://.godot/imported/CLOYSTER.png-4fba3dd4446cec054ede4ac5e1d8ecc5.ctex"]
 
 [params]
 

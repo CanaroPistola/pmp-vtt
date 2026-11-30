@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnlprenr2iyf7"
-path="res://.godot/imported/guzzlord.png-d95d16078c81e9fa6d1c2d95e8c4f323.ctex"
+uid="uid://vdaknm4h8bd0"
+path="res://.godot/imported/GUZZLORD.png-d0949da59270bd70d596b1d57e4cc0f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/guzzlord.png"
-dest_files=["res://.godot/imported/guzzlord.png-d95d16078c81e9fa6d1c2d95e8c4f323.ctex"]
+source_file="res://assets/pc_sprites/GUZZLORD.png"
+dest_files=["res://.godot/imported/GUZZLORD.png-d0949da59270bd70d596b1d57e4cc0f6.ctex"]
 
 [params]
 

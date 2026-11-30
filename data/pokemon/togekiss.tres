@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cnkanw08d688j"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dg067cxiu4e7k"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_7o3lg"]
 
@@ -9,11 +9,16 @@ display_name = "Togekiss"
 id = "togekiss"
 types = Array[int]([17, 9])
 sr = "14"
+size_category = "médio"
+size_meters = 1.5
 min_level = 12
 evolution_stage = 3
 armor_class = 18
 hit_points = 131
 hit_dice = "d12"
+movement = {
+3: 10.5
+}
 attributes = {
 0: 15,
 1: 16,

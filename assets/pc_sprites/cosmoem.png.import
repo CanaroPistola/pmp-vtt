@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbhp8j1d6m3i2"
-path="res://.godot/imported/cosmoem.png-580934f3d479409a913f8642813d79e9.ctex"
+uid="uid://cnbog8jntnfi"
+path="res://.godot/imported/COSMOEM.png-6e4b7e1dea89e5f7eb107f24b78ebe98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cosmoem.png"
-dest_files=["res://.godot/imported/cosmoem.png-580934f3d479409a913f8642813d79e9.ctex"]
+source_file="res://assets/pc_sprites/COSMOEM.png"
+dest_files=["res://.godot/imported/COSMOEM.png-6e4b7e1dea89e5f7eb107f24b78ebe98.ctex"]
 
 [params]
 

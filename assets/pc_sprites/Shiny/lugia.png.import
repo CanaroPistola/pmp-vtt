@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjcip4fjf0aj3"
-path="res://.godot/imported/lugia.png-b050a5e2adf65187ef2415557346ac40.ctex"
+uid="uid://b0v5q32rwsamt"
+path="res://.godot/imported/LUGIA.png-669cd03785d6d4b3927c7a28d36cc75b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lugia.png"
-dest_files=["res://.godot/imported/lugia.png-b050a5e2adf65187ef2415557346ac40.ctex"]
+source_file="res://assets/pc_sprites/shiny/LUGIA.png"
+dest_files=["res://.godot/imported/LUGIA.png-669cd03785d6d4b3927c7a28d36cc75b.ctex"]
 
 [params]
 

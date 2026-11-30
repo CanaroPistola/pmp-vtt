@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnf2qqpye85cg"
-path="res://.godot/imported/houndoom.png-32dd09cd911f8146160f03e21aba890e.ctex"
+uid="uid://88wqyx1deg5l"
+path="res://.godot/imported/HOUNDOOM.png-ce4fc68a6b24db91258c9ca3bdc0d282.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/houndoom.png"
-dest_files=["res://.godot/imported/houndoom.png-32dd09cd911f8146160f03e21aba890e.ctex"]
+source_file="res://assets/pc_sprites/shiny/HOUNDOOM.png"
+dest_files=["res://.godot/imported/HOUNDOOM.png-ce4fc68a6b24db91258c9ca3bdc0d282.ctex"]
 
 [params]
 

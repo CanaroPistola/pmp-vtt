@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://21ksr3u1usrb"
-path="res://.godot/imported/venipede.png-291288de4340b1dddb8e9a11ada73f11.ctex"
+uid="uid://c5w0mpsrxn7x4"
+path="res://.godot/imported/VENIPEDE.png-cf7495649d2d2645ae8bd9e265d23298.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/venipede.png"
-dest_files=["res://.godot/imported/venipede.png-291288de4340b1dddb8e9a11ada73f11.ctex"]
+source_file="res://assets/pc_sprites/shiny/VENIPEDE.png"
+dest_files=["res://.godot/imported/VENIPEDE.png-cf7495649d2d2645ae8bd9e265d23298.ctex"]
 
 [params]
 

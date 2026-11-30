@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uk5yowm1cg6a"
-path="res://.godot/imported/armarouge.png-ddaabdffe8193654af240aa158dabbfb.ctex"
+uid="uid://dclb0ioxwsh5a"
+path="res://.godot/imported/ARMAROUGE.png-822727918857fcff341759393bd21b91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/armarouge.png"
-dest_files=["res://.godot/imported/armarouge.png-ddaabdffe8193654af240aa158dabbfb.ctex"]
+source_file="res://assets/pc_sprites/ARMAROUGE.png"
+dest_files=["res://.godot/imported/ARMAROUGE.png-822727918857fcff341759393bd21b91.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0tt4a1pkb7l"
-path="res://.godot/imported/wooper.png-74580a4c4ccbb017013e638ea032012f.ctex"
+uid="uid://d1jcvs4vxthj1"
+path="res://.godot/imported/WOOPER.png-3156c0261d91593c6c4706da7ae4f950.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wooper.png"
-dest_files=["res://.godot/imported/wooper.png-74580a4c4ccbb017013e638ea032012f.ctex"]
+source_file="res://assets/pc_sprites/WOOPER.png"
+dest_files=["res://.godot/imported/WOOPER.png-3156c0261d91593c6c4706da7ae4f950.ctex"]
 
 [params]
 

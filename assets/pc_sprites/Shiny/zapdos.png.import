@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl1qaax3wb034"
-path="res://.godot/imported/zapdos.png-e4b397630e1234e41a29ef66f88c5bc1.ctex"
+uid="uid://bw7gsaiwrnmv2"
+path="res://.godot/imported/ZAPDOS.png-657ca69298901fad0bae7094764b7187.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zapdos.png"
-dest_files=["res://.godot/imported/zapdos.png-e4b397630e1234e41a29ef66f88c5bc1.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZAPDOS.png"
+dest_files=["res://.godot/imported/ZAPDOS.png-657ca69298901fad0bae7094764b7187.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwenflav6yu7n"
-path="res://.godot/imported/jolteon.png-567684c4993574d3aba9117463bf61bc.ctex"
+uid="uid://c8l8q4nfcdmh2"
+path="res://.godot/imported/JOLTEON.png-b50044a2bf477ffa0c7557acc682d8e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/jolteon.png"
-dest_files=["res://.godot/imported/jolteon.png-567684c4993574d3aba9117463bf61bc.ctex"]
+source_file="res://assets/pc_sprites/shiny/JOLTEON.png"
+dest_files=["res://.godot/imported/JOLTEON.png-b50044a2bf477ffa0c7557acc682d8e6.ctex"]
 
 [params]
 

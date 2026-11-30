@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lubocdr3jlqx"
-path="res://.godot/imported/rufflet.png-00eab76671936525e27d92ac731120db.ctex"
+uid="uid://clstlgld32a54"
+path="res://.godot/imported/RUFFLET.png-bfb2a042fbdd4928cda8179793b281b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rufflet.png"
-dest_files=["res://.godot/imported/rufflet.png-00eab76671936525e27d92ac731120db.ctex"]
+source_file="res://assets/pc_sprites/shiny/RUFFLET.png"
+dest_files=["res://.godot/imported/RUFFLET.png-bfb2a042fbdd4928cda8179793b281b7.ctex"]
 
 [params]
 

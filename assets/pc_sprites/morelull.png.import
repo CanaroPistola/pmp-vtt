@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhn2s3ny6q4a3"
-path="res://.godot/imported/morelull.png-c3895726f0d976f973d42f61caee342c.ctex"
+uid="uid://bvay15fe7bpvr"
+path="res://.godot/imported/MORELULL.png-86fc542952794148b1bc531cf7c140bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/morelull.png"
-dest_files=["res://.godot/imported/morelull.png-c3895726f0d976f973d42f61caee342c.ctex"]
+source_file="res://assets/pc_sprites/MORELULL.png"
+dest_files=["res://.godot/imported/MORELULL.png-86fc542952794148b1bc531cf7c140bc.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fxfraay3lqhv"
-path="res://.godot/imported/uxie.png-d45a3e9fe4a06c847487dbb220ea65c9.ctex"
+uid="uid://cxb5dmp25p6hs"
+path="res://.godot/imported/UXIE.png-f86db7ea5bfb02343d0d4938cf3db073.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/uxie.png"
-dest_files=["res://.godot/imported/uxie.png-d45a3e9fe4a06c847487dbb220ea65c9.ctex"]
+source_file="res://assets/pc_sprites/UXIE.png"
+dest_files=["res://.godot/imported/UXIE.png-f86db7ea5bfb02343d0d4938cf3db073.ctex"]
 
 [params]
 

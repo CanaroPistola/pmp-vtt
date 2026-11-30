@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0mi6ovr6qkwn"
-path="res://.godot/imported/froakie.png-3d7bc149c39f6c5e151eedc190af0357.ctex"
+uid="uid://di1dndgiw2txi"
+path="res://.godot/imported/FROAKIE.png-b1a16ca4f0a1b016ded012510ee7ce8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/froakie.png"
-dest_files=["res://.godot/imported/froakie.png-3d7bc149c39f6c5e151eedc190af0357.ctex"]
+source_file="res://assets/pc_sprites/shiny/FROAKIE.png"
+dest_files=["res://.godot/imported/FROAKIE.png-b1a16ca4f0a1b016ded012510ee7ce8a.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw4ctkw1svpt"
-path="res://.godot/imported/pangoro.png-0d59879db1fc03547137938e4ce68bbf.ctex"
+uid="uid://d33gwm25j1klg"
+path="res://.godot/imported/PANGORO.png-c5e9cf631c8896fef340a154321ce749.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pangoro.png"
-dest_files=["res://.godot/imported/pangoro.png-0d59879db1fc03547137938e4ce68bbf.ctex"]
+source_file="res://assets/pc_sprites/PANGORO.png"
+dest_files=["res://.godot/imported/PANGORO.png-c5e9cf631c8896fef340a154321ce749.ctex"]
 
 [params]
 

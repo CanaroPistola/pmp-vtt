@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3cu367xb4y2l"
-path="res://.godot/imported/hippowdon.png-bb7931fbcd4d374e5a9bb8c6c9d9aafe.ctex"
+uid="uid://5ghyo8vgh030"
+path="res://.godot/imported/HIPPOWDON.png-f7c6307b30a4180521a7e2489863b803.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hippowdon.png"
-dest_files=["res://.godot/imported/hippowdon.png-bb7931fbcd4d374e5a9bb8c6c9d9aafe.ctex"]
+source_file="res://assets/pc_sprites/HIPPOWDON.png"
+dest_files=["res://.godot/imported/HIPPOWDON.png-f7c6307b30a4180521a7e2489863b803.ctex"]
 
 [params]
 

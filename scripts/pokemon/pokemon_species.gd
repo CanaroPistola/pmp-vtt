@@ -35,6 +35,13 @@ extends Resource
 
 @export var is_variant: bool = false
 @export var variant_data: Dictionary = {}
+## Metadados do variant_data (antes descartados pelo importer):
+## "choose" = o jogador escolhe a forma ao criar; "default" = usa a forma padrão.
+@export var variant_create_mode: String = "choose"
+## false = formas temporárias (Aegislash, Castform, Meloetta, Deoxys...).
+@export var variant_permanent: bool = true
+## Sufixo do sprite (Silvally, Arceus).
+@export var variant_sprite_suffix: String = ""
 
 const _ATTR_KEYS := {
 	"STR": Constants.Attribute.STR, "DEX": Constants.Attribute.DEX,
@@ -61,6 +68,7 @@ func get_form_data(form_name: String = "") -> Dictionary:
 		"level_moves": level_moves.duplicate(true),
 		"starting_moves": starting_moves.duplicate(),
 		"size_meters": size_meters,
+		"size_category": size_category,
 		"armor_class": armor_class,
 		"hit_points": hit_points,
 		"hit_dice": hit_dice,
@@ -74,12 +82,25 @@ func get_form_data(form_name: String = "") -> Dictionary:
 		"sr": sr,
 	}
 
-	if is_variant and variant_data.has(form_name):
-		var diff: Dictionary = variant_data[form_name].get("diff", {})
+	# Sem forma informada, usa a forma padrão. Necessário para espécies cuja velocidade
+	# existe só no diff da forma padrão (Zapdos, Kyurem, Calyrex, Darmanitan...).
+	var effective_form := form_name
+	if effective_form.is_empty() and is_variant:
+		effective_form = get_default_form_name()
+
+	if is_variant and variant_data.has(effective_form):
+		var diff: Dictionary = variant_data[effective_form].get("diff", {})
 		_apply_diff(base_data, diff)
-		base_data["display_name"] = variant_data[form_name].get("display_name", display_name)
+		base_data["display_name"] = variant_data[effective_form].get("display_name", display_name)
 
 	return base_data
+
+## Nome da variante marcada como padrão ("" se não houver).
+func get_default_form_name() -> String:
+	for key in variant_data:
+		if variant_data[key].get("is_default", false):
+			return String(key)
+	return ""
 
 func _apply_diff(base: Dictionary, diff: Dictionary) -> void:
 	for key in diff:

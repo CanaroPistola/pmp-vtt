@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c086d6o1td1n4"
-path="res://.godot/imported/oranguru.png-9f948e1ad437906cae899ddfdac2ee1a.ctex"
+uid="uid://bc0a567rlonb2"
+path="res://.godot/imported/ORANGURU.png-783244eee9cfe464eaf10406daf11ce0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/oranguru.png"
-dest_files=["res://.godot/imported/oranguru.png-9f948e1ad437906cae899ddfdac2ee1a.ctex"]
+source_file="res://assets/pc_sprites/shiny/ORANGURU.png"
+dest_files=["res://.godot/imported/ORANGURU.png-783244eee9cfe464eaf10406daf11ce0.ctex"]
 
 [params]
 

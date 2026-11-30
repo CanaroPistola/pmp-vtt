@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d15bfr1517k2f"
-path="res://.godot/imported/skeledirge.png-a15fd8e8ba076c10d7704c7b74684094.ctex"
+uid="uid://dk0ik5vob6ep4"
+path="res://.godot/imported/SKELEDIRGE.png-3f43cb1a5f86756aeaaaa62b7a1924e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/skeledirge.png"
-dest_files=["res://.godot/imported/skeledirge.png-a15fd8e8ba076c10d7704c7b74684094.ctex"]
+source_file="res://assets/pc_sprites/SKELEDIRGE.png"
+dest_files=["res://.godot/imported/SKELEDIRGE.png-3f43cb1a5f86756aeaaaa62b7a1924e6.ctex"]
 
 [params]
 

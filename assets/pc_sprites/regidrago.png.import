@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt47qcbh816ui"
-path="res://.godot/imported/regidrago.png-da870b9d72f6a100b532baa2720d8d48.ctex"
+uid="uid://bw1ahqh2wfgyq"
+path="res://.godot/imported/REGIDRAGO.png-fa0cb47052c7bb1a4ef92021887487f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/regidrago.png"
-dest_files=["res://.godot/imported/regidrago.png-da870b9d72f6a100b532baa2720d8d48.ctex"]
+source_file="res://assets/pc_sprites/REGIDRAGO.png"
+dest_files=["res://.godot/imported/REGIDRAGO.png-fa0cb47052c7bb1a4ef92021887487f4.ctex"]
 
 [params]
 

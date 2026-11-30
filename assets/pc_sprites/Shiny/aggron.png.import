@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6nser45cj705"
-path="res://.godot/imported/aggron.png-8030a56f030f475e99cff28260c6a5b5.ctex"
+uid="uid://begvkxxam7056"
+path="res://.godot/imported/AGGRON.png-b26da6cbcb663da12685133f09b73e02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/aggron.png"
-dest_files=["res://.godot/imported/aggron.png-8030a56f030f475e99cff28260c6a5b5.ctex"]
+source_file="res://assets/pc_sprites/shiny/AGGRON.png"
+dest_files=["res://.godot/imported/AGGRON.png-b26da6cbcb663da12685133f09b73e02.ctex"]
 
 [params]
 

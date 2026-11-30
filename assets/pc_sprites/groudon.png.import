@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djwlplgfb68vv"
-path="res://.godot/imported/groudon.png-473004662db97c7d6156be7a67f8d9a7.ctex"
+uid="uid://dmrf0wt7o1hj7"
+path="res://.godot/imported/GROUDON.png-fbec705e1b053f3f5215431e4d2fdf66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/groudon.png"
-dest_files=["res://.godot/imported/groudon.png-473004662db97c7d6156be7a67f8d9a7.ctex"]
+source_file="res://assets/pc_sprites/GROUDON.png"
+dest_files=["res://.godot/imported/GROUDON.png-fbec705e1b053f3f5215431e4d2fdf66.ctex"]
 
 [params]
 

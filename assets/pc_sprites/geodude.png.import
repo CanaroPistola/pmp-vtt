@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bj2uwom1f21go"
-path="res://.godot/imported/geodude.png-41302571c42c0e2dedb48dc71b916330.ctex"
+uid="uid://bp5yn82uuqgo8"
+path="res://.godot/imported/GEODUDE.png-8043208077c30685ec1411666a01538c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/geodude.png"
-dest_files=["res://.godot/imported/geodude.png-41302571c42c0e2dedb48dc71b916330.ctex"]
+source_file="res://assets/pc_sprites/GEODUDE.png"
+dest_files=["res://.godot/imported/GEODUDE.png-8043208077c30685ec1411666a01538c.ctex"]
 
 [params]
 

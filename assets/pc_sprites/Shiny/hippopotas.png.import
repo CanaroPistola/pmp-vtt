@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bekxxsfhtf48j"
-path="res://.godot/imported/hippopotas.png-801e9b59a858c5de9b7560ce1049a659.ctex"
+uid="uid://6oj5b1f4mkvb"
+path="res://.godot/imported/HIPPOPOTAS.png-512f96c91d2d5a39b11c8776cce6ceb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hippopotas.png"
-dest_files=["res://.godot/imported/hippopotas.png-801e9b59a858c5de9b7560ce1049a659.ctex"]
+source_file="res://assets/pc_sprites/shiny/HIPPOPOTAS.png"
+dest_files=["res://.godot/imported/HIPPOPOTAS.png-512f96c91d2d5a39b11c8776cce6ceb6.ctex"]
 
 [params]
 

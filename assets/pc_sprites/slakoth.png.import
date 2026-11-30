@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dopppw4euwh3m"
-path="res://.godot/imported/slakoth.png-73834603d6fabdde3e11bd2d50c93715.ctex"
+uid="uid://dkvohpw462d3y"
+path="res://.godot/imported/SLAKOTH.png-6a530921f8efcec60df2685527431217.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/slakoth.png"
-dest_files=["res://.godot/imported/slakoth.png-73834603d6fabdde3e11bd2d50c93715.ctex"]
+source_file="res://assets/pc_sprites/SLAKOTH.png"
+dest_files=["res://.godot/imported/SLAKOTH.png-6a530921f8efcec60df2685527431217.ctex"]
 
 [params]
 

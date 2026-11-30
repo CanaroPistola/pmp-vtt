@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqdyboaxh03ik"
-path="res://.godot/imported/weepinbell.png-c3a56d7d542101d912c273d51950a3ee.ctex"
+uid="uid://dt2q8xgdjrjmj"
+path="res://.godot/imported/WEEPINBELL.png-910ff38a0fd051ba630c1d4ec4d02dfc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/weepinbell.png"
-dest_files=["res://.godot/imported/weepinbell.png-c3a56d7d542101d912c273d51950a3ee.ctex"]
+source_file="res://assets/pc_sprites/shiny/WEEPINBELL.png"
+dest_files=["res://.godot/imported/WEEPINBELL.png-910ff38a0fd051ba630c1d4ec4d02dfc.ctex"]
 
 [params]
 

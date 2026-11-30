@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://da3eh8mrhyrt7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://csmvgc2nwxrca"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_t352b"]
 
@@ -9,6 +9,8 @@ display_name = "Falinks"
 id = "falinks"
 types = Array[int]([6])
 sr = "9"
+size_category = "grande"
+size_meters = 3.0
 min_level = 5
 evolution_stage = 1
 armor_class = 16

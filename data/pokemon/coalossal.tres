@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cd6dburx4rlxu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cw6d361s5y06o"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_3n3rm"]
 
@@ -9,6 +9,8 @@ display_name = "Coalossal"
 id = "coalossal"
 types = Array[int]([12, 1])
 sr = "12"
+size_category = "grande"
+size_meters = 2.8
 min_level = 10
 evolution_stage = 3
 armor_class = 17

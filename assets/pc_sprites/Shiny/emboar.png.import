@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1ahdx4wf41v"
-path="res://.godot/imported/emboar.png-91197a4e6d8de8e721022b44255b8d12.ctex"
+uid="uid://c2gugl4pyq8s4"
+path="res://.godot/imported/EMBOAR.png-49b7178a24930b613582dfdff3b729d1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/emboar.png"
-dest_files=["res://.godot/imported/emboar.png-91197a4e6d8de8e721022b44255b8d12.ctex"]
+source_file="res://assets/pc_sprites/shiny/EMBOAR.png"
+dest_files=["res://.godot/imported/EMBOAR.png-49b7178a24930b613582dfdff3b729d1.ctex"]
 
 [params]
 

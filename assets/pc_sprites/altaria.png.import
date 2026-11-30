@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://db1dxeh72a1wa"
-path="res://.godot/imported/altaria.png-51df6fb3c273acb559d79bf60003d4d7.ctex"
+uid="uid://22bnu0k1oknn"
+path="res://.godot/imported/ALTARIA.png-71d6a8d4647c66268f60f698d3ed073c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/altaria.png"
-dest_files=["res://.godot/imported/altaria.png-51df6fb3c273acb559d79bf60003d4d7.ctex"]
+source_file="res://assets/pc_sprites/ALTARIA.png"
+dest_files=["res://.godot/imported/ALTARIA.png-71d6a8d4647c66268f60f698d3ed073c.ctex"]
 
 [params]
 

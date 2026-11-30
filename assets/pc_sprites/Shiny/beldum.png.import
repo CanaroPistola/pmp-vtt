@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5hek25w81b3n"
-path="res://.godot/imported/beldum.png-466cbfb3bd7cf97dcad9b8e8319d5084.ctex"
+uid="uid://ucbfln4en2jn"
+path="res://.godot/imported/BELDUM.png-d7e8338449e6dbe80f4a0faf6542a94f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/beldum.png"
-dest_files=["res://.godot/imported/beldum.png-466cbfb3bd7cf97dcad9b8e8319d5084.ctex"]
+source_file="res://assets/pc_sprites/shiny/BELDUM.png"
+dest_files=["res://.godot/imported/BELDUM.png-d7e8338449e6dbe80f4a0faf6542a94f.ctex"]
 
 [params]
 

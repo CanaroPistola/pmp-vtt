@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://balgv6rh7r543"
-path="res://.godot/imported/blaziken.png-b8faff4682b5c28e1fbf17da8428cfab.ctex"
+uid="uid://b3q02df0xrvuv"
+path="res://.godot/imported/BLAZIKEN.png-8897cc0c4213dbd0dad8ce447f881fc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/blaziken.png"
-dest_files=["res://.godot/imported/blaziken.png-b8faff4682b5c28e1fbf17da8428cfab.ctex"]
+source_file="res://assets/pc_sprites/shiny/BLAZIKEN.png"
+dest_files=["res://.godot/imported/BLAZIKEN.png-8897cc0c4213dbd0dad8ce447f881fc7.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5j7rdhd5u26m"
-path="res://.godot/imported/aromatisse.png-6449f4b785eb710e013bab8536b668ff.ctex"
+uid="uid://crc21pr02x6f1"
+path="res://.godot/imported/AROMATISSE.png-30b01ba5dacd4001689eca7a963afbf2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/aromatisse.png"
-dest_files=["res://.godot/imported/aromatisse.png-6449f4b785eb710e013bab8536b668ff.ctex"]
+source_file="res://assets/pc_sprites/AROMATISSE.png"
+dest_files=["res://.godot/imported/AROMATISSE.png-30b01ba5dacd4001689eca7a963afbf2.ctex"]
 
 [params]
 

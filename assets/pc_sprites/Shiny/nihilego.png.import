@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmhh6hoojvgfj"
-path="res://.godot/imported/nihilego.png-4184cdad71a5c1c2d23c609bdc2cf9d6.ctex"
+uid="uid://coj0wb8c87crh"
+path="res://.godot/imported/NIHILEGO.png-a04793ec740e91b4045e232682e8c959.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/nihilego.png"
-dest_files=["res://.godot/imported/nihilego.png-4184cdad71a5c1c2d23c609bdc2cf9d6.ctex"]
+source_file="res://assets/pc_sprites/shiny/NIHILEGO.png"
+dest_files=["res://.godot/imported/NIHILEGO.png-a04793ec740e91b4045e232682e8c959.ctex"]
 
 [params]
 

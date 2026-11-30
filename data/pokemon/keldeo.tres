@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://hg62sfscgrt"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cm636lxunedbh"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_4fabc"]
 
@@ -9,6 +9,8 @@ display_name = "Keldeo"
 id = "keldeo"
 types = Array[int]([2, 6])
 sr = "14"
+size_category = "médio"
+size_meters = 1.4
 min_level = 15
 evolution_stage = 1
 armor_class = 17
@@ -67,7 +69,8 @@ variant_data = {
 }
 },
 "display_name": "Keldeo Forma Resoluta",
-"is_default": false
+"is_default": false,
+"original_species": "Keldeo Forma Resoluta"
 },
 "Keldeo": {
 "diff": {
@@ -76,6 +79,7 @@ variant_data = {
 }
 },
 "display_name": "Keldeo",
-"is_default": true
+"is_default": true,
+"original_species": "Keldeo"
 }
 }

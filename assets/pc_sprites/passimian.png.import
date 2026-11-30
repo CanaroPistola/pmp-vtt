@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ciinkovi3hgmd"
-path="res://.godot/imported/passimian.png-6fa598688abc19910e9ba4df975d8dad.ctex"
+uid="uid://ciwllmn6b5cin"
+path="res://.godot/imported/PASSIMIAN.png-039feafdd70944ff66e862d24e84e4fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/passimian.png"
-dest_files=["res://.godot/imported/passimian.png-6fa598688abc19910e9ba4df975d8dad.ctex"]
+source_file="res://assets/pc_sprites/PASSIMIAN.png"
+dest_files=["res://.godot/imported/PASSIMIAN.png-039feafdd70944ff66e862d24e84e4fb.ctex"]
 
 [params]
 

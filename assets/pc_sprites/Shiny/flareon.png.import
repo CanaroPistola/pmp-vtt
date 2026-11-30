@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6sy3qt6bhl1c"
-path="res://.godot/imported/flareon.png-8ade9dd053789549ad5668192af88b45.ctex"
+uid="uid://cpdrxqtmn5bli"
+path="res://.godot/imported/FLAREON.png-031c73d844204f4ca6971ad3e3ba7774.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/flareon.png"
-dest_files=["res://.godot/imported/flareon.png-8ade9dd053789549ad5668192af88b45.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLAREON.png"
+dest_files=["res://.godot/imported/FLAREON.png-031c73d844204f4ca6971ad3e3ba7774.ctex"]
 
 [params]
 

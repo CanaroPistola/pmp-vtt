@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://r4k22q30hwqf"
-path="res://.godot/imported/tropius.png-1a320ce336ec67af7987a905d629b81e.ctex"
+uid="uid://bjmuu2vjh2j8r"
+path="res://.godot/imported/TROPIUS.png-c2046ae3d3677de0bac20dd9c00c8c38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tropius.png"
-dest_files=["res://.godot/imported/tropius.png-1a320ce336ec67af7987a905d629b81e.ctex"]
+source_file="res://assets/pc_sprites/shiny/TROPIUS.png"
+dest_files=["res://.godot/imported/TROPIUS.png-c2046ae3d3677de0bac20dd9c00c8c38.ctex"]
 
 [params]
 

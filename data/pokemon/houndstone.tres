@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://okbh3xthw3y1"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://tj3t0verpmbd"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_vjbdk"]
 
@@ -9,13 +9,16 @@ display_name = "Houndstone"
 id = "houndstone"
 types = Array[int]([13])
 sr = "8"
+size_category = "médio"
+size_meters = 2.0
 min_level = 5
 evolution_stage = 2
 armor_class = 17
 hit_points = 50
 hit_dice = "d10"
 movement = {
-0: 10.5
+0: 10.5,
+4: 9.0
 }
 attributes = {
 0: 18,

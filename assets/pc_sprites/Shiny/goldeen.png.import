@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl8lxdjqxne8x"
-path="res://.godot/imported/goldeen.png-d59fdf7998e94360843d1202cc415d46.ctex"
+uid="uid://bh4idbenaxpne"
+path="res://.godot/imported/GOLDEEN.png-18f03823ec92677375b598f89b6fc07a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/goldeen.png"
-dest_files=["res://.godot/imported/goldeen.png-d59fdf7998e94360843d1202cc415d46.ctex"]
+source_file="res://assets/pc_sprites/shiny/GOLDEEN.png"
+dest_files=["res://.godot/imported/GOLDEEN.png-18f03823ec92677375b598f89b6fc07a.ctex"]
 
 [params]
 

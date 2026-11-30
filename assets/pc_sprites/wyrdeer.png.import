@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://baks5fb1yq8j8"
-path="res://.godot/imported/wyrdeer.png-50090e8be573d499a5bf525d6615a1f4.ctex"
+uid="uid://8np4pcsvlg4g"
+path="res://.godot/imported/WYRDEER.png-c70869be3a236fe882a282e3a91b541c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/wyrdeer.png"
-dest_files=["res://.godot/imported/wyrdeer.png-50090e8be573d499a5bf525d6615a1f4.ctex"]
+source_file="res://assets/pc_sprites/WYRDEER.png"
+dest_files=["res://.godot/imported/WYRDEER.png-c70869be3a236fe882a282e3a91b541c.ctex"]
 
 [params]
 

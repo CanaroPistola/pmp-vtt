@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://5bet6ildgmye"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cj7stqvm28b8d"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_2fnm8"]
 
@@ -9,11 +9,14 @@ display_name = "Inkay"
 id = "inkay"
 types = Array[int]([15, 10])
 sr = "1"
+size_category = "miúdo"
+size_meters = 0.4
 evolution_stage = 1
 armor_class = 13
 hit_points = 17
 movement = {
-1: 6.0
+1: 6.0,
+3: 6.0
 }
 attributes = {
 0: 11,

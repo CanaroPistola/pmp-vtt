@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dkad4087kjhmb"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cuv5cqfr4u3nm"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_6rir2"]
 
@@ -9,13 +9,16 @@ display_name = "Blacephalon"
 id = "blacephalon"
 types = Array[int]([1, 13])
 sr = "15"
+size_category = "médio"
+size_meters = 1.8
 min_level = 15
 evolution_stage = 1
 armor_class = 15
 hit_points = 218
 hit_dice = "d12"
 movement = {
-0: 15.0
+0: 15.0,
+3: 15.0
 }
 attributes = {
 0: 16,

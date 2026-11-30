@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dw20jtl1unanv"
-path="res://.godot/imported/hattrem.png-99bf0ea960b1923bfd52d3c9178831ca.ctex"
+uid="uid://5ybeb4k1hr4"
+path="res://.godot/imported/HATTREM.png-3e9033291e9695ad6df9c0f840dfcc4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/hattrem.png"
-dest_files=["res://.godot/imported/hattrem.png-99bf0ea960b1923bfd52d3c9178831ca.ctex"]
+source_file="res://assets/pc_sprites/shiny/HATTREM.png"
+dest_files=["res://.godot/imported/HATTREM.png-3e9033291e9695ad6df9c0f840dfcc4b.ctex"]
 
 [params]
 

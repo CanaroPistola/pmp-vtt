@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn2hrn6b1b3fc"
-path="res://.godot/imported/volcanion.png-c919b40853c42f0dc313178583c060a8.ctex"
+uid="uid://bjw2xsrqwjr0w"
+path="res://.godot/imported/VOLCANION.png-64ddc47c99e200214c5c9048d336eb3f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/volcanion.png"
-dest_files=["res://.godot/imported/volcanion.png-c919b40853c42f0dc313178583c060a8.ctex"]
+source_file="res://assets/pc_sprites/VOLCANION.png"
+dest_files=["res://.godot/imported/VOLCANION.png-64ddc47c99e200214c5c9048d336eb3f.ctex"]
 
 [params]
 

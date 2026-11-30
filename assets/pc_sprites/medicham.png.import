@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcew7he2w5dqt"
-path="res://.godot/imported/medicham.png-7852d0a981f4d3fbf5dc532cdfe4f685.ctex"
+uid="uid://dsjvdvq7nhuav"
+path="res://.godot/imported/MEDICHAM.png-436f84083eb631e3fc6c6bf1a4d1b48d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/medicham.png"
-dest_files=["res://.godot/imported/medicham.png-7852d0a981f4d3fbf5dc532cdfe4f685.ctex"]
+source_file="res://assets/pc_sprites/MEDICHAM.png"
+dest_files=["res://.godot/imported/MEDICHAM.png-436f84083eb631e3fc6c6bf1a4d1b48d.ctex"]
 
 [params]
 

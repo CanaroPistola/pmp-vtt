@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfib77wbs0wo2"
-path="res://.godot/imported/dragalge.png-a37d2bce4ec5fc73d6f4bf7072836db6.ctex"
+uid="uid://b2ocvuyp871o7"
+path="res://.godot/imported/DRAGALGE.png-170f8718b8f229a3ebf7e95f968845fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dragalge.png"
-dest_files=["res://.godot/imported/dragalge.png-a37d2bce4ec5fc73d6f4bf7072836db6.ctex"]
+source_file="res://assets/pc_sprites/DRAGALGE.png"
+dest_files=["res://.godot/imported/DRAGALGE.png-170f8718b8f229a3ebf7e95f968845fd.ctex"]
 
 [params]
 

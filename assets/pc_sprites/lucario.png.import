@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxo6lky3q7joh"
-path="res://.godot/imported/lucario.png-a2ed96dc97e494f33736a34a24fd78d2.ctex"
+uid="uid://cufdmkfpady6w"
+path="res://.godot/imported/LUCARIO.png-da8c9f788aab6fc1f0dd44d900cdb673.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lucario.png"
-dest_files=["res://.godot/imported/lucario.png-a2ed96dc97e494f33736a34a24fd78d2.ctex"]
+source_file="res://assets/pc_sprites/LUCARIO.png"
+dest_files=["res://.godot/imported/LUCARIO.png-da8c9f788aab6fc1f0dd44d900cdb673.ctex"]
 
 [params]
 

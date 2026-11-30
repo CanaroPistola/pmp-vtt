@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://vtw4087a2c8g"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cdboyqrm7wk0a"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_f8ndl"]
 
@@ -9,6 +9,8 @@ display_name = "Kabutops"
 id = "kabutops"
 types = Array[int]([12, 2])
 sr = "11"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 16

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://da2a386hckgn"
-path="res://.godot/imported/seel.png-fa5482a3358aacca8b6ccba493a02aa5.ctex"
+uid="uid://bdsk85gnbnrs2"
+path="res://.godot/imported/SEEL.png-eb69a942208f691b88df265ec1baa8e4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/seel.png"
-dest_files=["res://.godot/imported/seel.png-fa5482a3358aacca8b6ccba493a02aa5.ctex"]
+source_file="res://assets/pc_sprites/shiny/SEEL.png"
+dest_files=["res://.godot/imported/SEEL.png-eb69a942208f691b88df265ec1baa8e4.ctex"]
 
 [params]
 

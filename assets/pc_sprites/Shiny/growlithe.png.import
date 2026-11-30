@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2hb2nsfpg5k6"
-path="res://.godot/imported/growlithe.png-0151f89fc0a5f3d37507c692d1c8a1f7.ctex"
+uid="uid://owqe18q6houn"
+path="res://.godot/imported/GROWLITHE.png-312283addde893aa3b2c94740fc4c4d2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/growlithe.png"
-dest_files=["res://.godot/imported/growlithe.png-0151f89fc0a5f3d37507c692d1c8a1f7.ctex"]
+source_file="res://assets/pc_sprites/shiny/GROWLITHE.png"
+dest_files=["res://.godot/imported/GROWLITHE.png-312283addde893aa3b2c94740fc4c4d2.ctex"]
 
 [params]
 

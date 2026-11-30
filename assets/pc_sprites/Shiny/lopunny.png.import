@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dg53qfnwd221k"
-path="res://.godot/imported/lopunny.png-8bb380415f5bba75eb06e7d7ea6900d8.ctex"
+uid="uid://b33l7g3rnvh1l"
+path="res://.godot/imported/LOPUNNY.png-1208f55979afbb4c8557592b5a973641.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lopunny.png"
-dest_files=["res://.godot/imported/lopunny.png-8bb380415f5bba75eb06e7d7ea6900d8.ctex"]
+source_file="res://assets/pc_sprites/shiny/LOPUNNY.png"
+dest_files=["res://.godot/imported/LOPUNNY.png-1208f55979afbb4c8557592b5a973641.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cubno7twpne4x"
-path="res://.godot/imported/riolu.png-3f4cdb74158d31acc86ad5d5cb2be8a8.ctex"
+uid="uid://cs53vvurasubi"
+path="res://.godot/imported/RIOLU.png-ed2ee5b7669503e6a80df5c6b2f7bc5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/riolu.png"
-dest_files=["res://.godot/imported/riolu.png-3f4cdb74158d31acc86ad5d5cb2be8a8.ctex"]
+source_file="res://assets/pc_sprites/RIOLU.png"
+dest_files=["res://.godot/imported/RIOLU.png-ed2ee5b7669503e6a80df5c6b2f7bc5f.ctex"]
 
 [params]
 

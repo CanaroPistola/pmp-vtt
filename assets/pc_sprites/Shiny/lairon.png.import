@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxasfxr4nu018"
-path="res://.godot/imported/lairon.png-2d311e57e3ebd5445d0f26bd1cb7facd.ctex"
+uid="uid://drhfote03lec1"
+path="res://.godot/imported/LAIRON.png-73204319cbceeb1dd79ffdb28e64ca2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/lairon.png"
-dest_files=["res://.godot/imported/lairon.png-2d311e57e3ebd5445d0f26bd1cb7facd.ctex"]
+source_file="res://assets/pc_sprites/shiny/LAIRON.png"
+dest_files=["res://.godot/imported/LAIRON.png-73204319cbceeb1dd79ffdb28e64ca2c.ctex"]
 
 [params]
 

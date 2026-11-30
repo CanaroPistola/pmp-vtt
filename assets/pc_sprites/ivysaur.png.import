@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cooyw00kn5j6p"
-path="res://.godot/imported/ivysaur.png-bfd433d4ffc9b29498eae48497e017d6.ctex"
+uid="uid://d388n8riytqq6"
+path="res://.godot/imported/IVYSAUR.png-bad4753b6839d807bdd5e178cc019bc1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ivysaur.png"
-dest_files=["res://.godot/imported/ivysaur.png-bfd433d4ffc9b29498eae48497e017d6.ctex"]
+source_file="res://assets/pc_sprites/IVYSAUR.png"
+dest_files=["res://.godot/imported/IVYSAUR.png-bad4753b6839d807bdd5e178cc019bc1.ctex"]
 
 [params]
 

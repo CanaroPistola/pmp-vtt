@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dt7qko17xcqdn"
-path="res://.godot/imported/swinub.png-4c00309b05e4ac6d6f58bc50a35537af.ctex"
+uid="uid://dhofdnsyhdxvl"
+path="res://.godot/imported/SWINUB.png-ef6641aa3b79ad18ed11ada8dfece453.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swinub.png"
-dest_files=["res://.godot/imported/swinub.png-4c00309b05e4ac6d6f58bc50a35537af.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWINUB.png"
+dest_files=["res://.godot/imported/SWINUB.png-ef6641aa3b79ad18ed11ada8dfece453.ctex"]
 
 [params]
 

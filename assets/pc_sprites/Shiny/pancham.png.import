@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ydrbofi0rvub"
-path="res://.godot/imported/pancham.png-2725727d86c1e72a902e56a402c0f146.ctex"
+uid="uid://1v2n1u1iksgr"
+path="res://.godot/imported/PANCHAM.png-c34ce9219e7d967884a4e591b4a97447.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pancham.png"
-dest_files=["res://.godot/imported/pancham.png-2725727d86c1e72a902e56a402c0f146.ctex"]
+source_file="res://assets/pc_sprites/shiny/PANCHAM.png"
+dest_files=["res://.godot/imported/PANCHAM.png-c34ce9219e7d967884a4e591b4a97447.ctex"]
 
 [params]
 

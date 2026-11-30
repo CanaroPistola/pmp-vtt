@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgjchvlq1x5a8"
-path="res://.godot/imported/hitmonlee.png-f6237b37b93801a65496d834157fd5e2.ctex"
+uid="uid://ci0f5clye5i4j"
+path="res://.godot/imported/HITMONLEE.png-510bf4be901db7d36b1d0eb5e04ea436.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/hitmonlee.png"
-dest_files=["res://.godot/imported/hitmonlee.png-f6237b37b93801a65496d834157fd5e2.ctex"]
+source_file="res://assets/pc_sprites/HITMONLEE.png"
+dest_files=["res://.godot/imported/HITMONLEE.png-510bf4be901db7d36b1d0eb5e04ea436.ctex"]
 
 [params]
 

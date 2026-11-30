@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmyieo4k53kri"
-path="res://.godot/imported/quaquaval.png-07f127a2a6606a95fe10f33d5d11bbea.ctex"
+uid="uid://bmbarivrayc63"
+path="res://.godot/imported/QUAQUAVAL.png-b89ce95427f87819232875919eeb61f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/quaquaval.png"
-dest_files=["res://.godot/imported/quaquaval.png-07f127a2a6606a95fe10f33d5d11bbea.ctex"]
+source_file="res://assets/pc_sprites/QUAQUAVAL.png"
+dest_files=["res://.godot/imported/QUAQUAVAL.png-b89ce95427f87819232875919eeb61f9.ctex"]
 
 [params]
 

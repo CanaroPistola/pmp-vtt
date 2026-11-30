@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn48tjs03lh8i"
-path="res://.godot/imported/blitzle.png-a045c338edf09a9203a3177be32be8be.ctex"
+uid="uid://s1mb5h0lvc5i"
+path="res://.godot/imported/BLITZLE.png-39d6c0a92ddbf849fa4b84234e0f298c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/blitzle.png"
-dest_files=["res://.godot/imported/blitzle.png-a045c338edf09a9203a3177be32be8be.ctex"]
+source_file="res://assets/pc_sprites/BLITZLE.png"
+dest_files=["res://.godot/imported/BLITZLE.png-39d6c0a92ddbf849fa4b84234e0f298c.ctex"]
 
 [params]
 

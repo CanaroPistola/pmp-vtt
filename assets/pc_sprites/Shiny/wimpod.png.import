@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hiq0yj20cf5r"
-path="res://.godot/imported/wimpod.png-d3ddf77c6d392fc94c55523e9b705083.ctex"
+uid="uid://cewh3ss5ci5lp"
+path="res://.godot/imported/WIMPOD.png-aa6521572f8bf0621e3312613dc8864b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wimpod.png"
-dest_files=["res://.godot/imported/wimpod.png-d3ddf77c6d392fc94c55523e9b705083.ctex"]
+source_file="res://assets/pc_sprites/shiny/WIMPOD.png"
+dest_files=["res://.godot/imported/WIMPOD.png-aa6521572f8bf0621e3312613dc8864b.ctex"]
 
 [params]
 

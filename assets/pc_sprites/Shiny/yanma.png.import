@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ciay2wnk65cb2"
-path="res://.godot/imported/yanma.png-1d3955d29e97d17e5928d65c31cf2d2d.ctex"
+uid="uid://b6li3gqo3uays"
+path="res://.godot/imported/YANMA.png-d5c303ab236c0b8c46ac9671d6904941.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/yanma.png"
-dest_files=["res://.godot/imported/yanma.png-1d3955d29e97d17e5928d65c31cf2d2d.ctex"]
+source_file="res://assets/pc_sprites/shiny/YANMA.png"
+dest_files=["res://.godot/imported/YANMA.png-d5c303ab236c0b8c46ac9671d6904941.ctex"]
 
 [params]
 

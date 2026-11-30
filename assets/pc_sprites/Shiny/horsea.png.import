@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uu064d8qkmol"
-path="res://.godot/imported/horsea.png-c16970811a356aadb052322ac1010f7f.ctex"
+uid="uid://c816em3i8ibwk"
+path="res://.godot/imported/HORSEA.png-a2e52f52f5923676375b51d1f37308b4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/horsea.png"
-dest_files=["res://.godot/imported/horsea.png-c16970811a356aadb052322ac1010f7f.ctex"]
+source_file="res://assets/pc_sprites/shiny/HORSEA.png"
+dest_files=["res://.godot/imported/HORSEA.png-a2e52f52f5923676375b51d1f37308b4.ctex"]
 
 [params]
 

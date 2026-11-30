@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://oe5uxeqx8qkv"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dt7b576b8dyig"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_mrfal"]
 
@@ -9,13 +9,16 @@ display_name = "Spiritomb"
 id = "spiritomb"
 types = Array[int]([13, 15])
 sr = "11"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 5
 evolution_stage = 1
 armor_class = 17
 hit_points = 46
 hit_dice = "d10"
 movement = {
-0: 6.0
+0: 6.0,
+3: 7.5
 }
 attributes = {
 0: 18,

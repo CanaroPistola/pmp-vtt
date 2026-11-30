@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://om6e6feolud5"
-path="res://.godot/imported/dusknoir.png-0254d770432bce42f7b2742ee21a5b8b.ctex"
+uid="uid://dhifi5mc57o7i"
+path="res://.godot/imported/DUSKNOIR.png-82966bdd9bf3a31c47611c7cf076064b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dusknoir.png"
-dest_files=["res://.godot/imported/dusknoir.png-0254d770432bce42f7b2742ee21a5b8b.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUSKNOIR.png"
+dest_files=["res://.godot/imported/DUSKNOIR.png-82966bdd9bf3a31c47611c7cf076064b.ctex"]
 
 [params]
 

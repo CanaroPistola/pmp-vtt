@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drpx75ek1ixx1"
-path="res://.godot/imported/wishiwashi.png-95507e8884d99a2ea3dbf22968c01f8c.ctex"
+uid="uid://do2r0xskxglmq"
+path="res://.godot/imported/WISHIWASHI.png-4fa8194c08afa9f2d76dcc58945a444e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wishiwashi.png"
-dest_files=["res://.godot/imported/wishiwashi.png-95507e8884d99a2ea3dbf22968c01f8c.ctex"]
+source_file="res://assets/pc_sprites/shiny/WISHIWASHI.png"
+dest_files=["res://.godot/imported/WISHIWASHI.png-4fa8194c08afa9f2d76dcc58945a444e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pft2phec038r"
-path="res://.godot/imported/stoutland.png-9f5ec19dd9bae908453937767dd364c4.ctex"
+uid="uid://bnwqcjfpqdsll"
+path="res://.godot/imported/STOUTLAND.png-9ecdf80c992593d5a1926d2245def5f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/stoutland.png"
-dest_files=["res://.godot/imported/stoutland.png-9f5ec19dd9bae908453937767dd364c4.ctex"]
+source_file="res://assets/pc_sprites/STOUTLAND.png"
+dest_files=["res://.godot/imported/STOUTLAND.png-9ecdf80c992593d5a1926d2245def5f8.ctex"]
 
 [params]
 

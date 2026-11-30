@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://camp3olhom1l6"
-path="res://.godot/imported/seedot.png-c919e0784c9b7844069e5feb31b483fe.ctex"
+uid="uid://dcgsech2u2q6n"
+path="res://.godot/imported/SEEDOT.png-874f5b632a2e694bb6476876b5c9b175.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/seedot.png"
-dest_files=["res://.godot/imported/seedot.png-c919e0784c9b7844069e5feb31b483fe.ctex"]
+source_file="res://assets/pc_sprites/SEEDOT.png"
+dest_files=["res://.godot/imported/SEEDOT.png-874f5b632a2e694bb6476876b5c9b175.ctex"]
 
 [params]
 

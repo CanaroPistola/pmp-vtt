@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://sf4mbytwq5c7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cj1273qpmpuwl"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_xlg10"]
 
@@ -9,13 +9,16 @@ display_name = "Staraptor"
 id = "staraptor"
 types = Array[int]([0, 9])
 sr = "12"
+size_category = "médio"
+size_meters = 1.2
 min_level = 10
 evolution_stage = 3
 armor_class = 15
 hit_points = 107
 hit_dice = "d12"
 movement = {
-0: 7.5
+0: 7.5,
+3: 10.5
 }
 attributes = {
 0: 16,

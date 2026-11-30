@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1i6hinqek5od"
-path="res://.godot/imported/lilligant.png-5fd1a5e018b0a08bdcd6409bc2c68203.ctex"
+uid="uid://cyas3ol62f0sb"
+path="res://.godot/imported/LILLIGANT.png-0528fc3676d3ab404804559689dd4c6e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lilligant.png"
-dest_files=["res://.godot/imported/lilligant.png-5fd1a5e018b0a08bdcd6409bc2c68203.ctex"]
+source_file="res://assets/pc_sprites/LILLIGANT.png"
+dest_files=["res://.godot/imported/LILLIGANT.png-0528fc3676d3ab404804559689dd4c6e.ctex"]
 
 [params]
 

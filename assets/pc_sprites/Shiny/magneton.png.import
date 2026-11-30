@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmcgxhnw35urp"
-path="res://.godot/imported/magneton.png-3c18e7b790d99662e79cecf94ddb61f8.ctex"
+uid="uid://dc75c31djalex"
+path="res://.godot/imported/MAGNETON.png-fdbf83c9fe7dc07ecc097f4406ff4e6d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magneton.png"
-dest_files=["res://.godot/imported/magneton.png-3c18e7b790d99662e79cecf94ddb61f8.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGNETON.png"
+dest_files=["res://.godot/imported/MAGNETON.png-fdbf83c9fe7dc07ecc097f4406ff4e6d.ctex"]
 
 [params]
 

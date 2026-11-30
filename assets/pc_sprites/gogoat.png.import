@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lp05yvshfa1h"
-path="res://.godot/imported/gogoat.png-240badd96ab2a34833e89f2aa4925695.ctex"
+uid="uid://b5m8x814hcu"
+path="res://.godot/imported/GOGOAT.png-bb909fc3151f1b74b927bc1ce272a3b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gogoat.png"
-dest_files=["res://.godot/imported/gogoat.png-240badd96ab2a34833e89f2aa4925695.ctex"]
+source_file="res://assets/pc_sprites/GOGOAT.png"
+dest_files=["res://.godot/imported/GOGOAT.png-bb909fc3151f1b74b927bc1ce272a3b0.ctex"]
 
 [params]
 

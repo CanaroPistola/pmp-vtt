@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8s7w40ryj4b1"
-path="res://.godot/imported/gligar.png-96c5fed85305cab264c0e05f8c6356d8.ctex"
+uid="uid://d0eo8ebnfsivm"
+path="res://.godot/imported/GLIGAR.png-e9f6fa9f5a684c9138d4f64536fb54e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gligar.png"
-dest_files=["res://.godot/imported/gligar.png-96c5fed85305cab264c0e05f8c6356d8.ctex"]
+source_file="res://assets/pc_sprites/shiny/GLIGAR.png"
+dest_files=["res://.godot/imported/GLIGAR.png-e9f6fa9f5a684c9138d4f64536fb54e0.ctex"]
 
 [params]
 

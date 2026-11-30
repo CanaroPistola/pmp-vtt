@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jug2niuf5x1n"
-path="res://.godot/imported/toxicroak.png-87170ef3926ff098f62ca7f7a9edba0e.ctex"
+uid="uid://bg4f15sxq5jho"
+path="res://.godot/imported/TOXICROAK.png-a310687627894d887e6b09d05e325b83.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/toxicroak.png"
-dest_files=["res://.godot/imported/toxicroak.png-87170ef3926ff098f62ca7f7a9edba0e.ctex"]
+source_file="res://assets/pc_sprites/shiny/TOXICROAK.png"
+dest_files=["res://.godot/imported/TOXICROAK.png-a310687627894d887e6b09d05e325b83.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8koja8xgrgl3"
-path="res://.godot/imported/litwick.png-3046097c723dd4c40ab7cd41cd90908b.ctex"
+uid="uid://pgwk884xx8pw"
+path="res://.godot/imported/LITWICK.png-d3449f1935b349ec626d5bc5c2fc3eb1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/litwick.png"
-dest_files=["res://.godot/imported/litwick.png-3046097c723dd4c40ab7cd41cd90908b.ctex"]
+source_file="res://assets/pc_sprites/LITWICK.png"
+dest_files=["res://.godot/imported/LITWICK.png-d3449f1935b349ec626d5bc5c2fc3eb1.ctex"]
 
 [params]
 

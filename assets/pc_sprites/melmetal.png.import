@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3hps1p4u85a1"
-path="res://.godot/imported/melmetal.png-df21ba37da635a3e93cd4cf96d1f0478.ctex"
+uid="uid://c0m5k6keptcoy"
+path="res://.godot/imported/MELMETAL.png-69ad96d0d8cc0c0e2c01ad317c29f556.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/melmetal.png"
-dest_files=["res://.godot/imported/melmetal.png-df21ba37da635a3e93cd4cf96d1f0478.ctex"]
+source_file="res://assets/pc_sprites/MELMETAL.png"
+dest_files=["res://.godot/imported/MELMETAL.png-69ad96d0d8cc0c0e2c01ad317c29f556.ctex"]
 
 [params]
 

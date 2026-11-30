@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://q7rvcy4oio8r"
-path="res://.godot/imported/klang.png-1be6c5ff0df2d661a02ef2c4a0c676bb.ctex"
+uid="uid://c3q1snmmfn7af"
+path="res://.godot/imported/KLANG.png-6d4f1d0f57f14b37f893f2e2febb2e76.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/klang.png"
-dest_files=["res://.godot/imported/klang.png-1be6c5ff0df2d661a02ef2c4a0c676bb.ctex"]
+source_file="res://assets/pc_sprites/KLANG.png"
+dest_files=["res://.godot/imported/KLANG.png-6d4f1d0f57f14b37f893f2e2febb2e76.ctex"]
 
 [params]
 

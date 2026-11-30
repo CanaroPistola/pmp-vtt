@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnomqxesioj36"
-path="res://.godot/imported/mew.png-69941bd16abd450477e5116d4d638a0a.ctex"
+uid="uid://b4r7ak0wj12qe"
+path="res://.godot/imported/MEW.png-0335f9b897253f6e2f7b58b024922760.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mew.png"
-dest_files=["res://.godot/imported/mew.png-69941bd16abd450477e5116d4d638a0a.ctex"]
+source_file="res://assets/pc_sprites/MEW.png"
+dest_files=["res://.godot/imported/MEW.png-0335f9b897253f6e2f7b58b024922760.ctex"]
 
 [params]
 

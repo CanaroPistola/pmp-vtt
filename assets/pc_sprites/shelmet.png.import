@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdvkl8csaq40r"
-path="res://.godot/imported/shelmet.png-3f6519b4276422ee9bd9703fea35057a.ctex"
+uid="uid://blejqkmfro5ep"
+path="res://.godot/imported/SHELMET.png-3a398ace082fd59843072f74e35d97af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shelmet.png"
-dest_files=["res://.godot/imported/shelmet.png-3f6519b4276422ee9bd9703fea35057a.ctex"]
+source_file="res://assets/pc_sprites/SHELMET.png"
+dest_files=["res://.godot/imported/SHELMET.png-3a398ace082fd59843072f74e35d97af.ctex"]
 
 [params]
 

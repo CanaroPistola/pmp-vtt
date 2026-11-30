@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bhfx7flhr8jk3"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cjqi7xhbnu33d"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_k2m2r"]
 
@@ -9,6 +9,8 @@ display_name = "Volbeat"
 id = "volbeat"
 types = Array[int]([11])
 sr = "7"
+size_category = "pequeno"
+size_meters = 0.7
 min_level = 5
 evolution_stage = 1
 armor_class = 16
@@ -16,7 +18,8 @@ hit_points = 45
 hit_dice = "d8"
 movement = {
 0: 6.0,
-2: 6.0
+2: 6.0,
+3: 7.5
 }
 attributes = {
 0: 16,

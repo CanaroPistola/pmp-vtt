@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://btevg06pnpmus"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bdj4n3pj7mtv3"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_dprpf"]
 
@@ -9,11 +9,16 @@ display_name = "Rotom"
 id = "rotom"
 types = Array[int]([3, 13])
 sr = "8"
+size_category = "miúdo"
+size_meters = 0.3
 min_level = 5
 evolution_stage = 1
 armor_class = 14
 hit_points = 44
 hit_dice = "d8"
+movement = {
+3: 9.0
+}
 attributes = {
 0: 15,
 1: 17,
@@ -41,7 +46,8 @@ variant_data = {
 "Rotom": {
 "diff": {},
 "display_name": "Rotom",
-"is_default": true
+"is_default": true,
+"original_species": "Rotom"
 },
 "Rotom Calor": {
 "diff": {
@@ -65,10 +71,13 @@ variant_data = {
 },
 "starting_moves": ["Astonish", "Confuse Ray", "Overheat", "Thunder Shock", "Thunder Wave", "Trick"]
 },
+"size_category": "miúdo",
+"size_meters": 0.3,
 "types": [3, 1]
 },
 "display_name": "Rotom Calor",
-"is_default": false
+"is_default": false,
+"original_species": "Rotom Calor"
 },
 "Rotom Corte": {
 "diff": {
@@ -92,10 +101,13 @@ variant_data = {
 },
 "starting_moves": ["Astonish", "Confuse Ray", "Leaf Storm", "Thunder Shock", "Thunder Wave", "Trick"]
 },
+"size_category": "miúdo",
+"size_meters": 0.3,
 "types": [3, 4]
 },
 "display_name": "Rotom Corte",
-"is_default": false
+"is_default": false,
+"original_species": "Rotom Corte"
 },
 "Rotom Frio": {
 "diff": {
@@ -119,10 +131,13 @@ variant_data = {
 },
 "starting_moves": ["Astonish", "Blizzard", "Confuse Ray", "Thunder Shock", "Thunder Wave", "Trick"]
 },
+"size_category": "miúdo",
+"size_meters": 0.3,
 "types": [3, 5]
 },
 "display_name": "Rotom Frio",
-"is_default": false
+"is_default": false,
+"original_species": "Rotom Frio"
 },
 "Rotom Lavagem": {
 "diff": {
@@ -146,10 +161,13 @@ variant_data = {
 },
 "starting_moves": ["Astonish", "Confuse Ray", "Hydro Pump", "Thunder Shock", "Thunder Wave", "Trick"]
 },
+"size_category": "miúdo",
+"size_meters": 0.3,
 "types": [3, 2]
 },
 "display_name": "Rotom Lavagem",
-"is_default": false
+"is_default": false,
+"original_species": "Rotom Lavagem"
 },
 "Rotom Ventilador": {
 "diff": {
@@ -173,9 +191,12 @@ variant_data = {
 },
 "starting_moves": ["Air Slash", "Astonish", "Confuse Ray", "Thunder Shock", "Thunder Wave", "Trick"]
 },
+"size_category": "miúdo",
+"size_meters": 0.3,
 "types": [3, 9]
 },
 "display_name": "Rotom Ventilador",
-"is_default": false
+"is_default": false,
+"original_species": "Rotom Ventilador"
 }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2q34r630gr1q"
-path="res://.godot/imported/clauncher.png-b77bbd6a454ffe50370580168c80cc92.ctex"
+uid="uid://dvfu6yq5sjs33"
+path="res://.godot/imported/CLAUNCHER.png-fda4f0c3efe5f214fd2afcaf621a6419.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/clauncher.png"
-dest_files=["res://.godot/imported/clauncher.png-b77bbd6a454ffe50370580168c80cc92.ctex"]
+source_file="res://assets/pc_sprites/shiny/CLAUNCHER.png"
+dest_files=["res://.godot/imported/CLAUNCHER.png-fda4f0c3efe5f214fd2afcaf621a6419.ctex"]
 
 [params]
 

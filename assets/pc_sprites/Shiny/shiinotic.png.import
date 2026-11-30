@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4l6oalficwwq"
-path="res://.godot/imported/shiinotic.png-05695898ef2ba529722523615b420d0c.ctex"
+uid="uid://dlcjon552mbyv"
+path="res://.godot/imported/SHIINOTIC.png-b9c3a71fb0f5b5de1befd7337e8deec8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shiinotic.png"
-dest_files=["res://.godot/imported/shiinotic.png-05695898ef2ba529722523615b420d0c.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHIINOTIC.png"
+dest_files=["res://.godot/imported/SHIINOTIC.png-b9c3a71fb0f5b5de1befd7337e8deec8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uo3s3hdpjyto"
-path="res://.godot/imported/mankey.png-843267f6085bfe31de95a90c1427961e.ctex"
+uid="uid://ear3j23kcejs"
+path="res://.godot/imported/MANKEY.png-9b3e6c43ab9722aaf57d42afbcdcc4d2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/mankey.png"
-dest_files=["res://.godot/imported/mankey.png-843267f6085bfe31de95a90c1427961e.ctex"]
+source_file="res://assets/pc_sprites/MANKEY.png"
+dest_files=["res://.godot/imported/MANKEY.png-9b3e6c43ab9722aaf57d42afbcdcc4d2.ctex"]
 
 [params]
 

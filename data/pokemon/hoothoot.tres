@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://byxmr2ukp60da"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bc84yr077piyo"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_3n54k"]
 
@@ -9,11 +9,14 @@ display_name = "Hoothoot"
 id = "hoothoot"
 types = Array[int]([0, 9])
 sr = "1/4"
+size_category = "pequeno"
+size_meters = 0.7
 evolution_stage = 1
 armor_class = 12
 hit_points = 16
 movement = {
-0: 4.5
+0: 4.5,
+3: 7.5
 }
 attributes = {
 0: 10,

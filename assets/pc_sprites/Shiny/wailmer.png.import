@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmciv8qja2454"
-path="res://.godot/imported/wailmer.png-49549d4899ab1424de92ae8a6484a73e.ctex"
+uid="uid://cxrd3ps5petvp"
+path="res://.godot/imported/WAILMER.png-34c9daddc1a599c6ea25d4f72b64abbe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/wailmer.png"
-dest_files=["res://.godot/imported/wailmer.png-49549d4899ab1424de92ae8a6484a73e.ctex"]
+source_file="res://assets/pc_sprites/shiny/WAILMER.png"
+dest_files=["res://.godot/imported/WAILMER.png-34c9daddc1a599c6ea25d4f72b64abbe.ctex"]
 
 [params]
 

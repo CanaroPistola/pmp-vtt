@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcgciwtvhjbj4"
-path="res://.godot/imported/corsola.png-7feb249b27e3453c974e3aafd50079bb.ctex"
+uid="uid://ctuijvb74cl4k"
+path="res://.godot/imported/CORSOLA.png-13169f7c85eb8b6bfa5e99007f364056.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/corsola.png"
-dest_files=["res://.godot/imported/corsola.png-7feb249b27e3453c974e3aafd50079bb.ctex"]
+source_file="res://assets/pc_sprites/shiny/CORSOLA.png"
+dest_files=["res://.godot/imported/CORSOLA.png-13169f7c85eb8b6bfa5e99007f364056.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l5gt7um7ierx"
-path="res://.godot/imported/noivern.png-ca246111ebfc69a629729d83f30429d0.ctex"
+uid="uid://cvbvlesis6jig"
+path="res://.godot/imported/NOIVERN.png-d74fe23c70f4b570ce0d7e46c6147503.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/noivern.png"
-dest_files=["res://.godot/imported/noivern.png-ca246111ebfc69a629729d83f30429d0.ctex"]
+source_file="res://assets/pc_sprites/shiny/NOIVERN.png"
+dest_files=["res://.godot/imported/NOIVERN.png-d74fe23c70f4b570ce0d7e46c6147503.ctex"]
 
 [params]
 

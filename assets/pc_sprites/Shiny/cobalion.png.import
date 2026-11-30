@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmjotrjs8w35f"
-path="res://.godot/imported/cobalion.png-b6f60cbbf36f87498bdf4634f06a9b30.ctex"
+uid="uid://h8sxyy6fwvyk"
+path="res://.godot/imported/COBALION.png-ba097e5357b04253b403b6c42d2a23c0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cobalion.png"
-dest_files=["res://.godot/imported/cobalion.png-b6f60cbbf36f87498bdf4634f06a9b30.ctex"]
+source_file="res://assets/pc_sprites/shiny/COBALION.png"
+dest_files=["res://.godot/imported/COBALION.png-ba097e5357b04253b403b6c42d2a23c0.ctex"]
 
 [params]
 

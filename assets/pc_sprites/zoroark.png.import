@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv8gx2h2qc8p8"
-path="res://.godot/imported/zoroark.png-2124a1a5513db90e24b2e3385d270a88.ctex"
+uid="uid://cniq0t07sj63n"
+path="res://.godot/imported/ZOROARK.png-27301783391aa99d8c90d54cdefe373e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zoroark.png"
-dest_files=["res://.godot/imported/zoroark.png-2124a1a5513db90e24b2e3385d270a88.ctex"]
+source_file="res://assets/pc_sprites/ZOROARK.png"
+dest_files=["res://.godot/imported/ZOROARK.png-27301783391aa99d8c90d54cdefe373e.ctex"]
 
 [params]
 

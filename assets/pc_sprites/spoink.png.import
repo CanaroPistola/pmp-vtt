@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxmbj0yxhqc0d"
-path="res://.godot/imported/spoink.png-116706bf07252f2d20396bec671cdf98.ctex"
+uid="uid://cjcogkntrorhs"
+path="res://.godot/imported/SPOINK.png-7548ccd656a95b03e648649a58be9d09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/spoink.png"
-dest_files=["res://.godot/imported/spoink.png-116706bf07252f2d20396bec671cdf98.ctex"]
+source_file="res://assets/pc_sprites/SPOINK.png"
+dest_files=["res://.godot/imported/SPOINK.png-7548ccd656a95b03e648649a58be9d09.ctex"]
 
 [params]
 

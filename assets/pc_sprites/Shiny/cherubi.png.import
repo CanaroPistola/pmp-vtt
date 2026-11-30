@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hukctpqsi6fr"
-path="res://.godot/imported/cherubi.png-633e4591f549deea39154ac1531f9afe.ctex"
+uid="uid://bdd2ma4wmm4ml"
+path="res://.godot/imported/CHERUBI.png-515b23b7452d3310d81460b331c666c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/cherubi.png"
-dest_files=["res://.godot/imported/cherubi.png-633e4591f549deea39154ac1531f9afe.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHERUBI.png"
+dest_files=["res://.godot/imported/CHERUBI.png-515b23b7452d3310d81460b331c666c2.ctex"]
 
 [params]
 

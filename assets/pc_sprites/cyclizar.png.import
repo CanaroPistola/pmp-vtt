@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chjpyxgw3umq8"
-path="res://.godot/imported/cyclizar.png-ed7b4014681fae4a070d0cfdef4e3000.ctex"
+uid="uid://b68svgmjpslet"
+path="res://.godot/imported/CYCLIZAR.png-aabba70995c608aedd1f967a8c7b7e04.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cyclizar.png"
-dest_files=["res://.godot/imported/cyclizar.png-ed7b4014681fae4a070d0cfdef4e3000.ctex"]
+source_file="res://assets/pc_sprites/CYCLIZAR.png"
+dest_files=["res://.godot/imported/CYCLIZAR.png-aabba70995c608aedd1f967a8c7b7e04.ctex"]
 
 [params]
 

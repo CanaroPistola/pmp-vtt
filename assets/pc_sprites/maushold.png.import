@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://eu5lfsb2j8m3"
-path="res://.godot/imported/maushold.png-8f9a55c6fe218d0c978891f07855c04f.ctex"
+uid="uid://cy86np7c6acrn"
+path="res://.godot/imported/MAUSHOLD.png-5b2128389d913bb82c6a158dde7acf63.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/maushold.png"
-dest_files=["res://.godot/imported/maushold.png-8f9a55c6fe218d0c978891f07855c04f.ctex"]
+source_file="res://assets/pc_sprites/MAUSHOLD.png"
+dest_files=["res://.godot/imported/MAUSHOLD.png-5b2128389d913bb82c6a158dde7acf63.ctex"]
 
 [params]
 

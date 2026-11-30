@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ca1fkwytt43it"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://khs4fbvx0ubp"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_arpnk"]
 
@@ -9,13 +9,16 @@ display_name = "Sigilyph"
 id = "sigilyph"
 types = Array[int]([10, 9])
 sr = "10"
+size_category = "médio"
+size_meters = 1.4
 min_level = 5
 evolution_stage = 1
 armor_class = 16
 hit_points = 58
 hit_dice = "d10"
 movement = {
-0: 1.5
+0: 1.5,
+3: 9.0
 }
 attributes = {
 0: 13,

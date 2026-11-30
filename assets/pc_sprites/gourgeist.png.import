@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmo6i68qgwyh0"
-path="res://.godot/imported/gourgeist.png-180d39df5e32288efcfd7a02d6a1189d.ctex"
+uid="uid://brvxouy5yjfkx"
+path="res://.godot/imported/GOURGEIST.png-752883201d232f539c202e847164e462.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/gourgeist.png"
-dest_files=["res://.godot/imported/gourgeist.png-180d39df5e32288efcfd7a02d6a1189d.ctex"]
+source_file="res://assets/pc_sprites/GOURGEIST.png"
+dest_files=["res://.godot/imported/GOURGEIST.png-752883201d232f539c202e847164e462.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://02bchqyggo77"
-path="res://.godot/imported/fearow.png-a9596c1a9d3fdcffd1d4d2fb7735e19c.ctex"
+uid="uid://bx4yigqix1m38"
+path="res://.godot/imported/FEAROW.png-25bf5842c1ed4bf393ed1bb50953fb92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/fearow.png"
-dest_files=["res://.godot/imported/fearow.png-a9596c1a9d3fdcffd1d4d2fb7735e19c.ctex"]
+source_file="res://assets/pc_sprites/shiny/FEAROW.png"
+dest_files=["res://.godot/imported/FEAROW.png-25bf5842c1ed4bf393ed1bb50953fb92.ctex"]
 
 [params]
 

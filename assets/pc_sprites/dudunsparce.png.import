@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cor8ikg38rc1h"
-path="res://.godot/imported/dudunsparce.png-b580c1645b341ccf965a177c3f1a6768.ctex"
+uid="uid://s1i42s0i3kb2"
+path="res://.godot/imported/DUDUNSPARCE.png-67f85be105c3273bbdf2e7e059e3711c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/dudunsparce.png"
-dest_files=["res://.godot/imported/dudunsparce.png-b580c1645b341ccf965a177c3f1a6768.ctex"]
+source_file="res://assets/pc_sprites/DUDUNSPARCE.png"
+dest_files=["res://.godot/imported/DUDUNSPARCE.png-67f85be105c3273bbdf2e7e059e3711c.ctex"]
 
 [params]
 

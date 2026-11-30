@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq34vcwd6oli"
-path="res://.godot/imported/vibrava.png-ceece4bfbb48ebef919e8c291c291fc3.ctex"
+uid="uid://k7st0s1gb34"
+path="res://.godot/imported/VIBRAVA.png-ddc0fcb71118c2624a3207b272c6f34a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/vibrava.png"
-dest_files=["res://.godot/imported/vibrava.png-ceece4bfbb48ebef919e8c291c291fc3.ctex"]
+source_file="res://assets/pc_sprites/VIBRAVA.png"
+dest_files=["res://.godot/imported/VIBRAVA.png-ddc0fcb71118c2624a3207b272c6f34a.ctex"]
 
 [params]
 

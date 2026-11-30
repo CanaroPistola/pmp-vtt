@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://y4otdx64u2n2"
-path="res://.godot/imported/crustle.png-8ec29c00e0fced3b8f160d6c724b9e44.ctex"
+uid="uid://bd312wgehwe3m"
+path="res://.godot/imported/CRUSTLE.png-4c56f1de08b423544c7b65fea23b98da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/crustle.png"
-dest_files=["res://.godot/imported/crustle.png-8ec29c00e0fced3b8f160d6c724b9e44.ctex"]
+source_file="res://assets/pc_sprites/shiny/CRUSTLE.png"
+dest_files=["res://.godot/imported/CRUSTLE.png-4c56f1de08b423544c7b65fea23b98da.ctex"]
 
 [params]
 

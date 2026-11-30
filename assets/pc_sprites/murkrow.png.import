@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dg0m881qkatbu"
-path="res://.godot/imported/murkrow.png-93156e80688706c9042f5b735723b65c.ctex"
+uid="uid://djy7v3u2slvov"
+path="res://.godot/imported/MURKROW.png-c054dec69dca5e62e8375d0355a2b7b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/murkrow.png"
-dest_files=["res://.godot/imported/murkrow.png-93156e80688706c9042f5b735723b65c.ctex"]
+source_file="res://assets/pc_sprites/MURKROW.png"
+dest_files=["res://.godot/imported/MURKROW.png-c054dec69dca5e62e8375d0355a2b7b0.ctex"]
 
 [params]
 

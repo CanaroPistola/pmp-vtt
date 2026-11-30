@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c550pcmv34vth"
-path="res://.godot/imported/okidogi.png-1edff1f41323fb070c8161a2a63bbc44.ctex"
+uid="uid://bd31fl7f2dvea"
+path="res://.godot/imported/OKIDOGI.png-0bdaa88547e1766207624428bef57736.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/okidogi.png"
-dest_files=["res://.godot/imported/okidogi.png-1edff1f41323fb070c8161a2a63bbc44.ctex"]
+source_file="res://assets/pc_sprites/OKIDOGI.png"
+dest_files=["res://.godot/imported/OKIDOGI.png-0bdaa88547e1766207624428bef57736.ctex"]
 
 [params]
 

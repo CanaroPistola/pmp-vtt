@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpbkeqnsoilk3"
-path="res://.godot/imported/palossand.png-04042077cbce9ac23082f72306792dc4.ctex"
+uid="uid://2xbjppyq50w3"
+path="res://.godot/imported/PALOSSAND.png-37cc9268a1a49940128975b58493a83c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/palossand.png"
-dest_files=["res://.godot/imported/palossand.png-04042077cbce9ac23082f72306792dc4.ctex"]
+source_file="res://assets/pc_sprites/PALOSSAND.png"
+dest_files=["res://.godot/imported/PALOSSAND.png-37cc9268a1a49940128975b58493a83c.ctex"]
 
 [params]
 

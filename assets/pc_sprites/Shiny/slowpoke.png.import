@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dw3j8l6otb25l"
-path="res://.godot/imported/slowpoke.png-94d697a103d1caa951a3a5b861503dfc.ctex"
+uid="uid://dplyiwds0owx0"
+path="res://.godot/imported/SLOWPOKE.png-5b3211b82f0b09d14577f12567e82c98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/slowpoke.png"
-dest_files=["res://.godot/imported/slowpoke.png-94d697a103d1caa951a3a5b861503dfc.ctex"]
+source_file="res://assets/pc_sprites/shiny/SLOWPOKE.png"
+dest_files=["res://.godot/imported/SLOWPOKE.png-5b3211b82f0b09d14577f12567e82c98.ctex"]
 
 [params]
 

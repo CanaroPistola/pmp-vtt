@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxbushlamuf02"
-path="res://.godot/imported/houndstone.png-5eba3214c1d92de689036debb29964e0.ctex"
+uid="uid://s8can0jduh85"
+path="res://.godot/imported/HOUNDSTONE.png-092faf32c39ff507e27d0e19b1f04259.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/houndstone.png"
-dest_files=["res://.godot/imported/houndstone.png-5eba3214c1d92de689036debb29964e0.ctex"]
+source_file="res://assets/pc_sprites/HOUNDSTONE.png"
+dest_files=["res://.godot/imported/HOUNDSTONE.png-092faf32c39ff507e27d0e19b1f04259.ctex"]
 
 [params]
 

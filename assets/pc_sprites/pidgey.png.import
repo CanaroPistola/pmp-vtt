@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://q13jctahvgth"
-path="res://.godot/imported/pidgey.png-cf7887c9bfd7109cdd2a38e8b2a71b70.ctex"
+uid="uid://bqvfitwy31u5r"
+path="res://.godot/imported/PIDGEY.png-e3f6f7fea97d698490af4381618fc08d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pidgey.png"
-dest_files=["res://.godot/imported/pidgey.png-cf7887c9bfd7109cdd2a38e8b2a71b70.ctex"]
+source_file="res://assets/pc_sprites/PIDGEY.png"
+dest_files=["res://.godot/imported/PIDGEY.png-e3f6f7fea97d698490af4381618fc08d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vwnyuoix842h"
-path="res://.godot/imported/turtwig.png-60bef72efcc5687648c46375fbb300f3.ctex"
+uid="uid://dckr5b1tlrilk"
+path="res://.godot/imported/TURTWIG.png-196144f929e9fc6ecf39c2e8fcfa9af9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/turtwig.png"
-dest_files=["res://.godot/imported/turtwig.png-60bef72efcc5687648c46375fbb300f3.ctex"]
+source_file="res://assets/pc_sprites/TURTWIG.png"
+dest_files=["res://.godot/imported/TURTWIG.png-196144f929e9fc6ecf39c2e8fcfa9af9.ctex"]
 
 [params]
 

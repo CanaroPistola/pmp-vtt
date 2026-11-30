@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkja03ou5gqy3"
-path="res://.godot/imported/grapploct.png-f2bca4676a3d374bf735fd072f0344a1.ctex"
+uid="uid://bhnllxkycq4me"
+path="res://.godot/imported/GRAPPLOCT.png-931b85d136e1b97dcd5860b301634858.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/grapploct.png"
-dest_files=["res://.godot/imported/grapploct.png-f2bca4676a3d374bf735fd072f0344a1.ctex"]
+source_file="res://assets/pc_sprites/shiny/GRAPPLOCT.png"
+dest_files=["res://.godot/imported/GRAPPLOCT.png-931b85d136e1b97dcd5860b301634858.ctex"]
 
 [params]
 

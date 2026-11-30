@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tfftqc4k6o84"
-path="res://.godot/imported/gastly.png-39f06321ff0d80bff023addc983a1da9.ctex"
+uid="uid://ckfjgd3r8llxy"
+path="res://.godot/imported/GASTLY.png-ad4cd270c458d27d2ce44b10538e52a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gastly.png"
-dest_files=["res://.godot/imported/gastly.png-39f06321ff0d80bff023addc983a1da9.ctex"]
+source_file="res://assets/pc_sprites/shiny/GASTLY.png"
+dest_files=["res://.godot/imported/GASTLY.png-ad4cd270c458d27d2ce44b10538e52a9.ctex"]
 
 [params]
 

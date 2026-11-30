@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqrsv7c0alu7l"
-path="res://.godot/imported/diglett.png-e4edd7ecdda21e9364db52efeed9de74.ctex"
+uid="uid://medsa1x7ohem"
+path="res://.godot/imported/DIGLETT.png-4c39848402b785267deda4dfb0ce25fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/diglett.png"
-dest_files=["res://.godot/imported/diglett.png-e4edd7ecdda21e9364db52efeed9de74.ctex"]
+source_file="res://assets/pc_sprites/shiny/DIGLETT.png"
+dest_files=["res://.godot/imported/DIGLETT.png-4c39848402b785267deda4dfb0ce25fe.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvwha6lxsfaw2"
-path="res://.godot/imported/linoone.png-039bf79bf2a139f69b2e3aa90f287847.ctex"
+uid="uid://muet8ffjip3x"
+path="res://.godot/imported/LINOONE.png-4551502e34f09c23109fff3494eaa378.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/linoone.png"
-dest_files=["res://.godot/imported/linoone.png-039bf79bf2a139f69b2e3aa90f287847.ctex"]
+source_file="res://assets/pc_sprites/LINOONE.png"
+dest_files=["res://.godot/imported/LINOONE.png-4551502e34f09c23109fff3494eaa378.ctex"]
 
 [params]
 

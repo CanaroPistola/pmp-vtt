@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://focugn6t7eim"
-path="res://.godot/imported/magnemite.png-48dae316066556f8d970431515e7b451.ctex"
+uid="uid://dyrf356m8q4hv"
+path="res://.godot/imported/MAGNEMITE.png-531bdb3c33636c74cac6b0e904b7cad5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magnemite.png"
-dest_files=["res://.godot/imported/magnemite.png-48dae316066556f8d970431515e7b451.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGNEMITE.png"
+dest_files=["res://.godot/imported/MAGNEMITE.png-531bdb3c33636c74cac6b0e904b7cad5.ctex"]
 
 [params]
 

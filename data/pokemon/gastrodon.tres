@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c1t6hv5tu3jrq"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cmxq2gnbetorw"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_sigyp"]
 
@@ -9,6 +9,8 @@ display_name = "Gastrodon"
 id = "gastrodon"
 types = Array[int]([2, 8])
 sr = "9"
+size_category = "pequeno"
+size_meters = 0.9
 min_level = 5
 evolution_stage = 2
 armor_class = 14

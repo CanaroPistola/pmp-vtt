@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://44yu2x8q2efb"
-path="res://.godot/imported/xatu.png-21064ebf343bd0b1f1ae8aa96e021244.ctex"
+uid="uid://btx2fo7056x3h"
+path="res://.godot/imported/XATU.png-ee598d60223523a8e4d0af50913d06f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/xatu.png"
-dest_files=["res://.godot/imported/xatu.png-21064ebf343bd0b1f1ae8aa96e021244.ctex"]
+source_file="res://assets/pc_sprites/shiny/XATU.png"
+dest_files=["res://.godot/imported/XATU.png-ee598d60223523a8e4d0af50913d06f1.ctex"]
 
 [params]
 

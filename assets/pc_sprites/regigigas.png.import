@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv7cu5vkv41gc"
-path="res://.godot/imported/regigigas.png-2e0864fd3f87b4efe7d38dec4f6ea997.ctex"
+uid="uid://bjov7tl5do076"
+path="res://.godot/imported/REGIGIGAS.png-66aad3a048127b5f93a5462cf156bb82.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/regigigas.png"
-dest_files=["res://.godot/imported/regigigas.png-2e0864fd3f87b4efe7d38dec4f6ea997.ctex"]
+source_file="res://assets/pc_sprites/REGIGIGAS.png"
+dest_files=["res://.godot/imported/REGIGIGAS.png-66aad3a048127b5f93a5462cf156bb82.ctex"]
 
 [params]
 

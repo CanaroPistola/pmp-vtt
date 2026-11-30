@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0ych4l3dnh0s"
-path="res://.godot/imported/dunsparce.png-125a2e9783bd9f0822d3dd4f76257f29.ctex"
+uid="uid://dp6nqeybb3cks"
+path="res://.godot/imported/DUNSPARCE.png-f4d7f3048090a03d3f36f318d06434aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/dunsparce.png"
-dest_files=["res://.godot/imported/dunsparce.png-125a2e9783bd9f0822d3dd4f76257f29.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUNSPARCE.png"
+dest_files=["res://.godot/imported/DUNSPARCE.png-f4d7f3048090a03d3f36f318d06434aa.ctex"]
 
 [params]
 

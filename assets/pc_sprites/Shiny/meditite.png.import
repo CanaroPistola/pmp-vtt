@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dg58hkeoqya2j"
-path="res://.godot/imported/meditite.png-33ab102bda19fad039aad0204ae46b1e.ctex"
+uid="uid://b3t035syg7u0h"
+path="res://.godot/imported/MEDITITE.png-67c020e6144eb3fac278751a98bd1741.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/meditite.png"
-dest_files=["res://.godot/imported/meditite.png-33ab102bda19fad039aad0204ae46b1e.ctex"]
+source_file="res://assets/pc_sprites/shiny/MEDITITE.png"
+dest_files=["res://.godot/imported/MEDITITE.png-67c020e6144eb3fac278751a98bd1741.ctex"]
 
 [params]
 

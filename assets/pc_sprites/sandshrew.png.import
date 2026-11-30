@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://duckkybpffne8"
-path="res://.godot/imported/sandshrew.png-47c43f959e0f7f14c7ca614ac027d0b3.ctex"
+uid="uid://cpdl5fkvr2f0n"
+path="res://.godot/imported/SANDSHREW.png-c9a5c32cb4b5c56dd1319e0fbc01ae2e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sandshrew.png"
-dest_files=["res://.godot/imported/sandshrew.png-47c43f959e0f7f14c7ca614ac027d0b3.ctex"]
+source_file="res://assets/pc_sprites/SANDSHREW.png"
+dest_files=["res://.godot/imported/SANDSHREW.png-c9a5c32cb4b5c56dd1319e0fbc01ae2e.ctex"]
 
 [params]
 

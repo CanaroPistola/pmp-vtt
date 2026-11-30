@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bf2euufoilsod"
-path="res://.godot/imported/tornadus.png-bf87db0f9ab73496811fb31a44d58f93.ctex"
+uid="uid://dx3qqi3djhy41"
+path="res://.godot/imported/TORNADUS.png-0636a62937153eb8da78d841b2d74767.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/tornadus.png"
-dest_files=["res://.godot/imported/tornadus.png-bf87db0f9ab73496811fb31a44d58f93.ctex"]
+source_file="res://assets/pc_sprites/shiny/TORNADUS.png"
+dest_files=["res://.godot/imported/TORNADUS.png-0636a62937153eb8da78d841b2d74767.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfiu4hhkws2l5"
-path="res://.godot/imported/nuzleaf.png-ace7719d2a1c75b37f0f6429bc8d8ade.ctex"
+uid="uid://blm6mnpq7el3v"
+path="res://.godot/imported/NUZLEAF.png-92d7d3769e6e0d1bb548f9a2d63945f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/nuzleaf.png"
-dest_files=["res://.godot/imported/nuzleaf.png-ace7719d2a1c75b37f0f6429bc8d8ade.ctex"]
+source_file="res://assets/pc_sprites/NUZLEAF.png"
+dest_files=["res://.godot/imported/NUZLEAF.png-92d7d3769e6e0d1bb548f9a2d63945f1.ctex"]
 
 [params]
 

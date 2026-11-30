@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bp2iljh644agr"
-path="res://.godot/imported/weezing.png-d4970f751c94016f677a589036694551.ctex"
+uid="uid://dwsqm0w505bth"
+path="res://.godot/imported/WEEZING.png-e5b548573810ab7b2a327994b7fbb3c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/weezing.png"
-dest_files=["res://.godot/imported/weezing.png-d4970f751c94016f677a589036694551.ctex"]
+source_file="res://assets/pc_sprites/shiny/WEEZING.png"
+dest_files=["res://.godot/imported/WEEZING.png-e5b548573810ab7b2a327994b7fbb3c1.ctex"]
 
 [params]
 

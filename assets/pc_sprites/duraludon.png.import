@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ooh38w8eks33"
-path="res://.godot/imported/duraludon.png-62192a4e09ac61ea22fa0fda5f47789a.ctex"
+uid="uid://3ieihrledojx"
+path="res://.godot/imported/DURALUDON.png-c3a137311c9b2e740c349ffe362d8841.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/duraludon.png"
-dest_files=["res://.godot/imported/duraludon.png-62192a4e09ac61ea22fa0fda5f47789a.ctex"]
+source_file="res://assets/pc_sprites/DURALUDON.png"
+dest_files=["res://.godot/imported/DURALUDON.png-c3a137311c9b2e740c349ffe362d8841.ctex"]
 
 [params]
 

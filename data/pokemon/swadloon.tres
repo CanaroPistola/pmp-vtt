@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bn0hj32uf2vte"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dwg0nrlrfk12r"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_wvm2d"]
 
@@ -9,6 +9,8 @@ display_name = "Swadloon"
 id = "swadloon"
 types = Array[int]([11, 4])
 sr = "5"
+size_category = "miúdo"
+size_meters = 0.5
 min_level = 5
 evolution_stage = 2
 armor_class = 16

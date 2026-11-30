@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c77cf4fywyit2"
-path="res://.godot/imported/marshadow.png-b8df350393647d3afcb3fa0073fc4c16.ctex"
+uid="uid://bgircmccuwut3"
+path="res://.godot/imported/MARSHADOW.png-122ef5bcbc47c210f5b438806e297a0b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/marshadow.png"
-dest_files=["res://.godot/imported/marshadow.png-b8df350393647d3afcb3fa0073fc4c16.ctex"]
+source_file="res://assets/pc_sprites/MARSHADOW.png"
+dest_files=["res://.godot/imported/MARSHADOW.png-122ef5bcbc47c210f5b438806e297a0b.ctex"]
 
 [params]
 

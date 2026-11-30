@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuu7fd7136g5x"
-path="res://.godot/imported/gurdurr.png-0007c11349651934b1d76f7c9695c873.ctex"
+uid="uid://dgtp1kkwymh28"
+path="res://.godot/imported/GURDURR.png-7116dadf47dac6368923ca8784c673f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/gurdurr.png"
-dest_files=["res://.godot/imported/gurdurr.png-0007c11349651934b1d76f7c9695c873.ctex"]
+source_file="res://assets/pc_sprites/shiny/GURDURR.png"
+dest_files=["res://.godot/imported/GURDURR.png-7116dadf47dac6368923ca8784c673f8.ctex"]
 
 [params]
 

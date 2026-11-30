@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d1ylwbjrh80xd"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://gylinfalxc2c"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_onu0r"]
 
@@ -9,13 +9,16 @@ display_name = "Swellow"
 id = "swellow"
 types = Array[int]([0, 9])
 sr = "6"
+size_category = "pequeno"
+size_meters = 0.7
 min_level = 5
 evolution_stage = 2
 armor_class = 15
 hit_points = 40
 hit_dice = "d8"
 movement = {
-0: 7.5
+0: 7.5,
+3: 12.0
 }
 attributes = {
 0: 13,

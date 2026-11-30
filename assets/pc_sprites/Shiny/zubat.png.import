@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmhaqr7kxu4cw"
-path="res://.godot/imported/zubat.png-24ec225471ec6b00d4135d85b7b3ea58.ctex"
+uid="uid://1uwyrt63qb3d"
+path="res://.godot/imported/ZUBAT.png-b0fceb1bc70073f8cd4cfd821b34d71b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/zubat.png"
-dest_files=["res://.godot/imported/zubat.png-24ec225471ec6b00d4135d85b7b3ea58.ctex"]
+source_file="res://assets/pc_sprites/shiny/ZUBAT.png"
+dest_files=["res://.godot/imported/ZUBAT.png-b0fceb1bc70073f8cd4cfd821b34d71b.ctex"]
 
 [params]
 

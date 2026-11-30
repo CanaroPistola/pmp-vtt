@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ruflq0m17n8i"
-path="res://.godot/imported/ditto.png-c43fca076325f31a0b54de2998f62d3c.ctex"
+uid="uid://duhk0jwwo30v6"
+path="res://.godot/imported/DITTO.png-8c2243f63edb8d49f4fafe3bda11df3c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ditto.png"
-dest_files=["res://.godot/imported/ditto.png-c43fca076325f31a0b54de2998f62d3c.ctex"]
+source_file="res://assets/pc_sprites/shiny/DITTO.png"
+dest_files=["res://.godot/imported/DITTO.png-8c2243f63edb8d49f4fafe3bda11df3c.ctex"]
 
 [params]
 

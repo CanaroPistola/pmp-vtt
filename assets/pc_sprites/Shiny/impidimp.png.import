@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ba3lyv2283xpk"
-path="res://.godot/imported/impidimp.png-f72a4a66948b240603f3bee70725302b.ctex"
+uid="uid://f1pcowr3bt06"
+path="res://.godot/imported/IMPIDIMP.png-8db261b5a241de7187125789f4263119.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/impidimp.png"
-dest_files=["res://.godot/imported/impidimp.png-f72a4a66948b240603f3bee70725302b.ctex"]
+source_file="res://assets/pc_sprites/shiny/IMPIDIMP.png"
+dest_files=["res://.godot/imported/IMPIDIMP.png-8db261b5a241de7187125789f4263119.ctex"]
 
 [params]
 

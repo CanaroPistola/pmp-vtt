@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c802p4k4tlivc"
-path="res://.godot/imported/clefable.png-4ff1fb7012833a77b1ba330f59650c76.ctex"
+uid="uid://6pps58xdqrvs"
+path="res://.godot/imported/CLEFABLE.png-59b9607b37779229787010a1285f3aa2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/clefable.png"
-dest_files=["res://.godot/imported/clefable.png-4ff1fb7012833a77b1ba330f59650c76.ctex"]
+source_file="res://assets/pc_sprites/shiny/CLEFABLE.png"
+dest_files=["res://.godot/imported/CLEFABLE.png-59b9607b37779229787010a1285f3aa2.ctex"]
 
 [params]
 

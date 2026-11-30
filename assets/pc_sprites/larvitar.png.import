@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://eupmm1xiq5gt"
-path="res://.godot/imported/larvitar.png-118c2a3826ecd3da298b2eef7343a842.ctex"
+uid="uid://cik4qvnykehu4"
+path="res://.godot/imported/LARVITAR.png-a74ed263f835b8c9d326915e7dba3052.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/larvitar.png"
-dest_files=["res://.godot/imported/larvitar.png-118c2a3826ecd3da298b2eef7343a842.ctex"]
+source_file="res://assets/pc_sprites/LARVITAR.png"
+dest_files=["res://.godot/imported/LARVITAR.png-a74ed263f835b8c9d326915e7dba3052.ctex"]
 
 [params]
 

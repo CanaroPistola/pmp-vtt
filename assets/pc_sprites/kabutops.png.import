@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4svasj3npj7"
-path="res://.godot/imported/kabutops.png-972d9190cf80a217f5f1fbdb6decfd22.ctex"
+uid="uid://fnmgs2x6xvhh"
+path="res://.godot/imported/KABUTOPS.png-cf8c07363f155de4e39d74fa1423fe78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/kabutops.png"
-dest_files=["res://.godot/imported/kabutops.png-972d9190cf80a217f5f1fbdb6decfd22.ctex"]
+source_file="res://assets/pc_sprites/KABUTOPS.png"
+dest_files=["res://.godot/imported/KABUTOPS.png-cf8c07363f155de4e39d74fa1423fe78.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b244ih0o8louw"
-path="res://.godot/imported/girafarig.png-92c03583db77699111be1e7c947388a8.ctex"
+uid="uid://c0qcjqv8hhn1o"
+path="res://.godot/imported/GIRAFARIG.png-a89a9ecb190e012593c1f308d837ba82.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/girafarig.png"
-dest_files=["res://.godot/imported/girafarig.png-92c03583db77699111be1e7c947388a8.ctex"]
+source_file="res://assets/pc_sprites/GIRAFARIG.png"
+dest_files=["res://.godot/imported/GIRAFARIG.png-a89a9ecb190e012593c1f308d837ba82.ctex"]
 
 [params]
 

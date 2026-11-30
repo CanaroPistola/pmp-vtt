@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dm85orj6dnr7d"
-path="res://.godot/imported/cetitan.png-dd3d302bfcdc6bd48d795b25f6188572.ctex"
+uid="uid://bnuhiunq4rsos"
+path="res://.godot/imported/CETITAN.png-787fc570ab5d9b43aa5cf24bb524aa78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cetitan.png"
-dest_files=["res://.godot/imported/cetitan.png-dd3d302bfcdc6bd48d795b25f6188572.ctex"]
+source_file="res://assets/pc_sprites/CETITAN.png"
+dest_files=["res://.godot/imported/CETITAN.png-787fc570ab5d9b43aa5cf24bb524aa78.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cm5dsqe3jx617"
-path="res://.godot/imported/spinda.png-b66f8ae2b0827ec98d7ed124b0354284.ctex"
+uid="uid://b2dpgdhedkv4w"
+path="res://.godot/imported/SPINDA.png-86980e2ee68db898f66a1729114a4d82.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/spinda.png"
-dest_files=["res://.godot/imported/spinda.png-b66f8ae2b0827ec98d7ed124b0354284.ctex"]
+source_file="res://assets/pc_sprites/shiny/SPINDA.png"
+dest_files=["res://.godot/imported/SPINDA.png-86980e2ee68db898f66a1729114a4d82.ctex"]
 
 [params]
 

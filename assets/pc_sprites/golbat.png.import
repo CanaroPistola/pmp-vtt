@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brwiv02xqgiyh"
-path="res://.godot/imported/golbat.png-3d2bcd38e3b859e67bf9f07d81f5178c.ctex"
+uid="uid://bwg70m85p1pb3"
+path="res://.godot/imported/GOLBAT.png-ebc8696f4c472386f982a6b2ad05aafe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golbat.png"
-dest_files=["res://.godot/imported/golbat.png-3d2bcd38e3b859e67bf9f07d81f5178c.ctex"]
+source_file="res://assets/pc_sprites/GOLBAT.png"
+dest_files=["res://.godot/imported/GOLBAT.png-ebc8696f4c472386f982a6b2ad05aafe.ctex"]
 
 [params]
 

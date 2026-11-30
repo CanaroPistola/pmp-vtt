@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b61r85mpvw41o"
-path="res://.godot/imported/moltres.png-0c06185ce6c9c67d0c40f0ecf946b27f.ctex"
+uid="uid://duh67iw02naaq"
+path="res://.godot/imported/MOLTRES.png-eef2f5bde99d737d36a10fc65c877e83.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/moltres.png"
-dest_files=["res://.godot/imported/moltres.png-0c06185ce6c9c67d0c40f0ecf946b27f.ctex"]
+source_file="res://assets/pc_sprites/shiny/MOLTRES.png"
+dest_files=["res://.godot/imported/MOLTRES.png-eef2f5bde99d737d36a10fc65c877e83.ctex"]
 
 [params]
 

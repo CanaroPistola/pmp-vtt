@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcviq1mgj8lvu"
-path="res://.godot/imported/pansage.png-2eaff79e5036a0a5ddfab0b57fc34d34.ctex"
+uid="uid://b305pt6fmqi3b"
+path="res://.godot/imported/PANSAGE.png-26d6407b8f3eb1851e139682deea6ea1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/pansage.png"
-dest_files=["res://.godot/imported/pansage.png-2eaff79e5036a0a5ddfab0b57fc34d34.ctex"]
+source_file="res://assets/pc_sprites/shiny/PANSAGE.png"
+dest_files=["res://.godot/imported/PANSAGE.png-26d6407b8f3eb1851e139682deea6ea1.ctex"]
 
 [params]
 

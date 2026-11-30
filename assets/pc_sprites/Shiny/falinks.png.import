@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://clfyqwyc8e7bm"
-path="res://.godot/imported/falinks.png-34cd151b6ba2dc575c428d9a6a9f8906.ctex"
+uid="uid://c33jedndd3aj"
+path="res://.godot/imported/FALINKS.png-078e3ae020843eda1e51738f64d33b49.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/falinks.png"
-dest_files=["res://.godot/imported/falinks.png-34cd151b6ba2dc575c428d9a6a9f8906.ctex"]
+source_file="res://assets/pc_sprites/shiny/FALINKS.png"
+dest_files=["res://.godot/imported/FALINKS.png-078e3ae020843eda1e51738f64d33b49.ctex"]
 
 [params]
 

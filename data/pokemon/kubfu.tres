@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bquah0fe8kjhj"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bf5ox7dowgkg7"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_k0i6l"]
 
@@ -9,6 +9,8 @@ display_name = "Kubfu"
 id = "kubfu"
 types = Array[int]([6])
 sr = "6"
+size_category = "miúdo"
+size_meters = 0.6
 min_level = 5
 evolution_stage = 1
 armor_class = 14

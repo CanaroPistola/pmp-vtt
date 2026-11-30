@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cl14ohj0txxpp"
-path="res://.godot/imported/walrein.png-c63c2649064584a5c965ca95e7bd59ae.ctex"
+uid="uid://dvbhti0xryydb"
+path="res://.godot/imported/WALREIN.png-a1b3af51831dc8391f375b8ad89d0834.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/walrein.png"
-dest_files=["res://.godot/imported/walrein.png-c63c2649064584a5c965ca95e7bd59ae.ctex"]
+source_file="res://assets/pc_sprites/WALREIN.png"
+dest_files=["res://.godot/imported/WALREIN.png-a1b3af51831dc8391f375b8ad89d0834.ctex"]
 
 [params]
 

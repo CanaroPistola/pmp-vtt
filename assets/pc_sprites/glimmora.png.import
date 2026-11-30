@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b67m53yrw6bmy"
-path="res://.godot/imported/glimmora.png-6e607a82407fc0da67856ad0742e317c.ctex"
+uid="uid://cla6yshd81e03"
+path="res://.godot/imported/GLIMMORA.png-670b85eb43711a10e2faed53f70503d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/glimmora.png"
-dest_files=["res://.godot/imported/glimmora.png-6e607a82407fc0da67856ad0742e317c.ctex"]
+source_file="res://assets/pc_sprites/GLIMMORA.png"
+dest_files=["res://.godot/imported/GLIMMORA.png-670b85eb43711a10e2faed53f70503d3.ctex"]
 
 [params]
 

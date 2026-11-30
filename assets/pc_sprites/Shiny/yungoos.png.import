@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c33ell7gdgkg5"
-path="res://.godot/imported/yungoos.png-c17d01920a8c0564886fc00942478e20.ctex"
+uid="uid://bx8jtl8leoh7r"
+path="res://.godot/imported/YUNGOOS.png-410f4f8d6b23a07544b2f69cf6e4230c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/yungoos.png"
-dest_files=["res://.godot/imported/yungoos.png-c17d01920a8c0564886fc00942478e20.ctex"]
+source_file="res://assets/pc_sprites/shiny/YUNGOOS.png"
+dest_files=["res://.godot/imported/YUNGOOS.png-410f4f8d6b23a07544b2f69cf6e4230c.ctex"]
 
 [params]
 

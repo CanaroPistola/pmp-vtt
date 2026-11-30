@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkqv1bp35tsoa"
-path="res://.godot/imported/golem.png-ee86fd5d1c38d85cd1461bc61bd37f01.ctex"
+uid="uid://b8xbcwu5rkk5k"
+path="res://.godot/imported/GOLEM.png-395af2295c7707aa30a32f07d6ee41ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golem.png"
-dest_files=["res://.godot/imported/golem.png-ee86fd5d1c38d85cd1461bc61bd37f01.ctex"]
+source_file="res://assets/pc_sprites/GOLEM.png"
+dest_files=["res://.godot/imported/GOLEM.png-395af2295c7707aa30a32f07d6ee41ff.ctex"]
 
 [params]
 

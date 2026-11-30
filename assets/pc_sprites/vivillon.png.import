@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ygg2s87wife7"
-path="res://.godot/imported/vivillon.png-1e4adb185a64a37d5eff019014c4d8b6.ctex"
+uid="uid://cxpqsr8qjyvpd"
+path="res://.godot/imported/VIVILLON.png-bee1ecdd914020c2a48e7f0628897c24.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/vivillon.png"
-dest_files=["res://.godot/imported/vivillon.png-1e4adb185a64a37d5eff019014c4d8b6.ctex"]
+source_file="res://assets/pc_sprites/VIVILLON.png"
+dest_files=["res://.godot/imported/VIVILLON.png-bee1ecdd914020c2a48e7f0628897c24.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cenijwaohswh6"
-path="res://.godot/imported/magnezone.png-781d794cf4004c80b8c8746b03506355.ctex"
+uid="uid://od6ytt3vekij"
+path="res://.godot/imported/MAGNEZONE.png-dbd51469ed2d6e4ea324e7a58d4a47bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/magnezone.png"
-dest_files=["res://.godot/imported/magnezone.png-781d794cf4004c80b8c8746b03506355.ctex"]
+source_file="res://assets/pc_sprites/MAGNEZONE.png"
+dest_files=["res://.godot/imported/MAGNEZONE.png-dbd51469ed2d6e4ea324e7a58d4a47bb.ctex"]
 
 [params]
 

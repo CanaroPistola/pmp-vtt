@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjyjdwyn1ct15"
-path="res://.godot/imported/brionne.png-81690191a04fcba8007ee5b3b9110e86.ctex"
+uid="uid://dldhpd6jpc8a4"
+path="res://.godot/imported/BRIONNE.png-c033b76d0a54d4d71785de871fb03ded.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/brionne.png"
-dest_files=["res://.godot/imported/brionne.png-81690191a04fcba8007ee5b3b9110e86.ctex"]
+source_file="res://assets/pc_sprites/BRIONNE.png"
+dest_files=["res://.godot/imported/BRIONNE.png-c033b76d0a54d4d71785de871fb03ded.ctex"]
 
 [params]
 

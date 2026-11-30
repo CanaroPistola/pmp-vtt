@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgq1f41rggt47"
-path="res://.godot/imported/barboach.png-a9ccf8c3db32ce756df6843c11aed8ca.ctex"
+uid="uid://bfdxpmgey7o6i"
+path="res://.godot/imported/BARBOACH.png-6a5953db20eb30edc4cd81be02f2229a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/barboach.png"
-dest_files=["res://.godot/imported/barboach.png-a9ccf8c3db32ce756df6843c11aed8ca.ctex"]
+source_file="res://assets/pc_sprites/shiny/BARBOACH.png"
+dest_files=["res://.godot/imported/BARBOACH.png-6a5953db20eb30edc4cd81be02f2229a.ctex"]
 
 [params]
 

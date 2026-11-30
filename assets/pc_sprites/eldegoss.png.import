@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw06v87rjed8t"
-path="res://.godot/imported/eldegoss.png-a820e1037bda50b1eb29b203e097e859.ctex"
+uid="uid://dmigo1anxb67w"
+path="res://.godot/imported/ELDEGOSS.png-36b9add12943058bced364dbbe1d8239.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/eldegoss.png"
-dest_files=["res://.godot/imported/eldegoss.png-a820e1037bda50b1eb29b203e097e859.ctex"]
+source_file="res://assets/pc_sprites/ELDEGOSS.png"
+dest_files=["res://.godot/imported/ELDEGOSS.png-36b9add12943058bced364dbbe1d8239.ctex"]
 
 [params]
 

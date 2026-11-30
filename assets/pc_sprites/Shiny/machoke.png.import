@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dt4yxf2d4t8eu"
-path="res://.godot/imported/machoke.png-d3bb655cd92eb0581909aaa015a119bd.ctex"
+uid="uid://dmeq0ox8qd66v"
+path="res://.godot/imported/MACHOKE.png-dcd599c7f187f28f69d088f697671f03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/machoke.png"
-dest_files=["res://.godot/imported/machoke.png-d3bb655cd92eb0581909aaa015a119bd.ctex"]
+source_file="res://assets/pc_sprites/shiny/MACHOKE.png"
+dest_files=["res://.godot/imported/MACHOKE.png-dcd599c7f187f28f69d088f697671f03.ctex"]
 
 [params]
 

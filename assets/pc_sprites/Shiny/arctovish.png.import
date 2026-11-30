@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://00jtdtcqn7b8"
-path="res://.godot/imported/arctovish.png-af15aea32ddaced1bc0f53d0a77b83ab.ctex"
+uid="uid://dfgpd5tiooj4x"
+path="res://.godot/imported/ARCTOVISH.png-86f56cf3f6b1b67b2b0f6e65109df0b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/arctovish.png"
-dest_files=["res://.godot/imported/arctovish.png-af15aea32ddaced1bc0f53d0a77b83ab.ctex"]
+source_file="res://assets/pc_sprites/shiny/ARCTOVISH.png"
+dest_files=["res://.godot/imported/ARCTOVISH.png-86f56cf3f6b1b67b2b0f6e65109df0b3.ctex"]
 
 [params]
 

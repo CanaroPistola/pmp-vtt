@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dot277v08y38v"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dcnpo4fw1h60p"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_qnmja"]
 
@@ -9,6 +9,8 @@ display_name = "Rapidash"
 id = "rapidash"
 types = Array[int]([1])
 sr = "11"
+size_category = "médio"
+size_meters = 1.7
 min_level = 10
 evolution_stage = 2
 armor_class = 16
@@ -49,7 +51,8 @@ variant_data = {
 "Rapidash": {
 "diff": {},
 "display_name": "Rapidash",
-"is_default": true
+"is_default": true,
+"original_species": "Rapidash"
 },
 "Rapidash de Galar": {
 "diff": {
@@ -73,6 +76,7 @@ variant_data = {
 "types": [10, 17]
 },
 "display_name": "Rapidash de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Rapidash de Galar"
 }
 }

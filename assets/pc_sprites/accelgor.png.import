@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fdpb4y5bqb6l"
-path="res://.godot/imported/accelgor.png-b925cf643a49c0a9ddc156501ba32c72.ctex"
+uid="uid://bx75qyjc6xwxx"
+path="res://.godot/imported/ACCELGOR.png-10250ebb2fb10cb3810173aae99cfeb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/accelgor.png"
-dest_files=["res://.godot/imported/accelgor.png-b925cf643a49c0a9ddc156501ba32c72.ctex"]
+source_file="res://assets/pc_sprites/ACCELGOR.png"
+dest_files=["res://.godot/imported/ACCELGOR.png-10250ebb2fb10cb3810173aae99cfeb6.ctex"]
 
 [params]
 

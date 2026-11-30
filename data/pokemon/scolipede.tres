@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://7664fcnakjl7"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://jasqutyag5ak"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_q3ve6"]
 
@@ -9,6 +9,8 @@ display_name = "Scolipede"
 id = "scolipede"
 types = Array[int]([11, 7])
 sr = "11"
+size_category = "grande"
+size_meters = 2.5
 min_level = 8
 evolution_stage = 3
 armor_class = 16

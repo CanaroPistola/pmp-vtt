@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cm06d7g7dhefg"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cjp48us3rd46w"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_4hav3"]
 
@@ -9,13 +9,16 @@ display_name = "Hydreigon"
 id = "hydreigon"
 types = Array[int]([15, 14])
 sr = "14"
+size_category = "médio"
+size_meters = 1.8
 min_level = 10
 evolution_stage = 3
 armor_class = 17
 hit_points = 117
 hit_dice = "d12"
 movement = {
-0: 7.5
+0: 7.5,
+3: 10.5
 }
 attributes = {
 0: 18,

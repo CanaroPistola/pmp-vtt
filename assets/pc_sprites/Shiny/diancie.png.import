@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjc1la16w3lem"
-path="res://.godot/imported/diancie.png-83d82ebccea7d8a9062b0bfe90a4225a.ctex"
+uid="uid://cutlqurc5nhd0"
+path="res://.godot/imported/DIANCIE.png-3da50a894f8ace495ab7a766e458831a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/diancie.png"
-dest_files=["res://.godot/imported/diancie.png-83d82ebccea7d8a9062b0bfe90a4225a.ctex"]
+source_file="res://assets/pc_sprites/shiny/DIANCIE.png"
+dest_files=["res://.godot/imported/DIANCIE.png-3da50a894f8ace495ab7a766e458831a.ctex"]
 
 [params]
 

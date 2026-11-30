@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5ac8xl0r3owf"
-path="res://.godot/imported/sandaconda.png-d1599b5d1ae9dd1d5ad65aa3190300aa.ctex"
+uid="uid://bg7518wxwpla3"
+path="res://.godot/imported/SANDACONDA.png-01b7d45c67a153151c00f39ffc94bcff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sandaconda.png"
-dest_files=["res://.godot/imported/sandaconda.png-d1599b5d1ae9dd1d5ad65aa3190300aa.ctex"]
+source_file="res://assets/pc_sprites/shiny/SANDACONDA.png"
+dest_files=["res://.godot/imported/SANDACONDA.png-01b7d45c67a153151c00f39ffc94bcff.ctex"]
 
 [params]
 

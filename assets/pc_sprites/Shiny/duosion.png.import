@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuktvwa4kggek"
-path="res://.godot/imported/duosion.png-a3900f6b416f5c8b7b6cfcaf2236cec3.ctex"
+uid="uid://dgthxbt1eew8w"
+path="res://.godot/imported/DUOSION.png-c4b004152bad38dd3b594abc8562a651.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/duosion.png"
-dest_files=["res://.godot/imported/duosion.png-a3900f6b416f5c8b7b6cfcaf2236cec3.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUOSION.png"
+dest_files=["res://.godot/imported/DUOSION.png-c4b004152bad38dd3b594abc8562a651.ctex"]
 
 [params]
 

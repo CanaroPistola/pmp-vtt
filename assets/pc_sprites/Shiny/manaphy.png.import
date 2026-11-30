@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c60mug784rgt7"
-path="res://.godot/imported/manaphy.png-b6ea144c30249cb909ba095bbaf1b50d.ctex"
+uid="uid://bv57rlutk4phq"
+path="res://.godot/imported/MANAPHY.png-618dcc790a83bef231800505d42ae5c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/manaphy.png"
-dest_files=["res://.godot/imported/manaphy.png-b6ea144c30249cb909ba095bbaf1b50d.ctex"]
+source_file="res://assets/pc_sprites/shiny/MANAPHY.png"
+dest_files=["res://.godot/imported/MANAPHY.png-618dcc790a83bef231800505d42ae5c2.ctex"]
 
 [params]
 

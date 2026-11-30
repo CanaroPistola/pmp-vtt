@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2avy3wwqmsyy"
-path="res://.godot/imported/snom.png-497e9b964e1781b3c1d63bf84453e0ea.ctex"
+uid="uid://b8ko0xr1842mj"
+path="res://.godot/imported/SNOM.png-56c8709b485c2378ca66e44698ed8e25.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/snom.png"
-dest_files=["res://.godot/imported/snom.png-497e9b964e1781b3c1d63bf84453e0ea.ctex"]
+source_file="res://assets/pc_sprites/shiny/SNOM.png"
+dest_files=["res://.godot/imported/SNOM.png-56c8709b485c2378ca66e44698ed8e25.ctex"]
 
 [params]
 

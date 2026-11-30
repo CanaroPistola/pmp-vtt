@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://c0jkpvamivsxt"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ccrkpnvmadql4"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_47hrw"]
 
@@ -9,6 +9,8 @@ display_name = "Zacian"
 id = "zacian"
 types = Array[int]([17])
 sr = "15"
+size_category = "grande"
+size_meters = 2.8
 min_level = 15
 evolution_stage = 1
 armor_class = 19
@@ -58,11 +60,13 @@ variant_data = {
 "types": [17, 16]
 },
 "display_name": "Zacian Espada Coroada",
-"is_default": false
+"is_default": false,
+"original_species": "Zacian Espada Coroada"
 },
 "Zacian Herói de Muitas Batalhas": {
 "diff": {},
 "display_name": "Zacian Herói de Muitas Batalhas",
-"is_default": true
+"is_default": true,
+"original_species": "Zacian Herói de Muitas Batalhas"
 }
 }

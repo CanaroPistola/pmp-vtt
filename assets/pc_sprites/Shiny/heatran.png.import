@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://r2627764301h"
-path="res://.godot/imported/heatran.png-3eec7792ee37aa7ca16a9838aab78bbd.ctex"
+uid="uid://dmgdjn3u7i1uu"
+path="res://.godot/imported/HEATRAN.png-0a612fc4c2549dff990debf51db78e80.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/heatran.png"
-dest_files=["res://.godot/imported/heatran.png-3eec7792ee37aa7ca16a9838aab78bbd.ctex"]
+source_file="res://assets/pc_sprites/shiny/HEATRAN.png"
+dest_files=["res://.godot/imported/HEATRAN.png-0a612fc4c2549dff990debf51db78e80.ctex"]
 
 [params]
 

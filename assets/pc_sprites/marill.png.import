@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bg3k2oa85f57h"
-path="res://.godot/imported/marill.png-8ad0bdf336f8d88840548d41807d8fa1.ctex"
+uid="uid://c5xlkhgoge0he"
+path="res://.godot/imported/MARILL.png-a495e4932d6ab8b41beeee6f2aee3f5d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/marill.png"
-dest_files=["res://.godot/imported/marill.png-8ad0bdf336f8d88840548d41807d8fa1.ctex"]
+source_file="res://assets/pc_sprites/MARILL.png"
+dest_files=["res://.godot/imported/MARILL.png-a495e4932d6ab8b41beeee6f2aee3f5d.ctex"]
 
 [params]
 

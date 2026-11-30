@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d20nilp8erfgw"
-path="res://.godot/imported/venomoth.png-61d6fce948b1b742712a155e6d0baae0.ctex"
+uid="uid://c4croc1s2ok2t"
+path="res://.godot/imported/VENOMOTH.png-c975420aa94126283d9ea259c9aa2727.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/venomoth.png"
-dest_files=["res://.godot/imported/venomoth.png-61d6fce948b1b742712a155e6d0baae0.ctex"]
+source_file="res://assets/pc_sprites/shiny/VENOMOTH.png"
+dest_files=["res://.godot/imported/VENOMOTH.png-c975420aa94126283d9ea259c9aa2727.ctex"]
 
 [params]
 

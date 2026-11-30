@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c56dpixiuvple"
-path="res://.godot/imported/audino.png-784af088ee2ab5eec27912e63f0cad90.ctex"
+uid="uid://bw5y3mrj6v2ge"
+path="res://.godot/imported/AUDINO.png-a98583a996534d2cc49f3adabdbee1b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/audino.png"
-dest_files=["res://.godot/imported/audino.png-784af088ee2ab5eec27912e63f0cad90.ctex"]
+source_file="res://assets/pc_sprites/AUDINO.png"
+dest_files=["res://.godot/imported/AUDINO.png-a98583a996534d2cc49f3adabdbee1b9.ctex"]
 
 [params]
 

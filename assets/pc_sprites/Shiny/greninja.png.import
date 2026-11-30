@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yp6f3k3frvgi"
-path="res://.godot/imported/greninja.png-b0dccbbe724d0e1aef9b9c92ff25c051.ctex"
+uid="uid://bb7xpbj5vqx6a"
+path="res://.godot/imported/GRENINJA.png-e66ab6a9d708122e2aef84f513a70127.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/greninja.png"
-dest_files=["res://.godot/imported/greninja.png-b0dccbbe724d0e1aef9b9c92ff25c051.ctex"]
+source_file="res://assets/pc_sprites/shiny/GRENINJA.png"
+dest_files=["res://.godot/imported/GRENINJA.png-e66ab6a9d708122e2aef84f513a70127.ctex"]
 
 [params]
 

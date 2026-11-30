@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5736vrcevui8"
-path="res://.godot/imported/tyrogue.png-f87d1d921626dba5442284a3312c0e13.ctex"
+uid="uid://dmlyhbjs68adv"
+path="res://.godot/imported/TYROGUE.png-a9041d37979e3b16973956f92eec30c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/tyrogue.png"
-dest_files=["res://.godot/imported/tyrogue.png-f87d1d921626dba5442284a3312c0e13.ctex"]
+source_file="res://assets/pc_sprites/TYROGUE.png"
+dest_files=["res://.godot/imported/TYROGUE.png-a9041d37979e3b16973956f92eec30c3.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dyk7jnfbhd7br"
-path="res://.godot/imported/magmar.png-f6d3b8cebdec2215ecf52457c89864f3.ctex"
+uid="uid://dou45npxx3oqa"
+path="res://.godot/imported/MAGMAR.png-13f5cb6f5345570976c84d7045f8f9c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/magmar.png"
-dest_files=["res://.godot/imported/magmar.png-f6d3b8cebdec2215ecf52457c89864f3.ctex"]
+source_file="res://assets/pc_sprites/shiny/MAGMAR.png"
+dest_files=["res://.godot/imported/MAGMAR.png-13f5cb6f5345570976c84d7045f8f9c3.ctex"]
 
 [params]
 

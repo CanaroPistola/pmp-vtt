@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://by0fmi0ei7wqt"
-path="res://.godot/imported/sunflora.png-785acfc73b15f4401ca26d85e5277c0d.ctex"
+uid="uid://cxc4f878shwv"
+path="res://.godot/imported/SUNFLORA.png-eff12f151b3097a66371c1fa921e0963.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sunflora.png"
-dest_files=["res://.godot/imported/sunflora.png-785acfc73b15f4401ca26d85e5277c0d.ctex"]
+source_file="res://assets/pc_sprites/SUNFLORA.png"
+dest_files=["res://.godot/imported/SUNFLORA.png-eff12f151b3097a66371c1fa921e0963.ctex"]
 
 [params]
 

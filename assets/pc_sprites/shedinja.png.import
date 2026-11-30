@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuutkv6koygcn"
-path="res://.godot/imported/shedinja.png-de7d7d0f8d859eede7189ad1b0164fe4.ctex"
+uid="uid://dtdkqo26tf8c6"
+path="res://.godot/imported/SHEDINJA.png-1214bc3564c4a80bdd49497d77f9dc29.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shedinja.png"
-dest_files=["res://.godot/imported/shedinja.png-de7d7d0f8d859eede7189ad1b0164fe4.ctex"]
+source_file="res://assets/pc_sprites/SHEDINJA.png"
+dest_files=["res://.godot/imported/SHEDINJA.png-1214bc3564c4a80bdd49497d77f9dc29.ctex"]
 
 [params]
 

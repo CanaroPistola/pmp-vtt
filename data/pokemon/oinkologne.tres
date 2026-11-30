@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cyrr4ppmuopdw"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://d1ljsigivdmgl"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_7fcok"]
 
@@ -9,6 +9,8 @@ display_name = "Oinkologne"
 id = "oinkologne"
 types = Array[int]([0])
 sr = "7"
+size_category = "pequeno"
+size_meters = 1.0
 min_level = 5
 evolution_stage = 2
 armor_class = 15
@@ -68,11 +70,13 @@ variant_data = {
 }
 },
 "display_name": "Oinkologne Fêmea",
-"is_default": false
+"is_default": false,
+"original_species": "Oinkologne Fêmea"
 },
 "Oinkologne Macho": {
 "diff": {},
 "display_name": "Oinkologne Macho",
-"is_default": true
+"is_default": true,
+"original_species": "Oinkologne Macho"
 }
 }

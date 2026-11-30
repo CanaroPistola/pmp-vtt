@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crtyncwbn7qu2"
-path="res://.godot/imported/lampent.png-493c665a7b8266ea9b4acf1d796455ef.ctex"
+uid="uid://dwwsdnhfns41n"
+path="res://.godot/imported/LAMPENT.png-7b5ddf9522747d6ee885e2f18005a859.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/lampent.png"
-dest_files=["res://.godot/imported/lampent.png-493c665a7b8266ea9b4acf1d796455ef.ctex"]
+source_file="res://assets/pc_sprites/LAMPENT.png"
+dest_files=["res://.godot/imported/LAMPENT.png-7b5ddf9522747d6ee885e2f18005a859.ctex"]
 
 [params]
 

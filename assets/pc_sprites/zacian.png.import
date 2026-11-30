@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6v6ig7pwe33k"
-path="res://.godot/imported/zacian.png-e9d6471f03aaaad3e9729e067d2b1454.ctex"
+uid="uid://dg6i8htkyr27t"
+path="res://.godot/imported/ZACIAN.png-745b37869945d21efea308e224ef49c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/zacian.png"
-dest_files=["res://.godot/imported/zacian.png-e9d6471f03aaaad3e9729e067d2b1454.ctex"]
+source_file="res://assets/pc_sprites/ZACIAN.png"
+dest_files=["res://.godot/imported/ZACIAN.png-745b37869945d21efea308e224ef49c6.ctex"]
 
 [params]
 

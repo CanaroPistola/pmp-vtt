@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hcoe1xfirbrn"
-path="res://.godot/imported/watchog.png-42c3ce19376f250c6882e9f49e0d2407.ctex"
+uid="uid://b6wk0k1c6ywrb"
+path="res://.godot/imported/WATCHOG.png-22a6fcf76f60f5cc39d9a85d8198ebb8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/watchog.png"
-dest_files=["res://.godot/imported/watchog.png-42c3ce19376f250c6882e9f49e0d2407.ctex"]
+source_file="res://assets/pc_sprites/WATCHOG.png"
+dest_files=["res://.godot/imported/WATCHOG.png-22a6fcf76f60f5cc39d9a85d8198ebb8.ctex"]
 
 [params]
 

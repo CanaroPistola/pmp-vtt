@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckogc3ua53e1e"
-path="res://.godot/imported/pinsir.png-a124c426b6ed2ca67af5c62038afc7a2.ctex"
+uid="uid://bgiudskoi6u6y"
+path="res://.godot/imported/PINSIR.png-4c86637a04716dc787fc4154f196e914.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/pinsir.png"
-dest_files=["res://.godot/imported/pinsir.png-a124c426b6ed2ca67af5c62038afc7a2.ctex"]
+source_file="res://assets/pc_sprites/PINSIR.png"
+dest_files=["res://.godot/imported/PINSIR.png-4c86637a04716dc787fc4154f196e914.ctex"]
 
 [params]
 

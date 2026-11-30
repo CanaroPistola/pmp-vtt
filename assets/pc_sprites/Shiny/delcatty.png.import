@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci83v4g4asvoe"
-path="res://.godot/imported/delcatty.png-bf27fb33447114e43a04a8c6e31359f9.ctex"
+uid="uid://i4rqu5dd08ig"
+path="res://.godot/imported/DELCATTY.png-26399aa7fa36eb4360f8226a0eefa30f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/delcatty.png"
-dest_files=["res://.godot/imported/delcatty.png-bf27fb33447114e43a04a8c6e31359f9.ctex"]
+source_file="res://assets/pc_sprites/shiny/DELCATTY.png"
+dest_files=["res://.godot/imported/DELCATTY.png-26399aa7fa36eb4360f8226a0eefa30f.ctex"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dvuyoxl5ujfj4"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dr66xck2xc6rc"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_5okjg"]
 
@@ -9,6 +9,8 @@ display_name = "Wooper"
 id = "wooper"
 types = Array[int]([2, 8])
 sr = "1/4"
+size_category = "miúdo"
+size_meters = 0.4
 evolution_stage = 1
 armor_class = 11
 hit_points = 17
@@ -50,7 +52,8 @@ variant_data = {
 "Wooper": {
 "diff": {},
 "display_name": "Wooper",
-"is_default": true
+"is_default": true,
+"original_species": "Wooper"
 },
 "Wooper de Paldea": {
 "diff": {
@@ -75,6 +78,7 @@ variant_data = {
 "types": [7, 8]
 },
 "display_name": "Wooper de Paldea",
-"is_default": false
+"is_default": false,
+"original_species": "Wooper de Paldea"
 }
 }

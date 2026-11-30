@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gkl1osx78xbi"
-path="res://.godot/imported/trubbish.png-fadcfd2c08e4b0aedc8087eb68dc1a64.ctex"
+uid="uid://5pj2gdo6t1j5"
+path="res://.godot/imported/TRUBBISH.png-b84df32a7414cab861a827db7b88001d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/trubbish.png"
-dest_files=["res://.godot/imported/trubbish.png-fadcfd2c08e4b0aedc8087eb68dc1a64.ctex"]
+source_file="res://assets/pc_sprites/TRUBBISH.png"
+dest_files=["res://.godot/imported/TRUBBISH.png-b84df32a7414cab861a827db7b88001d.ctex"]
 
 [params]
 

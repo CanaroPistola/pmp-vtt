@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b4ynxponx5tbt"
-path="res://.godot/imported/ralts.png-a08498b70ef13b6c12074f9912a099f4.ctex"
+uid="uid://b45g8al2jo1dd"
+path="res://.godot/imported/RALTS.png-ba110ec1b32b2b9c458b8c2a786de297.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ralts.png"
-dest_files=["res://.godot/imported/ralts.png-a08498b70ef13b6c12074f9912a099f4.ctex"]
+source_file="res://assets/pc_sprites/shiny/RALTS.png"
+dest_files=["res://.godot/imported/RALTS.png-ba110ec1b32b2b9c458b8c2a786de297.ctex"]
 
 [params]
 

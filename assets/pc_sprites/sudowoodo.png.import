@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxdnx56iluml5"
-path="res://.godot/imported/sudowoodo.png-38e0980d892ad0134a38c05a0648b5a4.ctex"
+uid="uid://bgw100c337yyr"
+path="res://.godot/imported/SUDOWOODO.png-5e9c1c378aa12961b86b6096ad965705.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/sudowoodo.png"
-dest_files=["res://.godot/imported/sudowoodo.png-38e0980d892ad0134a38c05a0648b5a4.ctex"]
+source_file="res://assets/pc_sprites/SUDOWOODO.png"
+dest_files=["res://.godot/imported/SUDOWOODO.png-5e9c1c378aa12961b86b6096ad965705.ctex"]
 
 [params]
 

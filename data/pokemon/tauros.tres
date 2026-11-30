@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://qxch2q3w28bf"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cmp60p6phw2e4"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_a7mmv"]
 
@@ -9,6 +9,8 @@ display_name = "Tauros"
 id = "tauros"
 types = Array[int]([0])
 sr = "10"
+size_category = "médio"
+size_meters = 1.4
 min_level = 5
 evolution_stage = 1
 armor_class = 16
@@ -51,7 +53,8 @@ variant_data = {
 "Tauros": {
 "diff": {},
 "display_name": "Tauros",
-"is_default": true
+"is_default": true,
+"original_species": "Tauros"
 },
 "Tauros Raça Aquática": {
 "diff": {
@@ -80,7 +83,8 @@ variant_data = {
 "types": [6, 2]
 },
 "display_name": "Tauros Raça Aquática",
-"is_default": false
+"is_default": false,
+"original_species": "Tauros Raça Aquática"
 },
 "Tauros Raça Incandescente": {
 "diff": {
@@ -109,7 +113,8 @@ variant_data = {
 "types": [6, 1]
 },
 "display_name": "Tauros Raça Incandescente",
-"is_default": false
+"is_default": false,
+"original_species": "Tauros Raça Incandescente"
 },
 "Tauros Raça de Combate": {
 "diff": {
@@ -138,6 +143,7 @@ variant_data = {
 "types": [6]
 },
 "display_name": "Tauros Raça de Combate",
-"is_default": false
+"is_default": false,
+"original_species": "Tauros Raça de Combate"
 }
 }

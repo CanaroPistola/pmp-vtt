@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dd342yrs170ww"
-path="res://.godot/imported/floette.png-0479648e2cd9d08f53e1a1bae1e7d766.ctex"
+uid="uid://bgwrgnhdomorv"
+path="res://.godot/imported/FLOETTE.png-7016cc21a3f3a59c3db65d0972ad8582.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/floette.png"
-dest_files=["res://.godot/imported/floette.png-0479648e2cd9d08f53e1a1bae1e7d766.ctex"]
+source_file="res://assets/pc_sprites/FLOETTE.png"
+dest_files=["res://.godot/imported/FLOETTE.png-7016cc21a3f3a59c3db65d0972ad8582.ctex"]
 
 [params]
 

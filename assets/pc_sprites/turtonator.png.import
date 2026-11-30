@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c20r3skohgpqq"
-path="res://.godot/imported/turtonator.png-643e79e969c63b4944ee4e392e622c55.ctex"
+uid="uid://dme4igvrumodr"
+path="res://.godot/imported/TURTONATOR.png-27807c27a6e5611990af3585c0edd099.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/turtonator.png"
-dest_files=["res://.godot/imported/turtonator.png-643e79e969c63b4944ee4e392e622c55.ctex"]
+source_file="res://assets/pc_sprites/TURTONATOR.png"
+dest_files=["res://.godot/imported/TURTONATOR.png-27807c27a6e5611990af3585c0edd099.ctex"]
 
 [params]
 

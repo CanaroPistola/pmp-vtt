@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7qdj16l7eovf"
-path="res://.godot/imported/polteageist.png-d9f73be3fa08ed44f6fd4a45571beb90.ctex"
+uid="uid://2jxlo81thwq2"
+path="res://.godot/imported/POLTEAGEIST.png-053abac9615eb5b1d5840f931e9efc0d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/polteageist.png"
-dest_files=["res://.godot/imported/polteageist.png-d9f73be3fa08ed44f6fd4a45571beb90.ctex"]
+source_file="res://assets/pc_sprites/shiny/POLTEAGEIST.png"
+dest_files=["res://.godot/imported/POLTEAGEIST.png-053abac9615eb5b1d5840f931e9efc0d.ctex"]
 
 [params]
 

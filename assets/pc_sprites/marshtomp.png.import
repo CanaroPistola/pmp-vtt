@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjrkbr8w1t52b"
-path="res://.godot/imported/marshtomp.png-83446a22996e249621d4d345daaf8687.ctex"
+uid="uid://by6x0q82wc213"
+path="res://.godot/imported/MARSHTOMP.png-7d37b3e2adf656b287953a92ed78ca33.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/marshtomp.png"
-dest_files=["res://.godot/imported/marshtomp.png-83446a22996e249621d4d345daaf8687.ctex"]
+source_file="res://assets/pc_sprites/MARSHTOMP.png"
+dest_files=["res://.godot/imported/MARSHTOMP.png-7d37b3e2adf656b287953a92ed78ca33.ctex"]
 
 [params]
 

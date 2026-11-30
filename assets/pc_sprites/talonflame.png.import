@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dd4jhc37j0iw4"
-path="res://.godot/imported/talonflame.png-6e3d6073170f613935ddf21a7f21e97e.ctex"
+uid="uid://6bvtvguusouy"
+path="res://.godot/imported/TALONFLAME.png-87bb0cbc900ea16ffda5c87a64c3a988.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/talonflame.png"
-dest_files=["res://.godot/imported/talonflame.png-6e3d6073170f613935ddf21a7f21e97e.ctex"]
+source_file="res://assets/pc_sprites/TALONFLAME.png"
+dest_files=["res://.godot/imported/TALONFLAME.png-87bb0cbc900ea16ffda5c87a64c3a988.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cf0hm7kjrnb5g"
-path="res://.godot/imported/rillaboom.png-2619ecc29b50f5706345dd090d598eea.ctex"
+uid="uid://dg2dc0ybumqg0"
+path="res://.godot/imported/RILLABOOM.png-5b805fb9cd835f8e381f831ee8ee52f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/rillaboom.png"
-dest_files=["res://.godot/imported/rillaboom.png-2619ecc29b50f5706345dd090d598eea.ctex"]
+source_file="res://assets/pc_sprites/shiny/RILLABOOM.png"
+dest_files=["res://.godot/imported/RILLABOOM.png-5b805fb9cd835f8e381f831ee8ee52f1.ctex"]
 
 [params]
 

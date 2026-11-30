@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccwl27q2yyv30"
-path="res://.godot/imported/torkoal.png-c6f10eecebccdd2e1c1b9c57a707278d.ctex"
+uid="uid://tqejqum6ujsh"
+path="res://.godot/imported/TORKOAL.png-33a14b3b10f0fc9b75b4058add9f3d4c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/torkoal.png"
-dest_files=["res://.godot/imported/torkoal.png-c6f10eecebccdd2e1c1b9c57a707278d.ctex"]
+source_file="res://assets/pc_sprites/TORKOAL.png"
+dest_files=["res://.godot/imported/TORKOAL.png-33a14b3b10f0fc9b75b4058add9f3d4c.ctex"]
 
 [params]
 

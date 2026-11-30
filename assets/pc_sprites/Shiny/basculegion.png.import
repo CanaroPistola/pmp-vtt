@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://boowu42e5t4n2"
-path="res://.godot/imported/basculegion.png-b397b7a3ede93e6b3f9496642e4c6a3b.ctex"
+uid="uid://bmef1rln5ynoi"
+path="res://.godot/imported/BASCULEGION.png-3517a78fa9e4d5aafa582cb516bc3cd1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/basculegion.png"
-dest_files=["res://.godot/imported/basculegion.png-b397b7a3ede93e6b3f9496642e4c6a3b.ctex"]
+source_file="res://assets/pc_sprites/shiny/BASCULEGION.png"
+dest_files=["res://.godot/imported/BASCULEGION.png-3517a78fa9e4d5aafa582cb516bc3cd1.ctex"]
 
 [params]
 

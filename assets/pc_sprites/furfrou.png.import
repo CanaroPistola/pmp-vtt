@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tchehk1bst4"
-path="res://.godot/imported/furfrou.png-948d255d390350cd61476bc92e497df0.ctex"
+uid="uid://dpi4j4a55b7mf"
+path="res://.godot/imported/FURFROU.png-feb1408f313640c1ebfd32e4d306fcc6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/furfrou.png"
-dest_files=["res://.godot/imported/furfrou.png-948d255d390350cd61476bc92e497df0.ctex"]
+source_file="res://assets/pc_sprites/FURFROU.png"
+dest_files=["res://.godot/imported/FURFROU.png-feb1408f313640c1ebfd32e4d306fcc6.ctex"]
 
 [params]
 

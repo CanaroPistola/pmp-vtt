@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1hviktagc68i"
-path="res://.godot/imported/bastiodon.png-65f54b22e7ddcb8077b82650bd230c75.ctex"
+uid="uid://dugh1gyneblj6"
+path="res://.godot/imported/BASTIODON.png-10b4f3a7f5ae95125aa66443ec5386b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bastiodon.png"
-dest_files=["res://.godot/imported/bastiodon.png-65f54b22e7ddcb8077b82650bd230c75.ctex"]
+source_file="res://assets/pc_sprites/BASTIODON.png"
+dest_files=["res://.godot/imported/BASTIODON.png-10b4f3a7f5ae95125aa66443ec5386b7.ctex"]
 
 [params]
 

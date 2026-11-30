@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hjp7o7yioe2"
-path="res://.godot/imported/beheeyem.png-73bae65386f1c2c09ea5278ed3dd5747.ctex"
+uid="uid://ds5q7hgm5pixy"
+path="res://.godot/imported/BEHEEYEM.png-fdd7a3c64d8ff4f5a286792a4e8dc5e3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/beheeyem.png"
-dest_files=["res://.godot/imported/beheeyem.png-73bae65386f1c2c09ea5278ed3dd5747.ctex"]
+source_file="res://assets/pc_sprites/shiny/BEHEEYEM.png"
+dest_files=["res://.godot/imported/BEHEEYEM.png-fdd7a3c64d8ff4f5a286792a4e8dc5e3.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djjxfsj1eoi3t"
-path="res://.godot/imported/togepi.png-7ef7617ff4fa9fc44802e2a2d1656149.ctex"
+uid="uid://dwtsxvlxj7w3x"
+path="res://.godot/imported/TOGEPI.png-a4cc70d05d191be09a956396d5a25046.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/togepi.png"
-dest_files=["res://.godot/imported/togepi.png-7ef7617ff4fa9fc44802e2a2d1656149.ctex"]
+source_file="res://assets/pc_sprites/shiny/TOGEPI.png"
+dest_files=["res://.godot/imported/TOGEPI.png-a4cc70d05d191be09a956396d5a25046.ctex"]
 
 [params]
 

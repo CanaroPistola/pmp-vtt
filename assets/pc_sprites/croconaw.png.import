@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xla2ofbhijph"
-path="res://.godot/imported/croconaw.png-d0f3a126f9968a746209a0c79f895d37.ctex"
+uid="uid://bkgpkdx2ck2jn"
+path="res://.godot/imported/CROCONAW.png-85d8dad1ec9a35d8f95a5ecca58d82a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/croconaw.png"
-dest_files=["res://.godot/imported/croconaw.png-d0f3a126f9968a746209a0c79f895d37.ctex"]
+source_file="res://assets/pc_sprites/CROCONAW.png"
+dest_files=["res://.godot/imported/CROCONAW.png-85d8dad1ec9a35d8f95a5ecca58d82a9.ctex"]
 
 [params]
 

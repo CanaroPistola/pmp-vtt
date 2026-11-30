@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkqkj388v8eri"
-path="res://.godot/imported/shuppet.png-834e168b69bcd9e79d90f23bfc7b2d60.ctex"
+uid="uid://ccpi28a48um7f"
+path="res://.godot/imported/SHUPPET.png-f5e5ea1325fa5600919f39fe41b4ae59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/shuppet.png"
-dest_files=["res://.godot/imported/shuppet.png-834e168b69bcd9e79d90f23bfc7b2d60.ctex"]
+source_file="res://assets/pc_sprites/SHUPPET.png"
+dest_files=["res://.godot/imported/SHUPPET.png-f5e5ea1325fa5600919f39fe41b4ae59.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5bvqtx8kb0mu"
-path="res://.godot/imported/swirlix.png-5d384c15ec868909cfa743105aea83b5.ctex"
+uid="uid://dy12ymmsrak40"
+path="res://.godot/imported/SWIRLIX.png-6b3d8020e5cf6e5a40e0f1cc6eea10c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swirlix.png"
-dest_files=["res://.godot/imported/swirlix.png-5d384c15ec868909cfa743105aea83b5.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWIRLIX.png"
+dest_files=["res://.godot/imported/SWIRLIX.png-6b3d8020e5cf6e5a40e0f1cc6eea10c6.ctex"]
 
 [params]
 

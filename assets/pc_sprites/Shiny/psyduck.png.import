@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cesckm2wm2l6c"
-path="res://.godot/imported/psyduck.png-a6bf70ef1f81a71a880e8514b256cc72.ctex"
+uid="uid://byco4r1p36f6l"
+path="res://.godot/imported/PSYDUCK.png-4a7102b69f7c46b0f7f7baaaf19f4550.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/psyduck.png"
-dest_files=["res://.godot/imported/psyduck.png-a6bf70ef1f81a71a880e8514b256cc72.ctex"]
+source_file="res://assets/pc_sprites/shiny/PSYDUCK.png"
+dest_files=["res://.godot/imported/PSYDUCK.png-4a7102b69f7c46b0f7f7baaaf19f4550.ctex"]
 
 [params]
 

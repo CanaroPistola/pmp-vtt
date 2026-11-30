@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2u33604pys73"
-path="res://.godot/imported/xerneas.png-1292b4bc7de7f09ce4302b8342364618.ctex"
+uid="uid://cujuft4b0lkj0"
+path="res://.godot/imported/XERNEAS.png-947e8c793e7304d47135ffcb62038abf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/xerneas.png"
-dest_files=["res://.godot/imported/xerneas.png-1292b4bc7de7f09ce4302b8342364618.ctex"]
+source_file="res://assets/pc_sprites/shiny/XERNEAS.png"
+dest_files=["res://.godot/imported/XERNEAS.png-947e8c793e7304d47135ffcb62038abf.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0glh3ueisknd"
-path="res://.godot/imported/treecko.png-c21c9aa5ec9885a6b4711afc652ca2b7.ctex"
+uid="uid://bfctcs3ul3hi6"
+path="res://.godot/imported/TREECKO.png-1ac4f42e4fa317863d471812535d962e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/treecko.png"
-dest_files=["res://.godot/imported/treecko.png-c21c9aa5ec9885a6b4711afc652ca2b7.ctex"]
+source_file="res://assets/pc_sprites/TREECKO.png"
+dest_files=["res://.godot/imported/TREECKO.png-1ac4f42e4fa317863d471812535d962e.ctex"]
 
 [params]
 

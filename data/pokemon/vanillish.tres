@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bew1llw4qwr7t"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dnht8n3vqljn6"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_t0hqg"]
 
@@ -9,11 +9,16 @@ display_name = "Vanillish"
 id = "vanillish"
 types = Array[int]([5])
 sr = "6"
+size_category = "pequeno"
+size_meters = 1.1
 min_level = 5
 evolution_stage = 2
 armor_class = 14
 hit_points = 50
 hit_dice = "d8"
+movement = {
+3: 7.5
+}
 attributes = {
 0: 15,
 1: 15,

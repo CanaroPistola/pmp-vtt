@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci8avh2he750s"
-path="res://.godot/imported/bergmite.png-b46422a2646f9043441242b338fa10ea.ctex"
+uid="uid://b8f5u8h3div2n"
+path="res://.godot/imported/BERGMITE.png-915c11068c38a34837e8ee9a615c0802.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bergmite.png"
-dest_files=["res://.godot/imported/bergmite.png-b46422a2646f9043441242b338fa10ea.ctex"]
+source_file="res://assets/pc_sprites/BERGMITE.png"
+dest_files=["res://.godot/imported/BERGMITE.png-915c11068c38a34837e8ee9a615c0802.ctex"]
 
 [params]
 

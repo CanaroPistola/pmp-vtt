@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c81hqp6gemrnd"
-path="res://.godot/imported/florges.png-510aa4a2be52ba2a3009789cfd331f14.ctex"
+uid="uid://dncpx0x4jiau6"
+path="res://.godot/imported/FLORGES.png-8572cb65c9fd02ae755db398c8a0d723.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/florges.png"
-dest_files=["res://.godot/imported/florges.png-510aa4a2be52ba2a3009789cfd331f14.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLORGES.png"
+dest_files=["res://.godot/imported/FLORGES.png-8572cb65c9fd02ae755db398c8a0d723.ctex"]
 
 [params]
 

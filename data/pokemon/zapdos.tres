@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bf1jfm7q3w0pv"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://daicwh6oqjw6f"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_s2b21"]
 
@@ -9,6 +9,8 @@ display_name = "Zapdos"
 id = "zapdos"
 types = Array[int]([3, 9])
 sr = "15"
+size_category = "médio"
+size_meters = 1.6
 min_level = 15
 evolution_stage = 1
 armor_class = 17
@@ -48,24 +50,25 @@ is_variant = true
 variant_data = {
 "Zapdos": {
 "diff": {
-"Fsp": 60.0,
 "movement": {
-0: 6.0
+0: 6.0,
+3: 18.0
 }
 },
 "display_name": "Zapdos",
-"is_default": true
+"is_default": true,
+"original_species": "Zapdos"
 },
 "Zapdos de Galar": {
 "diff": {
-"Fsp": 20.0,
 "abilities": ["Defiant"],
 "attributes": {
 "DEX": 17,
 "STR": 19
 },
 "movement": {
-0: 18.0
+0: 18.0,
+3: 6.0
 },
 "moves_diff": {
 "level_moves": {
@@ -84,10 +87,13 @@ variant_data = {
 "starting_moves": ["Focus Energy", "Peck"],
 "tms": ["tm_2", "tm_3", "tm_5", "tm_12", "tm_26", "tm_27", "tm_29", "tm_34", "tm_43", "tm_44", "tm_59", "tm_72", "tm_82", "tm_83", "tm_87", "tm_102", "tm_113", "tm_129", "tm_133", "tm_136", "tm_150", "tm_156", "tm_158", "tm_159", "tm_165", "tm_186", "tm_199", "tm_209", "tm_214", "tm_215", "tm_217", "tm_218", "tm_228", "tm_231", "tm_234", "tm_236", "tm_248", "tm_255", "tm_265", "tm_266", "tm_270", "tm_271", "tm_277", "tm_281", "tm_282", "tm_283", "tm_286", "tm_289", "tm_298", "tm_303"]
 },
+"size_category": "médio",
+"size_meters": 1.6,
 "skills": [2, 3, 8, 9],
 "types": [6, 9]
 },
 "display_name": "Zapdos de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Zapdos de Galar"
 }
 }

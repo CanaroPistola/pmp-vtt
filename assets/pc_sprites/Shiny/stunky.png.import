@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdxh14dmk7oj1"
-path="res://.godot/imported/stunky.png-7c30faeae579039d539dfa3f99e458aa.ctex"
+uid="uid://bg2ym1fv6gpka"
+path="res://.godot/imported/STUNKY.png-b99d68299f3f4f7e15807a8bb2a76f63.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/stunky.png"
-dest_files=["res://.godot/imported/stunky.png-7c30faeae579039d539dfa3f99e458aa.ctex"]
+source_file="res://assets/pc_sprites/shiny/STUNKY.png"
+dest_files=["res://.godot/imported/STUNKY.png-b99d68299f3f4f7e15807a8bb2a76f63.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://diefbwpxsu8eo"
-path="res://.godot/imported/ducklett.png-4e72717f18b676be77331b074e35a028.ctex"
+uid="uid://dtuekk7qcs2pu"
+path="res://.godot/imported/DUCKLETT.png-fe8ee10c5eac41021d23f746ce291399.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/ducklett.png"
-dest_files=["res://.godot/imported/ducklett.png-4e72717f18b676be77331b074e35a028.ctex"]
+source_file="res://assets/pc_sprites/shiny/DUCKLETT.png"
+dest_files=["res://.godot/imported/DUCKLETT.png-fe8ee10c5eac41021d23f746ce291399.ctex"]
 
 [params]
 

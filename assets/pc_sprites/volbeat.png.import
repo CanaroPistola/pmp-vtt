@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://633prmp5trhv"
-path="res://.godot/imported/volbeat.png-aba213ea6ecb9ce20706b97f2ca06b93.ctex"
+uid="uid://cylosb1w6pjqu"
+path="res://.godot/imported/VOLBEAT.png-d6093768d46e8f752c85532b0a24dcb4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/volbeat.png"
-dest_files=["res://.godot/imported/volbeat.png-aba213ea6ecb9ce20706b97f2ca06b93.ctex"]
+source_file="res://assets/pc_sprites/VOLBEAT.png"
+dest_files=["res://.godot/imported/VOLBEAT.png-d6093768d46e8f752c85532b0a24dcb4.ctex"]
 
 [params]
 

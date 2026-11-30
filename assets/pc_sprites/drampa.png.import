@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djile4ydqk1oh"
-path="res://.godot/imported/drampa.png-e6a61c686caf7184c8efa93dab1e4543.ctex"
+uid="uid://cbgq7gxgupkuw"
+path="res://.godot/imported/DRAMPA.png-a80aae8a40954dea207dacd265c6c579.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/drampa.png"
-dest_files=["res://.godot/imported/drampa.png-e6a61c686caf7184c8efa93dab1e4543.ctex"]
+source_file="res://assets/pc_sprites/DRAMPA.png"
+dest_files=["res://.godot/imported/DRAMPA.png-a80aae8a40954dea207dacd265c6c579.ctex"]
 
 [params]
 

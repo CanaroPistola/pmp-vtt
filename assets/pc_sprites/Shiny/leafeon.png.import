@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwhougi5p63pq"
-path="res://.godot/imported/leafeon.png-5c8460f55aab51363e08a899cb935687.ctex"
+uid="uid://0ytti4d3aa0y"
+path="res://.godot/imported/LEAFEON.png-a2712914699dc79b7163e55f8a4fc3f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/leafeon.png"
-dest_files=["res://.godot/imported/leafeon.png-5c8460f55aab51363e08a899cb935687.ctex"]
+source_file="res://assets/pc_sprites/shiny/LEAFEON.png"
+dest_files=["res://.godot/imported/LEAFEON.png-a2712914699dc79b7163e55f8a4fc3f6.ctex"]
 
 [params]
 

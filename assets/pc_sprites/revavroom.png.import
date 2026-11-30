@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://la33laqpaltj"
-path="res://.godot/imported/revavroom.png-baac5d40d0ae403df7321984052162de.ctex"
+uid="uid://d00at4qo7aej3"
+path="res://.godot/imported/REVAVROOM.png-e47c6c994ee9caab8a4697669d579a01.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/revavroom.png"
-dest_files=["res://.godot/imported/revavroom.png-baac5d40d0ae403df7321984052162de.ctex"]
+source_file="res://assets/pc_sprites/REVAVROOM.png"
+dest_files=["res://.godot/imported/REVAVROOM.png-e47c6c994ee9caab8a4697669d579a01.ctex"]
 
 [params]
 

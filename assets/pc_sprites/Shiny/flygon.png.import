@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ca3cxfdl8wq38"
-path="res://.godot/imported/flygon.png-374b0d7ba63774766ee0c8142639399b.ctex"
+uid="uid://8fkjobtywg0v"
+path="res://.godot/imported/FLYGON.png-8241ca3f3d04fe433bf9178f54317b9e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/flygon.png"
-dest_files=["res://.godot/imported/flygon.png-374b0d7ba63774766ee0c8142639399b.ctex"]
+source_file="res://assets/pc_sprites/shiny/FLYGON.png"
+dest_files=["res://.godot/imported/FLYGON.png-8241ca3f3d04fe433bf9178f54317b9e.ctex"]
 
 [params]
 

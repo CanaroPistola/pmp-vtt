@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3biwkx5wflmf"
-path="res://.godot/imported/shroomish.png-582ed0cbbded9b86c8ee498326360c9c.ctex"
+uid="uid://csodtiv1nimqb"
+path="res://.godot/imported/SHROOMISH.png-cb282a6f1b30193418162711df5090ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/shroomish.png"
-dest_files=["res://.godot/imported/shroomish.png-582ed0cbbded9b86c8ee498326360c9c.ctex"]
+source_file="res://assets/pc_sprites/shiny/SHROOMISH.png"
+dest_files=["res://.godot/imported/SHROOMISH.png-cb282a6f1b30193418162711df5090ba.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcrmgra1htuvl"
-path="res://.godot/imported/cranidos.png-66dd0f4023d9a798ec39418ecfca0522.ctex"
+uid="uid://dt25lavkbduvr"
+path="res://.godot/imported/CRANIDOS.png-5eea1b72c03d52dd99d437c943be1918.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/cranidos.png"
-dest_files=["res://.godot/imported/cranidos.png-66dd0f4023d9a798ec39418ecfca0522.ctex"]
+source_file="res://assets/pc_sprites/CRANIDOS.png"
+dest_files=["res://.godot/imported/CRANIDOS.png-5eea1b72c03d52dd99d437c943be1918.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsquqigiljc7s"
-path="res://.godot/imported/bunnelby.png-066462bd0894386e7bb009ed1741dbdb.ctex"
+uid="uid://b17ti1spmqeir"
+path="res://.godot/imported/BUNNELBY.png-e9ee1f38c8ddb15e496c26a8a99b7682.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/bunnelby.png"
-dest_files=["res://.godot/imported/bunnelby.png-066462bd0894386e7bb009ed1741dbdb.ctex"]
+source_file="res://assets/pc_sprites/BUNNELBY.png"
+dest_files=["res://.godot/imported/BUNNELBY.png-e9ee1f38c8ddb15e496c26a8a99b7682.ctex"]
 
 [params]
 

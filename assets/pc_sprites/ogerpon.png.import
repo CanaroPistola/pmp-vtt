@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://civs6l5lodsqs"
-path="res://.godot/imported/ogerpon.png-76f2df43a7895b52b76497a5b83f6c5b.ctex"
+uid="uid://dyo0y3ec8jima"
+path="res://.godot/imported/OGERPON.png-336ee2b008e765b776d128db798963f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/ogerpon.png"
-dest_files=["res://.godot/imported/ogerpon.png-76f2df43a7895b52b76497a5b83f6c5b.ctex"]
+source_file="res://assets/pc_sprites/OGERPON.png"
+dest_files=["res://.godot/imported/OGERPON.png-336ee2b008e765b776d128db798963f8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ml82wtcyc36e"
-path="res://.godot/imported/seadra.png-de792f3de34bdc4c45397af9286013d4.ctex"
+uid="uid://dygmq140xkidi"
+path="res://.godot/imported/SEADRA.png-3927c4e96f604453e3cc5e67191f1a38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/seadra.png"
-dest_files=["res://.godot/imported/seadra.png-de792f3de34bdc4c45397af9286013d4.ctex"]
+source_file="res://assets/pc_sprites/shiny/SEADRA.png"
+dest_files=["res://.godot/imported/SEADRA.png-3927c4e96f604453e3cc5e67191f1a38.ctex"]
 
 [params]
 

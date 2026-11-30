@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6lenfletxe0c"
-path="res://.godot/imported/chikorita.png-868b94f6c23d25dfbbd6d2e15db1d564.ctex"
+uid="uid://jovfx1atnfgc"
+path="res://.godot/imported/CHIKORITA.png-07107a6789e1813bf1b5c7ea2f124296.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/chikorita.png"
-dest_files=["res://.godot/imported/chikorita.png-868b94f6c23d25dfbbd6d2e15db1d564.ctex"]
+source_file="res://assets/pc_sprites/shiny/CHIKORITA.png"
+dest_files=["res://.godot/imported/CHIKORITA.png-07107a6789e1813bf1b5c7ea2f124296.ctex"]
 
 [params]
 

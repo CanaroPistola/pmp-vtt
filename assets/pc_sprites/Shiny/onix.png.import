@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ju6dsyw6xh2s"
-path="res://.godot/imported/onix.png-8d994cdfbea334d34b3a644b6344a808.ctex"
+uid="uid://c1t63frntneld"
+path="res://.godot/imported/ONIX.png-c0664f7215b65df16fa84706914c530f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/onix.png"
-dest_files=["res://.godot/imported/onix.png-8d994cdfbea334d34b3a644b6344a808.ctex"]
+source_file="res://assets/pc_sprites/shiny/ONIX.png"
+dest_files=["res://.godot/imported/ONIX.png-c0664f7215b65df16fa84706914c530f.ctex"]
 
 [params]
 

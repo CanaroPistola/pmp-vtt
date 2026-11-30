@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0j2sqrwx202d"
-path="res://.godot/imported/yveltal.png-80208a1504ead19bb86200006d178f34.ctex"
+uid="uid://cx315d2rlymty"
+path="res://.godot/imported/YVELTAL.png-d9cc362bbeee062f0f0e73dea4beedc9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/yveltal.png"
-dest_files=["res://.godot/imported/yveltal.png-80208a1504ead19bb86200006d178f34.ctex"]
+source_file="res://assets/pc_sprites/shiny/YVELTAL.png"
+dest_files=["res://.godot/imported/YVELTAL.png-d9cc362bbeee062f0f0e73dea4beedc9.ctex"]
 
 [params]
 

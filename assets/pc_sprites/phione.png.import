@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2iv54bb6a2ii"
-path="res://.godot/imported/phione.png-44fef22835cdb19ade91979d2fe8cabb.ctex"
+uid="uid://bqd5tv8gclbma"
+path="res://.godot/imported/PHIONE.png-2846ea98ee5bfab759f47972108f917f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/phione.png"
-dest_files=["res://.godot/imported/phione.png-44fef22835cdb19ade91979d2fe8cabb.ctex"]
+source_file="res://assets/pc_sprites/PHIONE.png"
+dest_files=["res://.godot/imported/PHIONE.png-2846ea98ee5bfab759f47972108f917f.ctex"]
 
 [params]
 

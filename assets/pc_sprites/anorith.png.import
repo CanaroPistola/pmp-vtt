@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckbtfjskxno3h"
-path="res://.godot/imported/anorith.png-847685d4643c5f7a635176063423ebcd.ctex"
+uid="uid://bd5l2e5kerg1y"
+path="res://.godot/imported/ANORITH.png-b0c5a20e8a7c060a3b5167442b873375.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/anorith.png"
-dest_files=["res://.godot/imported/anorith.png-847685d4643c5f7a635176063423ebcd.ctex"]
+source_file="res://assets/pc_sprites/ANORITH.png"
+dest_files=["res://.godot/imported/ANORITH.png-b0c5a20e8a7c060a3b5167442b873375.ctex"]
 
 [params]
 

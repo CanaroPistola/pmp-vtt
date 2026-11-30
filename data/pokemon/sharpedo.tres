@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://sicg6khoplpu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dfv535d6wrgec"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_0wupo"]
 
@@ -9,6 +9,8 @@ display_name = "Sharpedo"
 id = "sharpedo"
 types = Array[int]([2, 15])
 sr = "10"
+size_category = "médio"
+size_meters = 1.8
 min_level = 8
 evolution_stage = 2
 armor_class = 15

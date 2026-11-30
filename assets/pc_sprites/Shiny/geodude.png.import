@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dis6o6nsoksop"
-path="res://.godot/imported/geodude.png-63e2a95cf961bcd98d65af67bea0206f.ctex"
+uid="uid://d22coaqu5ej4d"
+path="res://.godot/imported/GEODUDE.png-b1bb81d0798911529a6120ea1ecc9a22.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/geodude.png"
-dest_files=["res://.godot/imported/geodude.png-63e2a95cf961bcd98d65af67bea0206f.ctex"]
+source_file="res://assets/pc_sprites/shiny/GEODUDE.png"
+dest_files=["res://.godot/imported/GEODUDE.png-b1bb81d0798911529a6120ea1ecc9a22.ctex"]
 
 [params]
 

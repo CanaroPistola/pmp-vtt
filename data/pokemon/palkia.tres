@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://dyoq8h3bepyv4"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://lw6det72eeax"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_0lpa1"]
 
@@ -9,13 +9,16 @@ display_name = "Palkia"
 id = "palkia"
 types = Array[int]([2, 14])
 sr = "15"
+size_category = "grande"
+size_meters = 4.2
 min_level = 20
 evolution_stage = 1
 armor_class = 20
 hit_points = 486
 hit_dice = "d20"
 movement = {
-0: 24.0
+0: 24.0,
+3: 24.0
 }
 attributes = {
 0: 20,
@@ -54,7 +57,8 @@ variant_data = {
 "Palkia": {
 "diff": {},
 "display_name": "Palkia",
-"is_default": true
+"is_default": true,
+"original_species": "Palkia"
 },
 "Palkia Forma Origem": {
 "diff": {
@@ -76,9 +80,12 @@ variant_data = {
 },
 "starting_moves": ["Scary Face", "Water Pulse"],
 "tms": ["tm_3", "tm_11", "tm_14", "tm_16", "tm_22", "tm_24", "tm_25", "tm_28", "tm_29", "tm_34", "tm_35", "tm_42", "tm_60", "tm_63", "tm_65", "tm_66", "tm_72", "tm_73", "tm_74", "tm_83", "tm_87", "tm_91", "tm_97", "tm_100", "tm_103", "tm_113", "tm_118", "tm_128", "tm_135", "tm_136", "tm_137", "tm_139", "tm_144", "tm_157", "tm_182", "tm_196", "tm_199", "tm_201", "tm_209", "tm_214", "tm_220", "tm_223", "tm_224", "tm_225", "tm_231", "tm_233", "tm_234", "tm_241", "tm_248", "tm_256", "tm_266", "tm_267", "tm_270", "tm_271", "tm_275", "tm_277", "tm_282", "tm_286", "tm_290", "tm_293", "tm_294", "tm_300", "tm_301", "tm_311", "tm_312", "tm_314"]
-}
+},
+"size_category": "enorme",
+"size_meters": 6.3
 },
 "display_name": "Palkia Forma Origem",
-"is_default": false
+"is_default": false,
+"original_species": "Palkia Forma Origem"
 }
 }

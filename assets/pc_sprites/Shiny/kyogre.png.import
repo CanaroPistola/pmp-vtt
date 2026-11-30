@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1h6vjo0qik4s"
-path="res://.godot/imported/kyogre.png-c5d896e5176199c63b487ce4be8a4ab0.ctex"
+uid="uid://bvfm6j8d060ii"
+path="res://.godot/imported/KYOGRE.png-7ffbfbf3489f4d99abed19f569280612.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/kyogre.png"
-dest_files=["res://.godot/imported/kyogre.png-c5d896e5176199c63b487ce4be8a4ab0.ctex"]
+source_file="res://assets/pc_sprites/shiny/KYOGRE.png"
+dest_files=["res://.godot/imported/KYOGRE.png-7ffbfbf3489f4d99abed19f569280612.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctlm0dyq5ats2"
-path="res://.godot/imported/maschiff.png-8a5fade1e3012520ec2f85265f4e4bc0.ctex"
+uid="uid://x46iympf3sif"
+path="res://.godot/imported/MASCHIFF.png-701f4b6de53fc31eb9ba18cfb9694581.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/maschiff.png"
-dest_files=["res://.godot/imported/maschiff.png-8a5fade1e3012520ec2f85265f4e4bc0.ctex"]
+source_file="res://assets/pc_sprites/MASCHIFF.png"
+dest_files=["res://.godot/imported/MASCHIFF.png-701f4b6de53fc31eb9ba18cfb9694581.ctex"]
 
 [params]
 

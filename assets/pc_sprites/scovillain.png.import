@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmk2dmf7orgo7"
-path="res://.godot/imported/scovillain.png-e16b9d6932aefc7256950f46d312c18a.ctex"
+uid="uid://brk5ueul8g6m8"
+path="res://.godot/imported/SCOVILLAIN.png-d9ac92e4278ba7348e4d07ed8c312bf0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/scovillain.png"
-dest_files=["res://.godot/imported/scovillain.png-e16b9d6932aefc7256950f46d312c18a.ctex"]
+source_file="res://assets/pc_sprites/SCOVILLAIN.png"
+dest_files=["res://.godot/imported/SCOVILLAIN.png-d9ac92e4278ba7348e4d07ed8c312bf0.ctex"]
 
 [params]
 

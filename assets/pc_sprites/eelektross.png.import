@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw1s7hfvtross"
-path="res://.godot/imported/eelektross.png-1ff17e5c58983fb30382bd17bff67cfe.ctex"
+uid="uid://dtmj3jef4kkyn"
+path="res://.godot/imported/EELEKTROSS.png-4868137078fa12805dc82c6cba707947.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/eelektross.png"
-dest_files=["res://.godot/imported/eelektross.png-1ff17e5c58983fb30382bd17bff67cfe.ctex"]
+source_file="res://assets/pc_sprites/EELEKTROSS.png"
+dest_files=["res://.godot/imported/EELEKTROSS.png-4868137078fa12805dc82c6cba707947.ctex"]
 
 [params]
 

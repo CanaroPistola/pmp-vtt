@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c546ntwf3vipr"
-path="res://.godot/imported/haxorus.png-a0e8ab67e12fc80af87ddc26ae45d3b0.ctex"
+uid="uid://b6qigyfx516s3"
+path="res://.godot/imported/HAXORUS.png-59d2910f24132ff6790e8e148f7191c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/haxorus.png"
-dest_files=["res://.godot/imported/haxorus.png-a0e8ab67e12fc80af87ddc26ae45d3b0.ctex"]
+source_file="res://assets/pc_sprites/shiny/HAXORUS.png"
+dest_files=["res://.godot/imported/HAXORUS.png-59d2910f24132ff6790e8e148f7191c9.ctex"]
 
 [params]
 

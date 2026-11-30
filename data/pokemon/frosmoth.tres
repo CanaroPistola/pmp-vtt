@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://ch8bpiw5dy8vd"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://bj2gtqtcj7qip"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_5ryd0"]
 
@@ -9,13 +9,16 @@ display_name = "Frosmoth"
 id = "frosmoth"
 types = Array[int]([5, 11])
 sr = "10"
+size_category = "médio"
+size_meters = 1.3
 min_level = 8
 evolution_stage = 2
 armor_class = 15
 hit_points = 72
 hit_dice = "d10"
 movement = {
-0: 6.0
+0: 6.0,
+3: 9.0
 }
 attributes = {
 0: 16,

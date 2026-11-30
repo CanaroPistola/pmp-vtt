@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c46lerxf8tac5"
-path="res://.godot/imported/diggersby.png-d34897455474922e4a5c0eb6c354d1c8.ctex"
+uid="uid://dfa17yu1vbgoe"
+path="res://.godot/imported/DIGGERSBY.png-2921ed0220e4313be74bbf820626acb2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/diggersby.png"
-dest_files=["res://.godot/imported/diggersby.png-d34897455474922e4a5c0eb6c354d1c8.ctex"]
+source_file="res://assets/pc_sprites/shiny/DIGGERSBY.png"
+dest_files=["res://.godot/imported/DIGGERSBY.png-2921ed0220e4313be74bbf820626acb2.ctex"]
 
 [params]
 

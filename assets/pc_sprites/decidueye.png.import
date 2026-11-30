@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqxjft1l6kdw0"
-path="res://.godot/imported/decidueye.png-b064c78821e974cc5ed40ddbcda130e6.ctex"
+uid="uid://rs8cs6g8fqgq"
+path="res://.godot/imported/DECIDUEYE.png-2b331612a0782d323959361280b4a682.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/decidueye.png"
-dest_files=["res://.godot/imported/decidueye.png-b064c78821e974cc5ed40ddbcda130e6.ctex"]
+source_file="res://assets/pc_sprites/DECIDUEYE.png"
+dest_files=["res://.godot/imported/DECIDUEYE.png-2b331612a0782d323959361280b4a682.ctex"]
 
 [params]
 

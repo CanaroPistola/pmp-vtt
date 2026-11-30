@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pj6k3qufi2bl"
-path="res://.godot/imported/golduck.png-52eb08b2b9d6ee98d7206508a51ab97e.ctex"
+uid="uid://cirn7plkmu5of"
+path="res://.godot/imported/GOLDUCK.png-9dc17048efff985f0b9ea9c0b706ab52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/golduck.png"
-dest_files=["res://.godot/imported/golduck.png-52eb08b2b9d6ee98d7206508a51ab97e.ctex"]
+source_file="res://assets/pc_sprites/GOLDUCK.png"
+dest_files=["res://.godot/imported/GOLDUCK.png-9dc17048efff985f0b9ea9c0b706ab52.ctex"]
 
 [params]
 

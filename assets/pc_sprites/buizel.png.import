@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://be57v2huptcbs"
-path="res://.godot/imported/buizel.png-a3904622cb6060d131cea9b522064d6a.ctex"
+uid="uid://uh7r5ymjxhno"
+path="res://.godot/imported/BUIZEL.png-c130aeec358ebff13dea601f052b6b5d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/buizel.png"
-dest_files=["res://.godot/imported/buizel.png-a3904622cb6060d131cea9b522064d6a.ctex"]
+source_file="res://assets/pc_sprites/BUIZEL.png"
+dest_files=["res://.godot/imported/BUIZEL.png-c130aeec358ebff13dea601f052b6b5d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bweu6hq4xx1fl"
-path="res://.godot/imported/swanna.png-79a5dc77ba7014cb5850bf1691c27233.ctex"
+uid="uid://cuib7qf1lfpqo"
+path="res://.godot/imported/SWANNA.png-6719b272f071ad1e060ce92bc76db0fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/swanna.png"
-dest_files=["res://.godot/imported/swanna.png-79a5dc77ba7014cb5850bf1691c27233.ctex"]
+source_file="res://assets/pc_sprites/shiny/SWANNA.png"
+dest_files=["res://.godot/imported/SWANNA.png-6719b272f071ad1e060ce92bc76db0fd.ctex"]
 
 [params]
 

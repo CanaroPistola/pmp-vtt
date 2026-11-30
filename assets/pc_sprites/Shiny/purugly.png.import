@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fojwab1h13xw"
-path="res://.godot/imported/purugly.png-81ea472a3aa7afcbaa938c8a18ecdd1c.ctex"
+uid="uid://ctdjm5fjdwwdo"
+path="res://.godot/imported/PURUGLY.png-ecde4d297336ff002b586d93bc473a17.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/purugly.png"
-dest_files=["res://.godot/imported/purugly.png-81ea472a3aa7afcbaa938c8a18ecdd1c.ctex"]
+source_file="res://assets/pc_sprites/shiny/PURUGLY.png"
+dest_files=["res://.godot/imported/PURUGLY.png-ecde4d297336ff002b586d93bc473a17.ctex"]
 
 [params]
 

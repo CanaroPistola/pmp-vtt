@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cevtbekdiql1j"
-path="res://.godot/imported/clawitzer.png-7d6c35afe877f7eed71d5bf66e40a651.ctex"
+uid="uid://bo7gixoyluwbu"
+path="res://.godot/imported/CLAWITZER.png-532140bf2f8abcbcc3371e583bf37e09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/clawitzer.png"
-dest_files=["res://.godot/imported/clawitzer.png-7d6c35afe877f7eed71d5bf66e40a651.ctex"]
+source_file="res://assets/pc_sprites/shiny/CLAWITZER.png"
+dest_files=["res://.godot/imported/CLAWITZER.png-532140bf2f8abcbcc3371e583bf37e09.ctex"]
 
 [params]
 

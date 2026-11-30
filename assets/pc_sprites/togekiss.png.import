@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dh1iiloeihpup"
-path="res://.godot/imported/togekiss.png-f8f3d6e0af63ffbb1e47c5d614ef31b8.ctex"
+uid="uid://dewpfdqvogee6"
+path="res://.godot/imported/TOGEKISS.png-b885c35c755171c847b6a24683d46252.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/togekiss.png"
-dest_files=["res://.godot/imported/togekiss.png-f8f3d6e0af63ffbb1e47c5d614ef31b8.ctex"]
+source_file="res://assets/pc_sprites/TOGEKISS.png"
+dest_files=["res://.godot/imported/TOGEKISS.png-b885c35c755171c847b6a24683d46252.ctex"]
 
 [params]
 

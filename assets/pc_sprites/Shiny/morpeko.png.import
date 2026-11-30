@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://stifwphtlfhe"
-path="res://.godot/imported/morpeko.png-b30839650bf07de6e2979894ab590166.ctex"
+uid="uid://o634ks71uci0"
+path="res://.godot/imported/MORPEKO.png-1ca4a5c5861fab646b41a27356643fb5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/morpeko.png"
-dest_files=["res://.godot/imported/morpeko.png-b30839650bf07de6e2979894ab590166.ctex"]
+source_file="res://assets/pc_sprites/shiny/MORPEKO.png"
+dest_files=["res://.godot/imported/MORPEKO.png-1ca4a5c5861fab646b41a27356643fb5.ctex"]
 
 [params]
 

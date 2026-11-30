@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://cxrot4a2sm0gu"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://b00p8mly78mlc"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_hr8pt"]
 
@@ -55,7 +55,8 @@ variant_data = {
 }
 },
 "display_name": "Zygarde Forma 10",
-"is_default": true
+"is_default": true,
+"original_species": "Zygarde Forma 10"
 },
 "Zygarde Forma 50": {
 "diff": {
@@ -70,14 +71,16 @@ variant_data = {
 },
 "movement": {
 0: 10.5
-}
+},
+"size_category": "enorme",
+"size_meters": 5.0
 },
 "display_name": "Zygarde Forma 50",
-"is_default": false
+"is_default": false,
+"original_species": "Zygarde Forma 50"
 },
 "Zygarde Forma Completa": {
 "diff": {
-"Fsp": 40.0,
 "abilities": ["Power Construct"],
 "armor_class": 20,
 "attributes": {
@@ -89,10 +92,15 @@ variant_data = {
 "WIS": 18
 },
 "movement": {
-0: 12.0
-}
+0: 12.0,
+3: 12.0
+},
+"size_category": "grande",
+"size_meters": 4.5
 },
 "display_name": "Zygarde Forma Completa",
-"is_default": false
+"is_default": false,
+"original_species": "Zygarde Forma Completa"
 }
 }
+variant_permanent = false

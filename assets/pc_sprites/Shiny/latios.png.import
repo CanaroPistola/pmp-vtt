@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btkdkqkstfbvc"
-path="res://.godot/imported/latios.png-ee19e46df47ac14f59e47ad3e58232fb.ctex"
+uid="uid://bxt46wythahov"
+path="res://.godot/imported/LATIOS.png-91b001904b9ddf71accacce3ed8b55f3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/latios.png"
-dest_files=["res://.godot/imported/latios.png-ee19e46df47ac14f59e47ad3e58232fb.ctex"]
+source_file="res://assets/pc_sprites/shiny/LATIOS.png"
+dest_files=["res://.godot/imported/LATIOS.png-91b001904b9ddf71accacce3ed8b55f3.ctex"]
 
 [params]
 

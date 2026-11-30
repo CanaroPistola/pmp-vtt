@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ueqg7w52r5sv"
-path="res://.godot/imported/sizzlipede.png-c7008654673e70c91ca58f9909419029.ctex"
+uid="uid://dn0sa5mmgdlml"
+path="res://.godot/imported/SIZZLIPEDE.png-58de4d6a9e046d6530061494215d7375.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/sizzlipede.png"
-dest_files=["res://.godot/imported/sizzlipede.png-c7008654673e70c91ca58f9909419029.ctex"]
+source_file="res://assets/pc_sprites/shiny/SIZZLIPEDE.png"
+dest_files=["res://.godot/imported/SIZZLIPEDE.png-58de4d6a9e046d6530061494215d7375.ctex"]
 
 [params]
 

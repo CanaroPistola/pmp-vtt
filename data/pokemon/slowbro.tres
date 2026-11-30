@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://da34gutqa6uvl"]
+[gd_resource type="Resource" script_class="PokemonSpecies" format=3 uid="uid://14470qv0vbec"]
 
 [ext_resource type="Script" uid="uid://dvia3837fo4bp" path="res://scripts/pokemon/pokemon_species.gd" id="1_lee02"]
 
@@ -9,6 +9,8 @@ display_name = "Slowbro"
 id = "slowbro"
 types = Array[int]([2, 10])
 sr = "11"
+size_category = "médio"
+size_meters = 1.6
 min_level = 8
 evolution_stage = 2
 armor_class = 16
@@ -53,7 +55,8 @@ variant_data = {
 }
 },
 "display_name": "Slowbro",
-"is_default": true
+"is_default": true,
+"original_species": "Slowbro"
 },
 "Slowbro de Galar": {
 "diff": {
@@ -91,6 +94,7 @@ variant_data = {
 "types": [7, 10]
 },
 "display_name": "Slowbro de Galar",
-"is_default": false
+"is_default": false,
+"original_species": "Slowbro de Galar"
 }
 }

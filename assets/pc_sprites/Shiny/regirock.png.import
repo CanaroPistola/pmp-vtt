@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ome2kti5fdjx"
-path="res://.godot/imported/regirock.png-f769b6f6caa28325a23ccd627c7bcf18.ctex"
+uid="uid://bdc8bml0yft18"
+path="res://.godot/imported/REGIROCK.png-fe52f9a8b9d8936e1d96cb6173f1258d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pc_sprites/Shiny/regirock.png"
-dest_files=["res://.godot/imported/regirock.png-f769b6f6caa28325a23ccd627c7bcf18.ctex"]
+source_file="res://assets/pc_sprites/shiny/REGIROCK.png"
+dest_files=["res://.godot/imported/REGIROCK.png-fe52f9a8b9d8936e1d96cb6173f1258d.ctex"]
 
 [params]
 
