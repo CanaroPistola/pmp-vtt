@@ -9,7 +9,7 @@ func _init(text: String = "", dark: bool = false,
 	add_theme_stylebox_override("panel", SheetStyle.box(
 			SheetStyle.CELL_DARK if dark else SheetStyle.CELL_LIGHT, 3, Color.TRANSPARENT, 0, 8, 3))
 	label = SheetStyle.make_label(text, font_size,
-			SheetStyle.TEXT_LIGHT if dark else SheetStyle.TEXT_DARK, align)
+			SheetStyle.TEXT, align)
 	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	add_child(label)

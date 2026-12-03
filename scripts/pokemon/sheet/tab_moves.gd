@@ -34,11 +34,3 @@ func refresh() -> void:
 		slot.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		grid.add_child(slot)  # primeiro na árvore: o MoveSlot usa @onready
 		slot.setup(move, pkmn, pkmn.get_move_current_pp(move.id))
-
-	var restore := Button.new()
-	restore.text = "Restaurar todos os PP"
-	restore.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	restore.pressed.connect(func() -> void:
-		pkmn.restore_all_pp()
-		commit())
-	root.add_child(restore)

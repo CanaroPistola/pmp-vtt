@@ -1,10 +1,16 @@
 class_name PokemonSummary
 extends PanelContainer
-## Painel esquerdo da ficha, sempre visível: nome, sexo, nível, retrato, tipos, PV, CA e item.
-## Edições (apelido, sexo, PV, item) emitem `changed`; o clique no item emite `item_requested`.
+## Painel esquerdo da ficha, sempre visível: nome, sexo, nível, retrato, tipos, PV, XP, CA e item.
+## Edições (apelido, sexo, PV, XP, item) emitem `changed`; o clique no item emite `item_requested`
+## e o botão de editar emite `edit_requested`.
+##
+## Clicar na barra de PV ou de XP abre um prompt: "12" define, "+5" soma, "-5" subtrai.
 
 signal changed
 signal item_requested
+signal edit_requested
+
+const BAR_HINT := "Clique para alterar:\n12 define o valor, +5 soma, -5 subtrai"
 
 var pkmn: PokemonInstance
 
@@ -15,12 +21,16 @@ var _portrait: TextureRect
 var _types_row: HBoxContainer
 var _hp_bar: ProgressBar
 var _hp_label: Label
+var _xp_bar: ProgressBar
+var _xp_label: Label
 var _ac_cell: SheetCell
 var _item_btn: Button
 var _item_clear: Button
+var _prompt: SheetValuePrompt
+var _prompt_target := ""  # "hp" ou "xp": o que o prompt aberto está alterando
 
 func _init() -> void:
-	custom_minimum_size = Vector2(300, 0)
+	custom_minimum_size = Vector2(290, 0)
 	add_theme_stylebox_override("panel",
 			SheetStyle.box(SheetStyle.PANEL, 8, SheetStyle.PANEL_BORDER, 3, 10, 10))
 	var root := VBoxContainer.new()
@@ -28,18 +38,25 @@ func _init() -> void:
 	add_child(root)
 	_build_header(root)
 	_build_portrait(root)
-	var spacer := Control.new()  # empurra PV, CA e item para o rodapé
+	var spacer := Control.new()  # empurra PV, XP, CA e item para o rodapé
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	root.add_child(spacer)
 	_build_hp(root)
+	_build_xp(root)
+	_build_ac(root)
 	_build_item(root)
+	_build_edit_button(root)
+
+	_prompt = SheetValuePrompt.new()
+	_prompt.submitted.connect(_on_prompt_submitted)
+	add_child(_prompt)
 
 # ---------- Construção ----------
 
 func _build_header(root: VBoxContainer) -> void:
 	var bar := PanelContainer.new()
 	bar.add_theme_stylebox_override("panel",
-			SheetStyle.box(Color("#F4F7F8"), 6, SheetStyle.PANEL_BORDER, 2, 8, 2))
+			SheetStyle.box(SheetStyle.PANEL_INSET, 6, SheetStyle.PANEL_BORDER, 2, 8, 2))
 	root.add_child(bar)
 	var row := HBoxContainer.new()
 	bar.add_child(row)
@@ -48,8 +65,6 @@ func _build_header(root: VBoxContainer) -> void:
 	_name_edit.flat = true
 	_name_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_name_edit.add_theme_font_size_override("font_size", 20)
-	for key in ["font_color", "font_uneditable_color", "caret_color"]:
-		_name_edit.add_theme_color_override(key, SheetStyle.TEXT_DARK)
 	_name_edit.tooltip_text = "Clique para dar um apelido"
 	_name_edit.text_submitted.connect(_on_name_submitted)
 	_name_edit.focus_exited.connect(func() -> void: _apply_name(_name_edit.text))
@@ -61,16 +76,16 @@ func _build_header(root: VBoxContainer) -> void:
 	_gender_btn.pressed.connect(_cycle_gender)
 	row.add_child(_gender_btn)
 
-	_level_label = SheetStyle.make_label("", 17, SheetStyle.TEXT_DARK)
+	_level_label = SheetStyle.make_label("", 17)
 	root.add_child(_level_label)
 
 func _build_portrait(root: VBoxContainer) -> void:
 	var frame := PanelContainer.new()
 	frame.add_theme_stylebox_override("panel",
-			SheetStyle.box(Color("#D7E4E8"), 6, SheetStyle.PANEL_BORDER, 2, 6, 6))
+			SheetStyle.box(SheetStyle.PANEL_INSET, 6, SheetStyle.PANEL_BORDER, 2, 6, 6))
 	root.add_child(frame)
 	_portrait = TextureRect.new()
-	_portrait.custom_minimum_size = Vector2(240, 240)
+	_portrait.custom_minimum_size = Vector2(150, 150)
 	_portrait.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	frame.add_child(_portrait)
@@ -87,7 +102,7 @@ func _build_hp(root: VBoxContainer) -> void:
 	var head := SheetCell.new("PV", true, HORIZONTAL_ALIGNMENT_CENTER, 14)
 	head.custom_minimum_size.x = 44
 	row.add_child(head)
-	_hp_label = SheetStyle.make_label("", 17, SheetStyle.TEXT_DARK, HORIZONTAL_ALIGNMENT_CENTER)
+	_hp_label = SheetStyle.make_label("", 17, SheetStyle.TEXT, HORIZONTAL_ALIGNMENT_CENTER)
 	_hp_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(_hp_label)
 	var minus := SheetStyle.small_button("−")
@@ -99,13 +114,26 @@ func _build_hp(root: VBoxContainer) -> void:
 	plus.pressed.connect(_change_hp.bind(1))
 	row.add_child(plus)
 
-	_hp_bar = ProgressBar.new()
-	_hp_bar.show_percentage = false
-	_hp_bar.custom_minimum_size.y = 14
-	_hp_bar.add_theme_stylebox_override("background",
-			SheetStyle.box(Color("#3A4650"), 4, Color.TRANSPARENT, 0, 0, 0))
+	_hp_bar = SheetStyle.make_bar(SheetStyle.HP_GOOD)
+	_make_clickable(_hp_bar, "hp")
 	root.add_child(_hp_bar)
 
+func _build_xp(root: VBoxContainer) -> void:
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 4)
+	root.add_child(row)
+	var head := SheetCell.new("XP", true, HORIZONTAL_ALIGNMENT_CENTER, 14)
+	head.custom_minimum_size.x = 44
+	row.add_child(head)
+	_xp_label = SheetStyle.make_label("", 17, SheetStyle.TEXT, HORIZONTAL_ALIGNMENT_CENTER)
+	_xp_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(_xp_label)
+
+	_xp_bar = SheetStyle.make_bar(SheetStyle.XP_FILL)
+	_make_clickable(_xp_bar, "xp")
+	root.add_child(_xp_bar)
+
+func _build_ac(root: VBoxContainer) -> void:
 	var ac_row := HBoxContainer.new()
 	ac_row.add_theme_constant_override("separation", 4)
 	root.add_child(ac_row)
@@ -129,10 +157,10 @@ func _build_item(root: VBoxContainer) -> void:
 	_item_btn.clip_text = true
 	_item_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_item_btn.add_theme_stylebox_override("normal", SheetStyle.box(SheetStyle.CELL_LIGHT, 3, Color.TRANSPARENT, 0, 8, 4))
-	_item_btn.add_theme_stylebox_override("hover", SheetStyle.box(Color("#DCE8F5"), 3, Color.TRANSPARENT, 0, 8, 4))
-	_item_btn.add_theme_stylebox_override("pressed", SheetStyle.box(Color("#C9DBEE"), 3, Color.TRANSPARENT, 0, 8, 4))
+	_item_btn.add_theme_stylebox_override("hover", SheetStyle.box(Color("#22262C"), 3, Color.TRANSPARENT, 0, 8, 4))
+	_item_btn.add_theme_stylebox_override("pressed", SheetStyle.box(Color("#2C323B"), 3, Color.TRANSPARENT, 0, 8, 4))
 	for key in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
-		_item_btn.add_theme_color_override(key, SheetStyle.TEXT_DARK)
+		_item_btn.add_theme_color_override(key, SheetStyle.TEXT)
 	_item_btn.pressed.connect(func() -> void: item_requested.emit())
 	row.add_child(_item_btn)
 
@@ -142,6 +170,23 @@ func _build_item(root: VBoxContainer) -> void:
 		pkmn.held_item = ""
 		_commit())
 	row.add_child(_item_clear)
+
+func _build_edit_button(root: VBoxContainer) -> void:
+	var btn := Button.new()
+	btn.text = "✎  Editar Pokémon"
+	btn.custom_minimum_size.y = 34
+	btn.tooltip_text = "EVs, golpes, talentos, perícias, pontos bônus e habilidade"
+	btn.pressed.connect(func() -> void: edit_requested.emit())
+	root.add_child(btn)
+
+## Barra clicável: o clique esquerdo abre o prompt de valor.
+func _make_clickable(bar: ProgressBar, target: String) -> void:
+	bar.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	bar.tooltip_text = BAR_HINT
+	bar.gui_input.connect(func(event: InputEvent) -> void:
+		if event is InputEventMouseButton and event.pressed \
+				and event.button_index == MOUSE_BUTTON_LEFT:
+			_open_prompt(target))
 
 # ---------- Dados ----------
 
@@ -155,14 +200,11 @@ func refresh() -> void:
 	_refresh_header()
 	_refresh_portrait()
 	_refresh_hp()
+	_refresh_xp()
 	_refresh_item()
 
 func _default_name() -> String:
-	var sp := pkmn.get_species()
-	var text := sp.display_name if sp else pkmn.species_id
-	if not pkmn.form_name.is_empty():
-		text += " (%s)" % pkmn.form_name
-	return text
+	return pkmn.get_species_display_name()
 
 func _refresh_header() -> void:
 	if not _name_edit.has_focus():  # não sobrescreve o que está sendo digitado
@@ -197,7 +239,7 @@ func _refresh_portrait() -> void:
 		c.queue_free()
 	var sp := pkmn.get_species()
 	for type in pkmn.get_form_data().get("types", sp.types if sp else []):
-		_types_row.add_child(SheetStyle.type_chip(type))
+		_types_row.add_child(SheetStyle.type_badge(type))
 
 func _refresh_hp() -> void:
 	var text := "%d / %d" % [pkmn.current_hp, pkmn.max_hp]
@@ -206,10 +248,29 @@ func _refresh_hp() -> void:
 	_hp_label.text = text
 	_hp_bar.max_value = maxi(pkmn.max_hp, 1)
 	_hp_bar.value = pkmn.current_hp
-	var ratio := float(pkmn.current_hp) / float(maxi(pkmn.max_hp, 1))
+	var ratio := minf(float(pkmn.current_hp) / float(maxi(pkmn.max_hp, 1)), 1.0)
 	var color := SheetStyle.HP_GOOD if ratio > 0.5 else (SheetStyle.HP_MID if ratio > 0.2 else SheetStyle.HP_LOW)
 	_hp_bar.add_theme_stylebox_override("fill", SheetStyle.box(color, 4, Color.TRANSPARENT, 0, 0, 0))
 	_ac_cell.set_text(str(pkmn.get_armor_class()))
+	var ac_bonus := Natures.get_ac_bonus(pkmn.nature) if pkmn.nature != -1 else 0
+	_ac_cell.set_color(SheetStyle.NATURE_PLUS if ac_bonus > 0 else SheetStyle.TEXT)
+	_ac_cell.tooltip_text = "A natureza (%s) dá +%d de CA" % [
+			Natures.get_display_name(pkmn.nature), ac_bonus] if ac_bonus > 0 else ""
+
+## A barra mostra o progresso DENTRO do nível atual (do XP em que o nível começa ao do próximo).
+func _refresh_xp() -> void:
+	var floor_xp := pkmn.get_xp_floor()
+	var ceiling_xp := pkmn.get_xp_ceiling()
+	if ceiling_xp > floor_xp:
+		_xp_label.text = "%d / %d" % [pkmn.xp, ceiling_xp]
+		_xp_bar.min_value = floor_xp
+		_xp_bar.max_value = ceiling_xp
+		_xp_bar.value = clampi(pkmn.xp, floor_xp, ceiling_xp)
+	else:  # nível máximo
+		_xp_label.text = "%d  (nível máx.)" % pkmn.xp
+		_xp_bar.min_value = 0
+		_xp_bar.max_value = 1
+		_xp_bar.value = 1
 
 func _refresh_item() -> void:
 	var has_item := not pkmn.held_item.is_empty() and ItemData.has_item(pkmn.held_item)
@@ -241,8 +302,31 @@ func _apply_name(text: String) -> void:
 
 func _change_hp(direction: int) -> void:
 	var step := 5 if Input.is_key_pressed(KEY_SHIFT) else 1
-	pkmn.current_hp = clampi(pkmn.current_hp + direction * step, 0, pkmn.max_hp)
+	pkmn.current_hp = maxi(pkmn.current_hp + direction * step, 0)
 	_commit()
+
+func _open_prompt(target: String) -> void:
+	if pkmn == null:
+		return
+	_prompt_target = target
+	_prompt.ask("PV" if target == "hp" else "XP")
+
+## Mesma lógica do PV do treinador: número puro define, "+" soma, "-" subtrai.
+func _on_prompt_submitted(text: String) -> void:
+	if pkmn == null:
+		return
+	match _prompt_target:
+		"hp":
+			var value = SheetValuePrompt.resolve(text, pkmn.current_hp)
+			if value != null:
+				pkmn.current_hp = maxi(int(value), 0)  # pode ultrapassar o PV máximo
+				_commit()
+		"xp":
+			var value = SheetValuePrompt.resolve(text, pkmn.xp)
+			if value != null:
+				pkmn.xp = maxi(int(value), 0)
+				_commit()
+	_prompt_target = ""
 
 ## [NONE] se a espécie não tem sexo; senão [NONE, MALE?, FEMALE?] conforme as porcentagens.
 func _gender_options() -> Array[int]:

@@ -3,11 +3,20 @@ extends CatalogWindow
 signal pokemon_chosen(species_id: String, form_name: String, level: int,
 		nature: int, ability: String, known_moves: Array[String],
 		evs: Dictionary, capture_level: int, talents: Array[String],
-		held_item: String, bonus_points: Dictionary, talent_choices: Dictionary)
+		held_item: String, bonus_points: Dictionary, talent_choices: Dictionary,
+		gender: int)
 
 const ICON_SIZE := Vector2(64, 64)
 const SPRITE_DIR := "res://assets/pc_sprites/"
 const SLOT_SELECTOR_SCENE := preload("res://scenes/pokemon/move_slot_selector.tscn")
+## add_item(..., -1) faz o Godot usar o índice como id (0 = Hardy: +FOR/-DES!).
+## Por isso a natureza neutra usa um id próprio, convertido para -1 ao ler.
+const NEUTRAL_NATURE_ID := 1000
+const GENDER_NAMES := {
+	PokemonInstance.Gender.NONE: "Sem sexo",
+	PokemonInstance.Gender.MALE: "Macho ♂",
+	PokemonInstance.Gender.FEMALE: "Fêmea ♀",
+}
 
 var _selected_species: PokemonSpecies = null
 var _selected_form := ""
@@ -15,6 +24,7 @@ var _config_box: VBoxContainer
 var _level_spin: SpinBox
 var _nature_option: OptionButton
 var _ability_option: OptionButton
+var _gender_option: OptionButton
 
 var _chosen_moves: Array[String] = []
 var _temp_pkmn: PokemonInstance
@@ -130,6 +140,7 @@ func _clear_selection() -> void:
 	_bonus_val_labels.clear()
 	_bonus_name_labels.clear()
 	_held_item_btn = null
+	_gender_option = null
 	_moves_grid = null
 	if _config_box: _config_box.queue_free(); _config_box = null
 	if _move_select_box: _move_select_box.queue_free(); _move_select_box = null
@@ -202,7 +213,7 @@ func _rebuild_ui() -> void:
 	_add_config_row(row1, "Nível:", _level_spin, 50)
 
 	_nature_option = OptionButton.new()
-	_nature_option.add_item("Sem Natureza (Neutro)", -1)
+	_nature_option.add_item("Sem Natureza (Neutro)", NEUTRAL_NATURE_ID)
 	for n in Constants.Nature.values():
 		var nature_name = Natures.get_display_name(n)
 		var plus_attr = Natures.get_plus(n)
@@ -216,7 +227,7 @@ func _rebuild_ui() -> void:
 	
 	# Seleciona a natureza atual
 	for i in range(_nature_option.item_count):
-		if _nature_option.get_item_id(i) == _temp_pkmn.nature:
+		if _nature_option.get_item_id(i) == (NEUTRAL_NATURE_ID if _temp_pkmn.nature == -1 else _temp_pkmn.nature):
 			_nature_option.select(i)
 			break
 	_nature_option.custom_minimum_size.x = 220
@@ -246,6 +257,26 @@ func _rebuild_ui() -> void:
 			break
 	_ability_option.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_add_config_row(row2, "Habilidade:", _ability_option, 70)
+
+	# --- LINHA 2b: Sexo ---
+	var row_gender := HBoxContainer.new()
+	row_gender.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row_gender.add_theme_constant_override("separation", 16)
+	_config_box.add_child(row_gender)
+
+	_gender_option = OptionButton.new()
+	var gender_choices := _gender_choices(_selected_species)
+	for g in gender_choices:
+		_gender_option.add_item(GENDER_NAMES[g], g)  # o id do item é o próprio valor do enum
+	if _temp_pkmn.gender not in gender_choices:
+		_temp_pkmn.gender = gender_choices[0]  # sexo inválido para a espécie (ex.: NONE): usa o 1º
+	for i in range(_gender_option.item_count):
+		if _gender_option.get_item_id(i) == _temp_pkmn.gender:
+			_gender_option.select(i)
+			break
+	_gender_option.disabled = gender_choices.size() <= 1  # espécie sem sexo, ou de um sexo só
+	_gender_option.item_selected.connect(_on_gender_changed)
+	_add_config_row(row_gender, "Sexo:", _gender_option, 70)
 
 	# --- HELD ITEM ---
 	var row_item := HBoxContainer.new()
@@ -637,9 +668,27 @@ func _trim_evs_to_max() -> void:
 		if max_val == 0: break
 		_temp_pkmn.evs[most_ev_attr] = max_val - 1
 
+## Sexos possíveis conforme as porcentagens da espécie. Sem nenhum, só [NONE] (sem sexo).
+func _gender_choices(sp: PokemonSpecies) -> Array[int]:
+	var out: Array[int] = []
+	if sp.gender_male_pct > 0:
+		out.append(PokemonInstance.Gender.MALE)
+	if sp.gender_female_pct > 0:
+		out.append(PokemonInstance.Gender.FEMALE)
+	if out.is_empty():
+		out.append(PokemonInstance.Gender.NONE)
+	return out
+
+func _on_gender_changed(index: int) -> void:
+	if _temp_pkmn:
+		_temp_pkmn.gender = _gender_option.get_item_id(index)
+
+func _nature_from_id(id: int) -> int:
+	return -1 if id == NEUTRAL_NATURE_ID else id
+
 func _on_nature_changed(index: int) -> void:
 	if _temp_pkmn:
-		_temp_pkmn.nature = _nature_option.get_item_id(index)
+		_temp_pkmn.nature = _nature_from_id(_nature_option.get_item_id(index))
 		_update_ev_display()
 		_update_bonus_display()
 
@@ -1088,7 +1137,7 @@ func _on_add_pressed() -> void:
 		_selected_species.id,
 		_selected_form,
 		int(_level_spin.value),
-		_nature_option.get_selected_id(),
+		_nature_from_id(_nature_option.get_selected_id()),
 		ability,
 		final_moves,
 		_temp_pkmn.evs.duplicate() if _temp_pkmn else {},
@@ -1096,6 +1145,7 @@ func _on_add_pressed() -> void:
 		_temp_pkmn.talents.duplicate() if _temp_pkmn else [],
 		_selected_held_item_id,
 		_temp_pkmn.bonus_points.duplicate() if _temp_pkmn else {},
-		_temp_pkmn.talent_choices.duplicate() if _temp_pkmn else {}
+		_temp_pkmn.talent_choices.duplicate() if _temp_pkmn else {},
+		_gender_option.get_selected_id() if _gender_option else PokemonInstance.Gender.NONE
 	)
 	hide()

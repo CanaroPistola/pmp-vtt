@@ -33,18 +33,17 @@ func refresh() -> void:
 	var chips := HBoxContainer.new()
 	chips.add_theme_constant_override("separation", 6)
 	for type in form.get("types", sp.types):
-		chips.add_child(SheetStyle.type_chip(type))
+		chips.add_child(SheetStyle.type_badge(type))
 	_row(grid, "Tipos", chips)
 
 	_row(grid, "Natureza", Natures.get_display_name(pkmn.nature) if pkmn.nature != -1 else "—")
 	_row(grid, "Tamanho", _size_text(form))
-	_row(grid, "ND (SR)", str(form.get("sr", "")) if str(form.get("sr", "")) != "" else "—")
+	_row(grid, "SR", str(form.get("sr", "")) if str(form.get("sr", "")) != "" else "—")
 	_row(grid, "Dados de vida", "%d%s" % [pkmn.level, form.get("hit_dice", "d6")])
-	_row(grid, "Bônus de STAB", _signed(pkmn.stab))
 	_row(grid, "Movimento", _movement_text(form))
 	_row(grid, "Sentidos", _senses_text(form))
-	_row(grid, "Sexo na espécie", _gender_ratio_text(sp))
-	_row(grid, "Nível de captura", "%d  (mínimo da espécie: %d)" % [pkmn.capture_level, int(form.get("min_level", 1))])
+	_row(grid, "Nível Capturado", "%d  (mínimo da espécie: %d)" % [pkmn.capture_level, int(form.get("min_level", 1))])
+	_row(grid, "Lealdade", "%s (%s)" % [_signed(pkmn.loyalty) if pkmn.loyalty != 0 else "0", pkmn.get_loyalty_name()])
 	_row(grid, "Evolução", _evolution_text(sp))
 	_row(grid, "Grupo de ovo", ", ".join(sp.egg_groups) if not sp.egg_groups.is_empty() else "—")
 
@@ -91,11 +90,6 @@ func _senses_text(form: Dictionary) -> String:
 			text += " " + _meters(float(sense["range_m"]))
 		parts.append(text)
 	return ", ".join(parts) if not parts.is_empty() else "—"
-
-func _gender_ratio_text(sp: PokemonSpecies) -> String:
-	if sp.gender_male_pct <= 0 and sp.gender_female_pct <= 0:
-		return "Sem sexo"
-	return "♂ %d%%  /  ♀ %d%%" % [sp.gender_male_pct, sp.gender_female_pct]
 
 func _evolution_text(sp: PokemonSpecies) -> String:
 	if sp.evolves_to.is_empty():

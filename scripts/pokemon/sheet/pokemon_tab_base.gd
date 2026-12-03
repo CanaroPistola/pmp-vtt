@@ -32,7 +32,7 @@ func commit(recalc: bool = false) -> void:
 	if recalc:
 		var hp := pkmn.current_hp
 		pkmn.recalculate()
-		pkmn.current_hp = clampi(hp, 0, pkmn.max_hp)
+		pkmn.current_hp = maxi(hp, 0)
 	pkmn.emit_changed()
 	changed.emit()
 

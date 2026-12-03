@@ -1457,8 +1457,10 @@
   "greninja": {
 	"base": "GRENINJA.png",
 	"skins": {
-	  "2": "GRENINJA_2.png",
 	  "3": "GRENINJA_3.png"
+	},
+	"forms": {
+		"Greninja do Ash": "GRENINJA_2.png"
 	}
   },
   "grimer": {

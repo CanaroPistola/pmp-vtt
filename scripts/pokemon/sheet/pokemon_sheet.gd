@@ -1,7 +1,7 @@
 class_name PokemonSheet
 extends Window
 ## Ficha do Pokémon no estilo da tela de resumo dos jogos.
-## Esquerda (sempre visível): nome, sexo, nível, retrato, tipos, PV, CA e item.
+## Esquerda (sempre visível): nome, sexo, nível, retrato, tipos, PV, XP, CA e item.
 ## Direita (abas): Atributos, Golpes, Habilidade e Talentos, Perícias, Info.
 ##
 ## Uso (a janela precisa estar na árvore antes do open):
@@ -13,6 +13,7 @@ extends Window
 signal changed
 
 const ITEM_PICKER := preload("res://scenes/trainer_sheet/item_picker_popup.tscn")
+const EDIT_POPUP := preload("res://scripts/pokemon/sheet/pokemon_edit_popup.gd")
 const TAB_TITLES := ["Atributos", "Golpes", "Hab. e Talentos", "Perícias", "Info"]
 
 var pkmn: PokemonInstance
@@ -21,10 +22,11 @@ var _summary: PokemonSummary
 var _tabs: TabContainer
 var _tab_nodes: Array[PokemonTabBase] = []
 var _item_picker: Window
+var _editor: PokemonEditPopup
 
 func _init() -> void:
 	title = "Ficha do Pokémon"
-	size = Vector2i(1020, 640)
+	size = Vector2i(800, 590)
 	unresizable = true
 	visible = false  # uma Window filha aparece sozinha se não for escondida
 	close_requested.connect(hide)
@@ -48,6 +50,7 @@ func _ready() -> void:
 	_summary = PokemonSummary.new()
 	_summary.changed.connect(_on_changed)
 	_summary.item_requested.connect(func() -> void: _item_picker.open())
+	_summary.edit_requested.connect(func() -> void: _editor.open_for(pkmn))
 	row.add_child(_summary)
 
 	_tabs = _build_tabs()
@@ -57,6 +60,11 @@ func _ready() -> void:
 	add_child(_item_picker)
 	_item_picker.hide()
 	_item_picker.item_chosen.connect(_on_item_chosen)
+
+	_editor = EDIT_POPUP.new()
+	add_child(_editor)
+	_editor.hide()
+	_editor.saved.connect(_on_edit_saved)
 
 func _build_tabs() -> TabContainer:
 	var tabs := TabContainer.new()
@@ -73,22 +81,22 @@ func _build_tabs() -> TabContainer:
 	tabs.tab_changed.connect(func(index: int) -> void: _tab_nodes[index].refresh())
 	return tabs
 
-## Moldura verde com abas arredondadas, como na tela de resumo.
+## Moldura escura com abas arredondadas e destaque azul na aba ativa.
 func _style_tabs(tabs: TabContainer) -> void:
 	tabs.add_theme_stylebox_override("panel",
-			SheetStyle.box(SheetStyle.GREEN, 8, SheetStyle.GREEN_DARK, 3, 6, 6))
-	var selected := SheetStyle.box(SheetStyle.GREEN, 8, SheetStyle.GREEN_DARK, 3, 14, 6)
-	var normal := SheetStyle.box(Color("#3E8F58"), 8, SheetStyle.GREEN_DARK, 2, 14, 6)
-	var hovered := SheetStyle.box(Color("#56B070"), 8, SheetStyle.GREEN_DARK, 2, 14, 6)
+			SheetStyle.box(SheetStyle.PANEL, 8, SheetStyle.PANEL_BORDER, 3, 6, 6))
+	var selected := SheetStyle.box(SheetStyle.PANEL, 8, SheetStyle.ACCENT, 3, 14, 6)
+	var normal := SheetStyle.box(SheetStyle.PANEL_INSET, 8, SheetStyle.PANEL_BORDER, 2, 14, 6)
+	var hovered := SheetStyle.box(Color("#2F3238"), 8, SheetStyle.ACCENT_DARK, 2, 14, 6)
 	for style in [selected, normal, hovered]:
 		style.corner_radius_bottom_left = 0
 		style.corner_radius_bottom_right = 0
 	tabs.add_theme_stylebox_override("tab_selected", selected)
 	tabs.add_theme_stylebox_override("tab_unselected", normal)
 	tabs.add_theme_stylebox_override("tab_hovered", hovered)
-	tabs.add_theme_color_override("font_selected_color", SheetStyle.TEXT_LIGHT)
-	tabs.add_theme_color_override("font_unselected_color", Color("#D6F0DC"))
-	tabs.add_theme_color_override("font_hovered_color", SheetStyle.TEXT_LIGHT)
+	tabs.add_theme_color_override("font_selected_color", SheetStyle.ACCENT)
+	tabs.add_theme_color_override("font_unselected_color", SheetStyle.MUTED)
+	tabs.add_theme_color_override("font_hovered_color", SheetStyle.TEXT)
 	tabs.add_theme_font_size_override("font_size", 15)
 
 func open(p: PokemonInstance) -> void:
@@ -109,5 +117,11 @@ func _on_changed() -> void:
 
 func _on_item_chosen(id: String, _quantity: int) -> void:
 	pkmn.held_item = id
+	pkmn.emit_changed()
+	_on_changed()
+
+## Resultado do editor: aplica no Pokémon e atualiza tudo.
+func _on_edit_saved(edited: PokemonInstance) -> void:
+	pkmn.apply_build(edited)
 	pkmn.emit_changed()
 	_on_changed()

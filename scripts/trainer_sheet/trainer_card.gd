@@ -205,12 +205,14 @@ func _on_slot_pressed(slot_index: int) -> void:
 func _on_pokemon_chosen(species_id: String, form: String, level: int,
 		nature: int, ability: String, known_moves: Array[String],
 		evs: Dictionary = {}, capture_level: int = 1, talents: Array[String] = [],
-		held_item: String = "", bonus_points: Dictionary = {}, talent_choices: Dictionary = {}) -> void:
+		held_item: String = "", bonus_points: Dictionary = {}, talent_choices: Dictionary = {},
+		gender: int = PokemonInstance.Gender.NONE) -> void:
 	
 	var pkmn = PokemonInstance.new()
 	pkmn.setup(species_id, form, level, nature, ability)
 	pkmn.capture_level = capture_level
 	pkmn.held_item = held_item
+	pkmn.gender = gender as PokemonInstance.Gender
 	
 	for attr in evs:
 		pkmn.evs[attr] = int(evs[attr])

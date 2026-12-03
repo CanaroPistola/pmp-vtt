@@ -64,15 +64,25 @@ const TYPE_NAMES := {
 var _type_textures: Dictionary = {}
 
 func _ready() -> void:
-	close_requested.connect(hide)
+	# O X da janela só avisa (close_requested); quem fecha é a gente.
+	if not close_requested.is_connected(_on_close_requested):
+		close_requested.connect(_on_close_requested)
 	
-	title_label.add_theme_font_size_override("font_size", 24)
-	type_name.add_theme_font_size_override("font_size", 16)
+	title_label.add_theme_font_size_override("font_size", 20)
+	type_name.add_theme_font_size_override("font_size", 14)
+
+func _on_close_requested() -> void:
+	hide()
+
+## ESC também fecha.
+func _unhandled_key_input(event: InputEvent) -> void:
+	if visible and event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
+		hide()
 
 func setup(move: MoveData, pkmn: PokemonInstance, current_pp: int) -> void:
 	if not move or not pkmn: return
 	
-	title_label.text = move.display_name.to_upper()
+	title_label.text = move.name_en.to_upper()  # só o nome em inglês (display_name traz "Nome (Nome PT)")
 	pp_value.text = "%d/%d" % [current_pp, move.pp]
 	cost_value.text = move.get_activation_display()
 	range_value.text = move.get_range_display()

@@ -62,7 +62,7 @@ variant_data = {
 },
 "display_name": "Basculegion Fêmea",
 "is_default": false,
-"original_species": "Basculegion Fêmea"
+"original_species": "Basculegion"
 },
 "Basculegion Macho": {
 "diff": {},

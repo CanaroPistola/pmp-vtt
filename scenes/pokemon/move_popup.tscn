@@ -27,9 +27,9 @@ corner_radius_bottom_left = 6
 [node name="MovePopup" type="Window" unique_id=1256989099]
 title = "Detalhes do Move"
 initial_position = 1
-size = Vector2i(500, 650)
+size = Vector2i(400, 460)
 visible = false
-exclusive = true
+exclusive = false
 unresizable = true
 always_on_top = true
 script = ExtResource("1_qbm2o")
@@ -43,14 +43,14 @@ grow_vertical = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1549050616]
 layout_mode = 2
-theme_override_constants/margin_left = 16
-theme_override_constants/margin_top = 16
-theme_override_constants/margin_right = 16
-theme_override_constants/margin_bottom = 16
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1912951180]
 layout_mode = 2
-theme_override_constants/separation = 16
+theme_override_constants/separation = 10
 
 [node name="TitlePanel" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2016716059]
 layout_mode = 2
@@ -59,15 +59,15 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_titulo")
 [node name="TitleLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TitlePanel" unique_id=1727998729]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 20
 text = "NOME DO MOVE"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="StatsGrid" type="GridContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1106402111]
 layout_mode = 2
-theme_override_constants/h_separation = 12
-theme_override_constants/v_separation = 12
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 8
 columns = 2
 
 [node name="PPBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid" unique_id=383535563]
@@ -83,7 +83,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/PPBox" unique_id=1140177236]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 17
 text = "3/3"
 horizontal_alignment = 1
 
@@ -100,7 +100,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/DamageBox" unique_id=712866120]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 17
 text = "7d8+10"
 horizontal_alignment = 1
 
@@ -117,7 +117,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/CostBox" unique_id=695003192]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 17
 text = "1 ação"
 horizontal_alignment = 1
 
@@ -134,7 +134,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/RangeBox" unique_id=143431176]
 layout_mode = 2
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 14
 text = "Pessoal (cone de 12 metros)"
 horizontal_alignment = 1
 autowrap_mode = 3
@@ -152,7 +152,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/PowerBox" unique_id=1729258379]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 17
 text = "FOR/DES"
 horizontal_alignment = 1
 
@@ -169,7 +169,7 @@ horizontal_alignment = 1
 
 [node name="Value" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/StatsGrid/DurationBox" unique_id=545685747]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
+theme_override_font_sizes/font_size = 17
 text = "Instantânea"
 horizontal_alignment = 1
 

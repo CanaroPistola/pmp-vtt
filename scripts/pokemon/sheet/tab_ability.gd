@@ -69,7 +69,7 @@ func _talent_card(slot: int) -> Control:
 	var talent_id: String = pkmn.talents[slot]
 	var card := PanelContainer.new()
 	card.add_theme_stylebox_override("panel",
-			SheetStyle.box(SheetStyle.CELL_LIGHT, 4, SheetStyle.CELL_DARK, 2, 10, 6))
+			SheetStyle.box(SheetStyle.CELL_LIGHT, 4, SheetStyle.PANEL_BORDER, 2, 10, 6))
 	var box := VBoxContainer.new()
 	card.add_child(box)
 
